@@ -1,0 +1,5 @@
+# CQ04: Which objectives apply to level $level in subject $subject?
+SELECT ?code WHERE {
+  ?o a v-edu:LearningObjective ; v-edu:appliesToLevel $level ; v-edu:inSubject $subject ; skos:notation ?code .
+  FILTER(datatype(?code) = br:bnccCode)
+} ORDER BY ?code

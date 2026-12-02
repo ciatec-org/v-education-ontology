@@ -1,0 +1,6 @@
+# CQ06b: Which groupings organise framework $framework, of which type, and how many objectives are in each?
+SELECT ?type ?name (COUNT(?o) AS ?n) WHERE {
+  ?g a v-edu:Grouping ; skos:inScheme/v-edu:lookupKey "$framework" ; skos:prefLabel ?name ;
+     v-edu:hasGroupingType/skos:notation ?type .
+  ?o a v-edu:LearningObjective ; v-edu:inGrouping ?g .
+} GROUP BY ?type ?name ORDER BY ?type ?name

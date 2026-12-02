@@ -1,0 +1,1093 @@
+@prefix br: <https://w3id.org/v-edu/br/> .
+@prefix brd: <https://w3id.org/v-edu/br/denomination/> .
+@prefix brg: <https://w3id.org/v-edu/br/grouping-type/> .
+@prefix brl: <https://w3id.org/v-edu/br/level/> .
+@prefix brs: <https://w3id.org/v-edu/br/subject/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix v-edu: <https://w3id.org/v-edu/core/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+br:05329717-3175-4675-9ef2-8e9387a74d93 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFMAT12"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:36375efc-c0a3-4699-8bd2-c637242a9cd8,
+        br:baf00b20-b219-43d7-bf25-8a4e1a77abac ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFMAT12" ;
+    v-edu:order 12 ;
+    v-edu:sourcePage 8 ;
+    v-edu:statement "Desenvolver projetos pessoais ou produtivos, utilizando processos e conhecimentos matemáticos para formular propostas concretas, articuladas com o projeto de vida."@pt-BR .
+
+br:09ccbfca-9863-4a5f-bf4a-d9b73804fbb5 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCHS06"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e,
+        br:fb31d17e-e31e-45c5-8d45-720ae2edbc83 ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCHS06" ;
+    v-edu:order 6 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Propor e testar soluções éticas, estéticas, criativas e inovadoras para problemas reais relacionados a temas e processos de natureza histórica, social, econômica, filosófica, política e/ou cultural, em âmbito local, regional, nacional e/ou global."@pt-BR .
+
+br:1507fd26-8ef6-43a5-b7bd-b00258118cc2 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFFTP03"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:2690fa0b-dcb9-4f11-a490-3a34bebeaea4,
+        br:349aa150-4956-410a-8592-9a7b70721fa8 ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFFTP03" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Selecionar e sistematizar, com base em estudos e/ou pesquisas (bibliográfica, exploratória, de campo, experimental etc.) em fontes confiáveis, informações sobre problemas do cotidiano pessoal, da escola e do trabalho, identificando os diversos pontos de vista e posicionando-se mediante argumentação, com o cuidado de citar as fontes dos recursos utilizados na pesquisa e buscando apresentar conclusões com o uso de diferentes mídias."@pt-BR .
+
+br:1607bd71-37c9-423c-ba65-038149ca90a7 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFFTP06"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e,
+        br:2690fa0b-dcb9-4f11-a490-3a34bebeaea4 ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFFTP06" ;
+    v-edu:order 6 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Propor e testar soluções éticas, estéticas, criativas e inovadoras para problemas reais relacionados à produtividade, à colaboração e/ou à comunicação, observando a necessidade de seguir as boas práticas de segurança da informação no uso das ferramentas."@pt-BR .
+
+br:190bf8cb-3250-4da8-88d4-10f57077e1bf a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCHS09"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:e09f999c-2719-48fc-b5c5-7394f3eb6469,
+        br:fb31d17e-e31e-45c5-8d45-720ae2edbc83 ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCHS09" ;
+    v-edu:order 9 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Propor e testar estratégias de mediação e intervenção para resolver problemas de natureza sociocultural e de natureza ambiental, em âmbito local, regional, nacional e/ou global, relacionados às Ciências Humanas e Sociais Aplicadas."@pt-BR .
+
+br:1b12f43c-cc55-4bf8-9249-0cb099aba554 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFFTP04"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e,
+        br:2690fa0b-dcb9-4f11-a490-3a34bebeaea4 ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFFTP04" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Reconhecer produtos, serviços e/ou processos criativos por meio de fruição, vivências e reflexão crítica sobre as funcionalidades de ferramentas de produtividade, colaboração e/ou comunicação."@pt-BR .
+
+br:1b3f9d71-5894-4292-af48-ed8940d3d61f a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFMAT05"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e,
+        br:36375efc-c0a3-4699-8bd2-c637242a9cd8 ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFMAT05" ;
+    v-edu:order 5 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Selecionar e mobilizar intencionalmente recursos criativos relacionados à Matemática para resolver problemas de natureza diversa, incluindo aqueles que permitam a produção de novos conhecimentos matemáticos, comunicando com precisão suas ações e reflexões relacionadas a constatações, interpretações e argumentos, bem como adequando-os às situações originais."@pt-BR .
+
+br:1bc78f97-9ab3-4817-b746-2216aa9792b7 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCNT12"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:baf00b20-b219-43d7-bf25-8a4e1a77abac,
+        br:f162bdcb-ac72-4d28-a053-8b332e40a196 ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCNT12" ;
+    v-edu:order 12 ;
+    v-edu:sourcePage 8 ;
+    v-edu:statement "Desenvolver projetos pessoais ou produtivos, utilizando as Ciências da Natureza e suas Tecnologias para formular propostas concretas, articuladas com o projeto de vida."@pt-BR .
+
+br:20456f31-3454-4d96-9772-260cd6b1380f a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCNT11"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:baf00b20-b219-43d7-bf25-8a4e1a77abac,
+        br:f162bdcb-ac72-4d28-a053-8b332e40a196 ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCNT11" ;
+    v-edu:order 11 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Selecionar e mobilizar intencionalmente conhecimentos e recursos das Ciências da Natureza para desenvolver um projeto pessoal ou um empreendimento produtivo."@pt-BR .
+
+br:2bad66b3-5aa7-4b8e-beb8-a62e83269f2f a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCG09"^^br:itineraryCode ;
+    skos:note "HABILIDADES RELACIONADAS À CONVIVÊNCIA E ATUAÇÃO SOCIOCULTURAL"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:e09f999c-2719-48fc-b5c5-7394f3eb6469 ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCG09" ;
+    v-edu:order 9 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Participar ativamente da proposição, implementação e avaliação de solução para problemas socioculturais e/ou ambientais em nível local, regional, nacional e/ou global, corresponsabilizando-se pela realização de ações e projetos voltados ao bem comum."@pt-BR .
+
+br:3a003332-0e49-411a-84b6-8c6f5cf57eb8 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCG08"^^br:itineraryCode ;
+    skos:note "HABILIDADES RELACIONADAS À CONVIVÊNCIA E ATUAÇÃO SOCIOCULTURAL"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:e09f999c-2719-48fc-b5c5-7394f3eb6469 ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCG08" ;
+    v-edu:order 8 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Compreender e considerar a situação, a opinião e o sentimento do outro, agindo com empatia, flexibilidade e resiliência para promover o diálogo, a colaboração, a mediação e resolução de conflitos, o combate ao preconceito e a valorização da diversidade."@pt-BR .
+
+br:3ab2ecff-7be4-43f1-9fbd-b29695a257d0 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFMAT07"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:36375efc-c0a3-4699-8bd2-c637242a9cd8,
+        br:e09f999c-2719-48fc-b5c5-7394f3eb6469 ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFMAT07" ;
+    v-edu:order 7 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Identificar e explicar questões socioculturais e ambientais aplicando conhecimentos e habilidades matemáticas para avaliar e tomar decisões em relação ao que foi observado."@pt-BR .
+
+br:4073933d-60e7-4f3d-8328-8ca8e9956abb a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFLGG04"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e,
+        br:34617cb8-f02b-4f2f-b762-39d230997490 ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFLGG04" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Reconhecer produtos e/ou processos criativos por meio de fruição, vivências e reflexão crítica sobre obras ou eventos de diferentes práticas artísticas, culturais e/ou corporais, ampliando o repertório/domínio pessoal sobre o funcionamento e os recursos da(s) língua(s) ou da(s) linguagem(ns)."@pt-BR .
+
+br:4736f124-2385-4f0f-b9fc-2bae92cb4579 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFLGG07"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:34617cb8-f02b-4f2f-b762-39d230997490,
+        br:e09f999c-2719-48fc-b5c5-7394f3eb6469 ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFLGG07" ;
+    v-edu:order 7 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Identificar e explicar questões socioculturais e ambientais passíveis de mediação e intervenção por meio de práticas de linguagem."@pt-BR .
+
+br:47ecbe68-8fae-452b-b8e5-22ce2be6d261 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCNT08"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:e09f999c-2719-48fc-b5c5-7394f3eb6469,
+        br:f162bdcb-ac72-4d28-a053-8b332e40a196 ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCNT08" ;
+    v-edu:order 8 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Selecionar e mobilizar intencionalmente conhecimentos e recursos das Ciências da Natureza para propor ações individuais e/ou coletivas de mediação e intervenção sobre problemas socioculturais e problemas ambientais."@pt-BR .
+
+br:4c5c163f-5d12-426d-9720-a2f0ae075390 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFFTP10"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:2690fa0b-dcb9-4f11-a490-3a34bebeaea4,
+        br:baf00b20-b219-43d7-bf25-8a4e1a77abac ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFFTP10" ;
+    v-edu:order 10 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Avaliar as relações entre a formação escolar, geral e profissional, e a construção da carreira profissional, analisando as características do estágio, do programa de aprendizagem profissional, do programa de trainee, para identificar os programas alinhados a cada objetivo profissional."@pt-BR .
+
+br:4eaa12f3-f238-4c32-a798-a836c6ed499d a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCHS12"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:baf00b20-b219-43d7-bf25-8a4e1a77abac,
+        br:fb31d17e-e31e-45c5-8d45-720ae2edbc83 ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCHS12" ;
+    v-edu:order 12 ;
+    v-edu:sourcePage 8 ;
+    v-edu:statement "Desenvolver projetos pessoais ou produtivos, utilizando as Ciências Humanas e Sociais Aplicadas para formular propostas concretas, articuladas com o projeto de vida, em âmbito local, regional, nacional e/ou global."@pt-BR .
+
+br:5b8899fe-5ea5-4241-a95e-49b0cf4ed1c3 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFFTP01"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:2690fa0b-dcb9-4f11-a490-3a34bebeaea4,
+        br:349aa150-4956-410a-8592-9a7b70721fa8 ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFFTP01" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Investigar, analisar e resolver problemas do cotidiano pessoal, da escola e do trabalho, considerando dados e informações disponíveis em diferentes mídias, planejando, desenvolvendo e avaliando as atividades realizadas, compreendendo a proposição de soluções para o problema identificado, a descrição de proposições lógicas por meio de fluxogramas, a aplicação de variáveis e constantes, a aplicação de operadores lógicos, de operadores aritméticos, de laços de repetição, de decisão e de condição."@pt-BR .
+
+br:5ba557e6-fad0-44b4-9ec3-fb45f71fda5c a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCHS03"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:349aa150-4956-410a-8592-9a7b70721fa8,
+        br:fb31d17e-e31e-45c5-8d45-720ae2edbc83 ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCHS03" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Selecionar e sistematizar, com base em estudos e/ou pesquisas (bibliográfica, exploratória, de campo, experimental etc.) em fontes confiáveis, informações sobre temas e processos de natureza histórica, social, econômica, filosófica, política e/ou cultural, em âmbito local, regional, nacional e/ou global, identificando os diversos pontos de vista e posicionando-se mediante argumentação, com o cuidado de citar as fontes dos recursos utilizados na pesquisa e buscando apresentar conclusões com o uso de diferentes mídias."@pt-BR .
+
+br:62debac8-5f84-4082-a47b-74c4d7e214c0 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFMAT04"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e,
+        br:36375efc-c0a3-4699-8bd2-c637242a9cd8 ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFMAT04" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Reconhecer produtos e/ou processos criativos por meio de fruição, vivências e reflexão crítica na produção do conhecimento matemático e sua aplicação no desenvolvimento de processos tecnológicos diversos."@pt-BR .
+
+br:6b747e12-869d-447e-80c7-27774e933057 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCG04"^^br:itineraryCode ;
+    skos:note "HABILIDADES RELACIONADAS AO PENSAR E FAZER CRIATIVO"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCG04" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Reconhecer e analisar diferentes manifestações criativas, artísticas e culturais, por meio de vivências presenciais e virtuais que ampliem a visão de mundo, sensibilidade, criticidade e criatividade."@pt-BR .
+
+br:6c540ac0-f047-4447-9868-51b9644a22de a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFLGG10"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:34617cb8-f02b-4f2f-b762-39d230997490,
+        br:baf00b20-b219-43d7-bf25-8a4e1a77abac ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFLGG10" ;
+    v-edu:order 10 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Avaliar como oportunidades, conhecimentos e recursos relacionados às várias linguagens podem ser utilizados na concretização de projetos pessoais ou produtivos, considerando as diversas tecnologias disponíveis e os impactos socioambientais."@pt-BR .
+
+br:6c7885cb-5b7f-4bfd-91e0-edc0e8fa23bd a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFFTP02"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:2690fa0b-dcb9-4f11-a490-3a34bebeaea4,
+        br:349aa150-4956-410a-8592-9a7b70721fa8 ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFFTP02" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Levantar e testar hipóteses para resolver problemas do cotidiano pessoal, da escola e do trabalho, utilizando procedimentos e linguagens adequados à investigação científica."@pt-BR .
+
+br:706bf1ab-d70e-4db6-89af-bb550d90572e a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFLGG03"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:34617cb8-f02b-4f2f-b762-39d230997490,
+        br:349aa150-4956-410a-8592-9a7b70721fa8 ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFLGG03" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Selecionar e sistematizar, com base em estudos e/ou pesquisas (bibliográfica, exploratória, de campo, experimental etc.) em fontes confiáveis, informações sobre português brasileiro, língua(s) e/ou linguagem(ns) específicas, visando fundamentar reflexões e hipóteses sobre a organização, o funcionamento e/ou os efeitos de sentido de enunciados e discursos materializados nas diversas línguas e linguagens (imagens estáticas e em movimento; música; linguagens corporais e do movimento, entre outras), identificando os diversos pontos de vista e posicionando-se mediante argumentação, com o cuidado de citar as fontes dos recursos utilizados na pesquisa e buscando apresentar conclusões com o uso de diferentes mídias."@pt-BR .
+
+br:71f7e0d3-7d28-4166-ad12-228f99bf72a1 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCHS01"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:349aa150-4956-410a-8592-9a7b70721fa8,
+        br:fb31d17e-e31e-45c5-8d45-720ae2edbc83 ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCHS01" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Investigar e analisar situações-problema envolvendo temas e processos de natureza histórica, social, econômica, filosófica, política e/ou cultural, em âmbito local, regional, nacional e/ou global, considerando dados e informações disponíveis em diferentes mídias."@pt-BR .
+
+br:7219e42e-17d1-4337-95be-d392157b287b a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFLGG09"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:34617cb8-f02b-4f2f-b762-39d230997490,
+        br:e09f999c-2719-48fc-b5c5-7394f3eb6469 ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFLGG09" ;
+    v-edu:order 9 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Propor e testar estratégias de mediação e intervenção sociocultural e ambiental, selecionando adequadamente elementos das diferentes linguagens."@pt-BR .
+
+br:72606f0e-b372-48cb-b697-088da165189a a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCHS11"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:baf00b20-b219-43d7-bf25-8a4e1a77abac,
+        br:fb31d17e-e31e-45c5-8d45-720ae2edbc83 ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCHS11" ;
+    v-edu:order 11 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Selecionar e mobilizar intencionalmente conhecimentos e recursos das Ciências Humanas e Sociais Aplicadas para desenvolver um projeto pessoal ou um empreendimento produtivo, em âmbito local, regional, nacional e/ou global."@pt-BR .
+
+br:73d81987-eeec-4267-a41f-7d68236358e3 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCHS05"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e,
+        br:fb31d17e-e31e-45c5-8d45-720ae2edbc83 ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCHS05" ;
+    v-edu:order 5 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Selecionar e mobilizar intencionalmente recursos criativos para resolver problemas reais relacionados a temas e processos de natureza histórica, social, econômica, filosófica, política e/ou cultural, em âmbito local, regional, nacional e/ou global."@pt-BR .
+
+br:78f60ee9-2e50-4dd8-89af-7f82d7e26560 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCNT04"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e,
+        br:f162bdcb-ac72-4d28-a053-8b332e40a196 ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCNT04" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Reconhecer produtos e/ou processos criativos por meio de fruição, vivências e reflexão crítica sobre a dinâmica dos fenômenos naturais e/ou de processos tecnológicos, com ou sem o uso de dispositivos e aplicativos digitais (como softwares de simulação e de realidade virtual, entre outros)."@pt-BR .
+
+br:7f0b4ae2-9a1e-4e52-96e0-73bad21edf36 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCG05"^^br:itineraryCode ;
+    skos:note "HABILIDADES RELACIONADAS AO PENSAR E FAZER CRIATIVO"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCG05" ;
+    v-edu:order 5 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Questionar, modificar e adaptar ideias existentes e criar propostas, obras ou soluções criativas, originais ou inovadoras, avaliando e assumindo riscos para lidar com as incertezas e colocá-las em prática."@pt-BR .
+
+br:8001872d-158c-4da7-98c8-806e50ac384b a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCNT01"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:349aa150-4956-410a-8592-9a7b70721fa8,
+        br:f162bdcb-ac72-4d28-a053-8b332e40a196 ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCNT01" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Investigar e analisar situações-problema e variáveis que interferem na dinâmica de fenômenos da natureza e/ou de processos tecnológicos, considerando dados e informações disponíveis em diferentes mídias, com ou sem o uso de dispositivos e aplicativos digitais."@pt-BR .
+
+br:8391f35e-9e66-42c9-8ae7-92ca2f326ebd a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCG11"^^br:itineraryCode ;
+    skos:note "HABILIDADES RELACIONADAS AO AUTOCONHECIMENTO, EMPREENDEDORISMO E PROJETO DE VIDA"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:baf00b20-b219-43d7-bf25-8a4e1a77abac ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCG11" ;
+    v-edu:order 11 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Utilizar estratégias de planejamento, organização e empreendedorismo para estabelecer e adaptar metas, identificar caminhos, mobilizar apoios e recursos, para realizar projetos pessoais e produtivos com foco, persistência e efetividade."@pt-BR .
+
+br:841f2986-371f-49dc-b260-ebbb0c1625b1 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFLGG08"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:34617cb8-f02b-4f2f-b762-39d230997490,
+        br:e09f999c-2719-48fc-b5c5-7394f3eb6469 ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFLGG08" ;
+    v-edu:order 8 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Selecionar e mobilizar intencionalmente conhecimentos e recursos das práticas de linguagem para propor ações individuais e/ou coletivas de mediação e intervenção sobre formas de interação e de atuação social, artístico-cultural ou ambiental, visando colaborar para o convívio democrático e republicano com a diversidade humana e para o cuidado com o meio ambiente."@pt-BR .
+
+br:84d8016d-edb7-4f59-8172-44867eeb3c16 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCNT06"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e,
+        br:f162bdcb-ac72-4d28-a053-8b332e40a196 ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCNT06" ;
+    v-edu:order 6 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Propor e testar soluções éticas, estéticas, criativas e inovadoras para problemas reais, considerando a aplicação de design de soluções e o uso de tecnologias digitais, programação e/ou pensamento computacional que apoiem a construção de protótipos, dispositivos e/ou equipamentos, com o intuito de melhorar a qualidade de vida e/ou os processos produtivos."@pt-BR .
+
+br:86018af7-98f9-4343-86d9-f24ce90eaad4 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCG06"^^br:itineraryCode ;
+    skos:note "HABILIDADES RELACIONADAS AO PENSAR E FAZER CRIATIVO"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCG06" ;
+    v-edu:order 6 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Difundir novas ideias, propostas, obras ou soluções por meio de diferentes linguagens, mídias e plataformas, analógicas e digitais, com confiança e coragem, assegurando que alcancem os interlocutores pretendidos."@pt-BR .
+
+br:873b0d3b-0e29-45ff-955a-073f83b54d0e a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCHS02"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:349aa150-4956-410a-8592-9a7b70721fa8,
+        br:fb31d17e-e31e-45c5-8d45-720ae2edbc83 ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCHS02" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Levantar e testar hipóteses sobre temas e processos de natureza histórica, social, econômica, filosófica, política e/ou cultural, em âmbito local, regional, nacional e/ou global, contextualizando os conhecimentos em sua realidade local e utilizando procedimentos e linguagens adequados à investigação científica."@pt-BR .
+
+br:8c1cd970-b947-4744-9f21-6cbd92b105e6 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCG02"^^br:itineraryCode ;
+    skos:note "HABILIDADES RELACIONADAS AO PENSAR E FAZER CIENTÍFICO"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:349aa150-4956-410a-8592-9a7b70721fa8 ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCG02" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Posicionar-se com base em critérios científicos, éticos e estéticos, utilizando dados, fatos e evidências para respaldar conclusões, opiniões e argumentos, por meio de afirmações claras, ordenadas, coerentes e compreensíveis, sempre respeitando valores universais, como liberdade, democracia, justiça social, pluralidade, solidariedade e sustentabilidade."@pt-BR .
+
+br:90cb16a4-16b7-4bb3-ac38-89a8aafa4437 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCHS10"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:baf00b20-b219-43d7-bf25-8a4e1a77abac,
+        br:fb31d17e-e31e-45c5-8d45-720ae2edbc83 ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCHS10" ;
+    v-edu:order 10 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Avaliar como oportunidades, conhecimentos e recursos relacionados às Ciências Humanas e Sociais Aplicadas podem ser utilizadas na concretização de projetos pessoais ou produtivos, em âmbito local, regional, nacional e/ou global, considerando as diversas tecnologias disponíveis, os impactos socioambientais, os direitos humanos e a promoção da cidadania."@pt-BR .
+
+br:9167e216-3c42-4b43-b6d4-d6fd2b35401e a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFMAT11"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:36375efc-c0a3-4699-8bd2-c637242a9cd8,
+        br:baf00b20-b219-43d7-bf25-8a4e1a77abac ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFMAT11" ;
+    v-edu:order 11 ;
+    v-edu:sourcePage 8 ;
+    v-edu:statement "Selecionar e mobilizar intencionalmente conhecimentos e recursos da Matemática para desenvolver um projeto pessoal ou um empreendimento produtivo."@pt-BR .
+
+br:916ce6f9-9f73-420b-aaf2-cc4376f7f756 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFLGG05"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e,
+        br:34617cb8-f02b-4f2f-b762-39d230997490 ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFLGG05" ;
+    v-edu:order 5 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Selecionar e mobilizar intencionalmente, em um ou mais campos de atuação social, recursos criativos de diferentes línguas e linguagens (imagens estáticas e em movimento; música; linguagens corporais e do movimento, entre outras), para participar de projetos e/ou processos criativos."@pt-BR .
+
+br:9455a905-d8ef-4a27-9f4b-d5c51626a58b a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCNT09"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:e09f999c-2719-48fc-b5c5-7394f3eb6469,
+        br:f162bdcb-ac72-4d28-a053-8b332e40a196 ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCNT09" ;
+    v-edu:order 9 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Propor e testar estratégias de mediação e intervenção para resolver problemas de natureza sociocultural e de natureza ambiental relacionados às Ciências da Natureza."@pt-BR .
+
+br:95928d08-6b90-4acc-a217-4532ed37bdce a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCG01"^^br:itineraryCode ;
+    skos:note "HABILIDADES RELACIONADAS AO PENSAR E FAZER CIENTÍFICO"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:349aa150-4956-410a-8592-9a7b70721fa8 ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCG01" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Identificar, selecionar, processar e analisar dados, fatos e evidências com curiosidade, atenção, criticidade e ética, inclusive utilizando o apoio de tecnologias digitais."@pt-BR .
+
+br:9601d778-7aad-466c-873a-24ad5dd249e1 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFFTP05"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e,
+        br:2690fa0b-dcb9-4f11-a490-3a34bebeaea4 ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFFTP05" ;
+    v-edu:order 5 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Selecionar e mobilizar intencionalmente recursos criativos para resolver problemas reais relacionados à produtividade, à colaboração e/ou à comunicação."@pt-BR .
+
+br:96ea52f9-42b9-44ef-9f9c-f6aa79cd74ef a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFMAT01"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:349aa150-4956-410a-8592-9a7b70721fa8,
+        br:36375efc-c0a3-4699-8bd2-c637242a9cd8 ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFMAT01" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Investigar e analisar situações-problema identificando e selecionando conhecimentos matemáticos relevantes para uma dada situação, elaborando modelos para sua representação."@pt-BR .
+
+br:9879ecbe-ce24-4847-80ab-457487539215 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFLGG12"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:34617cb8-f02b-4f2f-b762-39d230997490,
+        br:baf00b20-b219-43d7-bf25-8a4e1a77abac ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFLGG12" ;
+    v-edu:order 12 ;
+    v-edu:sourcePage 8 ;
+    v-edu:statement "Desenvolver projetos pessoais ou produtivos, utilizando as práticas de linguagens socialmente relevantes, em diferentes campos de atuação, para formular propostas concretas, articuladas com o projeto de vida."@pt-BR .
+
+br:98e17b8c-e6b0-4a07-993b-23da69fabc75 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCHS07"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:e09f999c-2719-48fc-b5c5-7394f3eb6469,
+        br:fb31d17e-e31e-45c5-8d45-720ae2edbc83 ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCHS07" ;
+    v-edu:order 7 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Identificar e explicar situações em que ocorram conflitos, desequilíbrios e ameaças a grupos sociais, à diversidade de modos de vida, às diferentes identidades culturais e ao meio ambiente, em âmbito local, regional, nacional e/ou global, com base em fenômenos relacionados às Ciências Humanas e Sociais Aplicadas."@pt-BR .
+
+br:9c1dd23c-31df-49be-852f-1502a93f9469 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCNT02"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:349aa150-4956-410a-8592-9a7b70721fa8,
+        br:f162bdcb-ac72-4d28-a053-8b332e40a196 ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCNT02" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Levantar e testar hipóteses sobre variáveis que interferem na dinâmica de fenômenos da natureza e/ou de processos tecnológicos, com ou sem o uso de dispositivos e aplicativos digitais, utilizando procedimentos e linguagens adequados à investigação científica."@pt-BR .
+
+br:a20c8721-e6b6-4b4e-a79d-0814ba31122f a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFFTP09"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:2690fa0b-dcb9-4f11-a490-3a34bebeaea4,
+        br:e09f999c-2719-48fc-b5c5-7394f3eb6469 ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFFTP09" ;
+    v-edu:order 9 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Propor e testar estratégias de mediação e intervenção para atuar em equipes de forma colaborativa, respeitando as diferenças individuais e socioculturais, níveis hierárquicos, as ideias propostas para a discussão e a contribuição necessária para o alcance dos objetivos da equipe, desenvolvendo uma avaliação crítica dos desempenhos individuais de acordo com critérios estabelecidos e o feedback aos seus pares, tendo em vista a melhoria de desempenhos e a conservação ambiental."@pt-BR .
+
+br:a730bd58-47bf-4db7-ae23-90d57970bc4f a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFMAT10"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:36375efc-c0a3-4699-8bd2-c637242a9cd8,
+        br:baf00b20-b219-43d7-bf25-8a4e1a77abac ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFMAT10" ;
+    v-edu:order 10 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Avaliar como oportunidades, conhecimentos e recursos relacionados à Matemática podem ser utilizados na concretização de projetos pessoais ou produtivos, considerando as diversas tecnologias disponíveis e os impactos socioambientais."@pt-BR .
+
+br:ab009162-8770-4505-952c-3073aee48ad9 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCG10"^^br:itineraryCode ;
+    skos:note "HABILIDADES RELACIONADAS AO AUTOCONHECIMENTO, EMPREENDEDORISMO E PROJETO DE VIDA"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:baf00b20-b219-43d7-bf25-8a4e1a77abac ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCG10" ;
+    v-edu:order 10 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Reconhecer e utilizar qualidades e fragilidades pessoais com confiança para superar desafios e alcançar objetivos pessoais e profissionais, agindo de forma proativa e empreendedora e perseverando em situações de estresse, frustração, fracasso e adversidade."@pt-BR .
+
+br:af25e057-317c-494a-9ebb-9fd258f0496c a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFFTP11"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:2690fa0b-dcb9-4f11-a490-3a34bebeaea4,
+        br:baf00b20-b219-43d7-bf25-8a4e1a77abac ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFFTP11" ;
+    v-edu:order 11 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Selecionar e mobilizar intencionalmente conhecimentos sobre o mundo do trabalho para desenvolver um projeto pessoal, profissional ou um empreendimento produtivo, estabelecendo objetivos e metas, avaliando as condições e recursos necessários para seu alcance e definindo um modelo de negócios."@pt-BR .
+
+br:b500888b-4388-4881-8775-039637262c85 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFLGG01"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:34617cb8-f02b-4f2f-b762-39d230997490,
+        br:349aa150-4956-410a-8592-9a7b70721fa8 ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFLGG01" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Investigar e analisar a organização, o funcionamento e/ou os efeitos de sentido de enunciados e discursos materializados nas diversas línguas e linguagens (imagens estáticas e em movimento; música; linguagens corporais e do movimento, entre outras), situando-os no contexto de um ou mais campos de atuação social e considerando dados e informações disponíveis em diferentes mídias."@pt-BR .
+
+br:b811db4e-b366-428a-9397-0863a5cbb475 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFMAT03"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:349aa150-4956-410a-8592-9a7b70721fa8,
+        br:36375efc-c0a3-4699-8bd2-c637242a9cd8 ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFMAT03" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Selecionar e sistematizar, com base em estudos e/ou pesquisas (bibliográfica, exploratória, de campo, experimental etc.) em fontes confiáveis, informações sobre a contribuição da Matemática na explicação de fenômenos de natureza científica, social, profissional, cultural, de processos tecnológicos, identificando os diversos pontos de vista e posicionando-se mediante argumentação, com o cuidado de citar as fontes dos recursos utilizados na pesquisa e buscando apresentar conclusões com o uso de diferentes mídias."@pt-BR .
+
+br:bd440ef4-374d-456f-95be-c478bb832901 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFFTP12"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:2690fa0b-dcb9-4f11-a490-3a34bebeaea4,
+        br:baf00b20-b219-43d7-bf25-8a4e1a77abac ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFFTP12" ;
+    v-edu:order 12 ;
+    v-edu:sourcePage 8 ;
+    v-edu:statement "Empreender projetos pessoais ou produtivos, considerando o contexto local, regional, nacional e/ou global, o próprio potencial, as características dos cursos de qualificação e dos cursos técnicos, do domínio de idiomas relevantes para o mundo do trabalho, identificando as oportunidades de formação profissional existentes no mundo do trabalho e o alinhamento das oportunidades ao projeto de vida."@pt-BR .
+
+br:bdc59659-a9df-42ae-b617-4f24e95b6d79 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCG03"^^br:itineraryCode ;
+    skos:note "HABILIDADES RELACIONADAS AO PENSAR E FAZER CIENTÍFICO"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:349aa150-4956-410a-8592-9a7b70721fa8 ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCG03" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Utilizar informações, conhecimentos e ideias resultantes de investigações científicas para criar ou propor soluções para problemas diversos."@pt-BR .
+
+br:c4f9d9c3-da07-4b6f-9b3b-4252d1545c0a a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFFTP08"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:2690fa0b-dcb9-4f11-a490-3a34bebeaea4,
+        br:e09f999c-2719-48fc-b5c5-7394f3eb6469 ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFFTP08" ;
+    v-edu:order 8 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Selecionar e mobilizar intencionalmente conhecimentos sobre o mundo do trabalho, demonstrando comprometimento em suas atividades pessoais e profissionais, realizando as atividades dentro dos prazos estabelecidos, o cumprimento de suas atribuições na equipe de forma colaborativa, valorizando as diferenças socioculturais e a conservação ambiental."@pt-BR .
+
+br:c82a3ca8-7894-4999-84ab-8bdcc60cc6f9 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFMAT08"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:36375efc-c0a3-4699-8bd2-c637242a9cd8,
+        br:e09f999c-2719-48fc-b5c5-7394f3eb6469 ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFMAT08" ;
+    v-edu:order 8 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Selecionar e mobilizar intencionalmente conhecimentos e recursos matemáticos para propor ações individuais e/ou coletivas de mediação e intervenção sobre problemas socioculturais e problemas ambientais."@pt-BR .
+
+br:c9c8a040-e1ab-43af-be9f-f35322b93087 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFMAT02"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:349aa150-4956-410a-8592-9a7b70721fa8,
+        br:36375efc-c0a3-4699-8bd2-c637242a9cd8 ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFMAT02" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Levantar e testar hipóteses sobre variáveis que interferem na explicação ou resolução de uma situação-problema elaborando modelos com a linguagem matemática para analisá-la e avaliar sua adequação em termos de possíveis limitações, eficiência e possibilidades de generalização."@pt-BR .
+
+br:cb5852aa-0584-40bd-b486-f241fec9d84d a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCNT07"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:e09f999c-2719-48fc-b5c5-7394f3eb6469,
+        br:f162bdcb-ac72-4d28-a053-8b332e40a196 ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCNT07" ;
+    v-edu:order 7 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Identificar e explicar questões socioculturais e ambientais relacionadas a fenômenos físicos, químicos e/ou biológicos."@pt-BR .
+
+br:ce49e135-d474-4006-b1d2-33c779d208a9 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCNT05"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e,
+        br:f162bdcb-ac72-4d28-a053-8b332e40a196 ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCNT05" ;
+    v-edu:order 5 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Selecionar e mobilizar intencionalmente recursos criativos relacionados às Ciências da Natureza para resolver problemas reais do ambiente e da sociedade, explorando e contrapondo diversas fontes de informação."@pt-BR .
+
+br:d10ba335-34f0-404b-bd3b-9ad2891c1284 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFMAT09"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:36375efc-c0a3-4699-8bd2-c637242a9cd8,
+        br:e09f999c-2719-48fc-b5c5-7394f3eb6469 ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFMAT09" ;
+    v-edu:order 9 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Propor e testar estratégias de mediação e intervenção para resolver problemas de natureza sociocultural e de natureza ambiental relacionados à Matemática."@pt-BR .
+
+br:d3b25084-ae4e-46a3-bdd5-79bd0795a229 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCG07"^^br:itineraryCode ;
+    skos:note "HABILIDADES RELACIONADAS À CONVIVÊNCIA E ATUAÇÃO SOCIOCULTURAL"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:e09f999c-2719-48fc-b5c5-7394f3eb6469 ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCG07" ;
+    v-edu:order 7 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Reconhecer e analisar questões sociais, culturais e ambientais diversas, identificando e incorporando valores importantes para si e para o coletivo que assegurem a tomada de decisões conscientes, consequentes, colaborativas e responsáveis."@pt-BR .
+
+br:d4868524-a84d-4fde-ab71-973217c3b7fa a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCNT10"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:baf00b20-b219-43d7-bf25-8a4e1a77abac,
+        br:f162bdcb-ac72-4d28-a053-8b332e40a196 ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCNT10" ;
+    v-edu:order 10 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Avaliar como oportunidades, conhecimentos e recursos relacionados às Ciências da Natureza podem ser utilizados na concretização de projetos pessoais ou produtivos, considerando as diversas tecnologias disponíveis e os impactos socioambientais."@pt-BR .
+
+br:e02f0066-4443-40b5-8e7b-38834edca46c a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCG12"^^br:itineraryCode ;
+    skos:note "HABILIDADES RELACIONADAS AO AUTOCONHECIMENTO, EMPREENDEDORISMO E PROJETO DE VIDA"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:baf00b20-b219-43d7-bf25-8a4e1a77abac ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCG12" ;
+    v-edu:order 12 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Refletir continuamente sobre seu próprio desenvolvimento e sobre seus objetivos presentes e futuros, identificando aspirações e oportunidades, inclusive relacionadas ao mundo do trabalho, que orientem escolhas, esforços e ações em relação à sua vida pessoal, profissional e cidadã."@pt-BR .
+
+br:e04c83ac-cbe1-480a-bdd6-0c7947a9cccf a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFLGG02"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:34617cb8-f02b-4f2f-b762-39d230997490,
+        br:349aa150-4956-410a-8592-9a7b70721fa8 ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFLGG02" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Levantar e testar hipóteses sobre a organização, o funcionamento e/ou os efeitos de sentido de enunciados e discursos materializados nas diversas línguas e linguagens (imagens estáticas e em movimento; música; linguagens corporais e do movimento, entre outras), situando-os no contexto de um ou mais campos de atuação social e utilizando procedimentos e linguagens adequados à investigação científica."@pt-BR .
+
+br:e4f9f892-a086-4e5c-b24b-bd39305a93a3 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFLGG11"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:34617cb8-f02b-4f2f-b762-39d230997490,
+        br:baf00b20-b219-43d7-bf25-8a4e1a77abac ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFLGG11" ;
+    v-edu:order 11 ;
+    v-edu:sourcePage 8 ;
+    v-edu:statement "Selecionar e mobilizar intencionalmente conhecimentos e recursos das práticas de linguagem para desenvolver um projeto pessoal ou um empreendimento produtivo."@pt-BR .
+
+br:e6b293c4-0d65-41bb-bf37-2455a7513b1a a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFFTP07"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:2690fa0b-dcb9-4f11-a490-3a34bebeaea4,
+        br:e09f999c-2719-48fc-b5c5-7394f3eb6469 ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFFTP07" ;
+    v-edu:order 7 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Identificar e explicar normas e valores sociais relevantes à convivência cidadã no trabalho, considerando os seus próprios valores e crenças, suas aspirações profissionais, avaliando o próprio comportamento frente ao meio em que está inserido, a importância do respeito às diferenças individuais e a preservação do meio ambiente."@pt-BR .
+
+br:ed9102d8-2483-4338-b22e-f01f0c6a17a1 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCNT03"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:349aa150-4956-410a-8592-9a7b70721fa8,
+        br:f162bdcb-ac72-4d28-a053-8b332e40a196 ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCNT03" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 6 ;
+    v-edu:statement "Selecionar e sistematizar, com base em estudos e/ou pesquisas (bibliográfica, exploratória, de campo, experimental etc.) em fontes confiáveis, informações sobre a dinâmica dos fenômenos da natureza e/ou de processos tecnológicos, identificando os diversos pontos de vista e posicionando-se mediante argumentação, com o cuidado de citar as fontes dos recursos utilizados na pesquisa e buscando apresentar conclusões com o uso de diferentes mídias."@pt-BR .
+
+br:f048e9be-808b-40b6-b200-a67489b98a7c a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCHS04"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e,
+        br:fb31d17e-e31e-45c5-8d45-720ae2edbc83 ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCHS04" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Reconhecer produtos e/ou processos criativos por meio de fruição, vivências e reflexão crítica sobre temas e processos de natureza histórica, social, econômica, filosófica, política e/ou cultural, em âmbito local, regional, nacional e/ou global."@pt-BR .
+
+br:f3af0df3-1f54-4320-83ea-8847359eef3f a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFCHS08"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:e09f999c-2719-48fc-b5c5-7394f3eb6469,
+        br:fb31d17e-e31e-45c5-8d45-720ae2edbc83 ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFCHS08" ;
+    v-edu:order 8 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Selecionar e mobilizar intencionalmente conhecimentos e recursos das Ciências Humanas e Sociais Aplicadas para propor ações individuais e/ou coletivas de mediação e intervenção sobre problemas de natureza sociocultural e de natureza ambiental, em âmbito local, regional, nacional e/ou global, baseadas no respeito às diferenças, na escuta, na empatia e na responsabilidade socioambiental."@pt-BR .
+
+br:f3ecaa60-b930-43c0-b202-264a993231a5 a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFLGG06"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e,
+        br:34617cb8-f02b-4f2f-b762-39d230997490 ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFLGG06" ;
+    v-edu:order 6 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Propor e testar soluções éticas, estéticas, criativas e inovadoras para problemas reais, utilizando as diversas línguas e linguagens (imagens estáticas e em movimento; línguas; linguagens corporais e do movimento, entre outras), em um ou mais campos de atuação social, combatendo a estereotipia, o lugar-comum e o clichê."@pt-BR .
+
+br:f40c8981-947f-4308-9849-fcbda7ed14fd a v-edu:LearningObjective ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:notation "EMIFMAT06"^^br:itineraryCode ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inGrouping br:11503681-5f6f-48c2-b0e2-2d571bf6d04e,
+        br:36375efc-c0a3-4699-8bd2-c637242a9cd8 ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/EMIFMAT06" ;
+    v-edu:order 6 ;
+    v-edu:sourcePage 7 ;
+    v-edu:statement "Propor e testar soluções éticas, estéticas, criativas e inovadoras para problemas reais, considerando a aplicação dos conhecimentos matemáticos associados ao domínio de operações e relações matemáticas simbólicas e formais, de modo a desenvolver novas abordagens e estratégias para enfrentar novas situações."@pt-BR .
+
+br:b6f25c1d-d025-4091-8ede-4ebfd3df3fe5 a v-edu:LegalAct ;
+    dcterms:date "2018-12-28"^^xsd:date ;
+    dcterms:description "Estabelece os referenciais para elaboração dos itinerários formativos conforme preveem as Diretrizes Nacionais do Ensino Médio."@pt-BR ;
+    dcterms:identifier "BR-POR-MEC-1432-2018" ;
+    dcterms:title "Portaria MEC nº 1.432, de 28 de dezembro de 2018"@pt-BR ;
+    v-edu:coversLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:lookupKey "ato/BR-POR-MEC-1432-2018" ;
+    v-edu:originalUrl "https://abmes.org.br/public/arquivos/legislacoes/Portaria-MEC-1432-2018-12-28.pdf"^^xsd:anyURI .
+
+br:2690fa0b-dcb9-4f11-a490-3a34bebeaea4 a v-edu:Grouping ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:prefLabel "Formação Técnica e Profissional"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasGroupingType brg:formative-itinerary ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/org/em/itinerario-formativo/formacao-tecnica-e-profissional" .
+
+br:34617cb8-f02b-4f2f-b762-39d230997490 a v-edu:Grouping ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:prefLabel "Área de Linguagens e suas Tecnologias"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasGroupingType brg:formative-itinerary ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/org/em/itinerario-formativo/area-de-linguagens-e-suas-tecnologias" .
+
+br:36375efc-c0a3-4699-8bd2-c637242a9cd8 a v-edu:Grouping ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:prefLabel "Área de Matemática e suas Tecnologias"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasGroupingType brg:formative-itinerary ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/org/em/itinerario-formativo/area-de-matematica-e-suas-tecnologias" .
+
+br:f162bdcb-ac72-4d28-a053-8b332e40a196 a v-edu:Grouping ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:prefLabel "Área de Ciências da Natureza e suas Tecnologias"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasGroupingType brg:formative-itinerary ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/org/em/itinerario-formativo/area-de-ciencias-da-natureza-e-suas-tecnologias" .
+
+br:fb31d17e-e31e-45c5-8d45-720ae2edbc83 a v-edu:Grouping ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:prefLabel "Área de Ciências Humanas e Sociais Aplicadas"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasGroupingType brg:formative-itinerary ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/org/em/itinerario-formativo/area-de-ciencias-humanas-e-sociais-aplicadas" .
+
+br:11503681-5f6f-48c2-b0e2-2d571bf6d04e a v-edu:Grouping ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:prefLabel "Processos Criativos"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasGroupingType brg:structuring-axis ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/org/em/eixo-estruturante/processos-criativos" .
+
+br:349aa150-4956-410a-8592-9a7b70721fa8 a v-edu:Grouping ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:prefLabel "Investigação Científica"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasGroupingType brg:structuring-axis ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/org/em/eixo-estruturante/investigacao-cientifica" .
+
+br:baf00b20-b219-43d7-bf25-8a4e1a77abac a v-edu:Grouping ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:prefLabel "Empreendedorismo"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasGroupingType brg:structuring-axis ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/org/em/eixo-estruturante/empreendedorismo" .
+
+br:e09f999c-2719-48fc-b5c5-7394f3eb6469 a v-edu:Grouping ;
+    skos:inScheme br:c7006cbf-ff18-420c-bc78-2268932a1364 ;
+    skos:prefLabel "Mediação e Intervenção Sociocultural"@pt-BR ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:hasGroupingType brg:structuring-axis ;
+    v-edu:lookupKey "referenciais-itinerarios-2018/org/em/eixo-estruturante/mediacao-e-intervencao-sociocultural" .
+
+br:c7006cbf-ff18-420c-bc78-2268932a1364 a v-edu:Framework ;
+    dcterms:title "Referenciais Curriculares para a Elaboração de Itinerários Formativos"@pt-BR ;
+    v-edu:complements br:c4691dc6-aea2-4e1a-ab44-a091f04f8f65 ;
+    v-edu:establishedBy br:b6f25c1d-d025-4091-8ede-4ebfd3df3fe5 ;
+    v-edu:extractedFrom br:9ff18edc-f41d-47e6-a6db-4ada38f39928 ;
+    v-edu:inJurisdiction br:jurisdiction ;
+    v-edu:lookupKey "referenciais-itinerarios-2018" .
+
+br:9ff18edc-f41d-47e6-a6db-4ada38f39928 a v-edu:SourceDocument ;
+    dcterms:title "Portaria-MEC-1432-2018-12-28.pdf" ;
+    v-edu:originalUrl "https://abmes.org.br/public/arquivos/legislacoes/Portaria-MEC-1432-2018-12-28.pdf"^^xsd:anyURI ;
+    v-edu:sha256 "f76907f5a7d8328dd9c372099fe1603f679ada52ded1ff70e1df651fe1979558" .
+

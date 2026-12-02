@@ -1,0 +1,1750 @@
+{
+ "from": "curriculo-paulista-em-2020",
+ "to": "bncc-2018",
+ "rule": "target derived from the code, as the Currículo Paulista states; texts compared after removing case, spacing and punctuation",
+ "counts": {
+  "same_code / identical": 174,
+  "unfolded / reworded": 16,
+  "same_code / reworded": 3
+ },
+ "bncc_skills_with_no_objective_pointing_to_them": [],
+ "links": [
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG101",
+   "code": "EM13LGG101",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG101",
+   "bncc_code": "EM13LGG101",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG102",
+   "code": "EM13LGG102",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG102",
+   "bncc_code": "EM13LGG102",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG103",
+   "code": "EM13LGG103",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG103",
+   "bncc_code": "EM13LGG103",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG104",
+   "code": "EM13LGG104",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG104",
+   "bncc_code": "EM13LGG104",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG105",
+   "code": "EM13LGG105",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG105",
+   "bncc_code": "EM13LGG105",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP02A",
+   "code": "EM13LP02A",
+   "by_code": "unfolded",
+   "bncc": "bncc-2018/EM13LP02",
+   "bncc_code": "EM13LP02",
+   "text": "reworded",
+   "similarity": 0.453
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP02B",
+   "code": "EM13LP02B",
+   "by_code": "unfolded",
+   "bncc": "bncc-2018/EM13LP02",
+   "bncc_code": "EM13LP02",
+   "text": "reworded",
+   "similarity": 0.592
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP02C",
+   "code": "EM13LP02C",
+   "by_code": "unfolded",
+   "bncc": "bncc-2018/EM13LP02",
+   "bncc_code": "EM13LP02",
+   "text": "reworded",
+   "similarity": 0.449
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP03",
+   "code": "EM13LP03",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP03",
+   "bncc_code": "EM13LP03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP04",
+   "code": "EM13LP04",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP04",
+   "bncc_code": "EM13LP04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP06",
+   "code": "EM13LP06",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP06",
+   "bncc_code": "EM13LP06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP07",
+   "code": "EM13LP07",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP07",
+   "bncc_code": "EM13LP07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP08",
+   "code": "EM13LP08",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP08",
+   "bncc_code": "EM13LP08",
+   "text": "reworded",
+   "similarity": 0.999
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP12",
+   "code": "EM13LP12",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP12",
+   "bncc_code": "EM13LP12",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP13",
+   "code": "EM13LP13",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP13",
+   "bncc_code": "EM13LP13",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP14",
+   "code": "EM13LP14",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP14",
+   "bncc_code": "EM13LP14",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP15",
+   "code": "EM13LP15",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP15",
+   "bncc_code": "EM13LP15",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP16",
+   "code": "EM13LP16",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP16",
+   "bncc_code": "EM13LP16",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP21",
+   "code": "EM13LP21",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP21",
+   "bncc_code": "EM13LP21",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP23",
+   "code": "EM13LP23",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP23",
+   "bncc_code": "EM13LP23",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP24",
+   "code": "EM13LP24",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP24",
+   "bncc_code": "EM13LP24",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP25",
+   "code": "EM13LP25",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP25",
+   "bncc_code": "EM13LP25",
+   "text": "reworded",
+   "similarity": 0.999
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP26A",
+   "code": "EM13LP26A",
+   "by_code": "unfolded",
+   "bncc": "bncc-2018/EM13LP26",
+   "bncc_code": "EM13LP26",
+   "text": "reworded",
+   "similarity": 0.778
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP26B",
+   "code": "EM13LP26B",
+   "by_code": "unfolded",
+   "bncc": "bncc-2018/EM13LP26",
+   "bncc_code": "EM13LP26",
+   "text": "reworded",
+   "similarity": 0.251
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP26C",
+   "code": "EM13LP26C",
+   "by_code": "unfolded",
+   "bncc": "bncc-2018/EM13LP26",
+   "bncc_code": "EM13LP26",
+   "text": "reworded",
+   "similarity": 0.221
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP31",
+   "code": "EM13LP31",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP31",
+   "bncc_code": "EM13LP31",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP38",
+   "code": "EM13LP38",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP38",
+   "bncc_code": "EM13LP38",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP44A",
+   "code": "EM13LP44A",
+   "by_code": "unfolded",
+   "bncc": "bncc-2018/EM13LP44",
+   "bncc_code": "EM13LP44",
+   "text": "reworded",
+   "similarity": 0.592
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP44B",
+   "code": "EM13LP44B",
+   "by_code": "unfolded",
+   "bncc": "bncc-2018/EM13LP44",
+   "bncc_code": "EM13LP44",
+   "text": "reworded",
+   "similarity": 0.381
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP44C",
+   "code": "EM13LP44C",
+   "by_code": "unfolded",
+   "bncc": "bncc-2018/EM13LP44",
+   "bncc_code": "EM13LP44",
+   "text": "reworded",
+   "similarity": 0.407
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP45",
+   "code": "EM13LP45",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP45",
+   "bncc_code": "EM13LP45",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP48",
+   "code": "EM13LP48",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP48",
+   "bncc_code": "EM13LP48",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP49",
+   "code": "EM13LP49",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP49",
+   "bncc_code": "EM13LP49",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP52",
+   "code": "EM13LP52",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP52",
+   "bncc_code": "EM13LP52",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP53",
+   "code": "EM13LP53",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP53",
+   "bncc_code": "EM13LP53",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP54",
+   "code": "EM13LP54",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP54",
+   "bncc_code": "EM13LP54",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG201",
+   "code": "EM13LGG201",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG201",
+   "bncc_code": "EM13LGG201",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG202",
+   "code": "EM13LGG202",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG202",
+   "bncc_code": "EM13LGG202",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG203",
+   "code": "EM13LGG203",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG203",
+   "bncc_code": "EM13LGG203",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG204",
+   "code": "EM13LGG204",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG204",
+   "bncc_code": "EM13LGG204",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP01",
+   "code": "EM13LP01",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP01",
+   "bncc_code": "EM13LP01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP20",
+   "code": "EM13LP20",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP20",
+   "bncc_code": "EM13LP20",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP29",
+   "code": "EM13LP29",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP29",
+   "bncc_code": "EM13LP29",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP36",
+   "code": "EM13LP36",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP36",
+   "bncc_code": "EM13LP36",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP37A",
+   "code": "EM13LP37A",
+   "by_code": "unfolded",
+   "bncc": "bncc-2018/EM13LP37",
+   "bncc_code": "EM13LP37",
+   "text": "reworded",
+   "similarity": 0.851
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP37B",
+   "code": "EM13LP37B",
+   "by_code": "unfolded",
+   "bncc": "bncc-2018/EM13LP37",
+   "bncc_code": "EM13LP37",
+   "text": "reworded",
+   "similarity": 0.076
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP40",
+   "code": "EM13LP40",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP40",
+   "bncc_code": "EM13LP40",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP42",
+   "code": "EM13LP42",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP42",
+   "bncc_code": "EM13LP42",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG301",
+   "code": "EM13LGG301",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG301",
+   "bncc_code": "EM13LGG301",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG302",
+   "code": "EM13LGG302",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG302",
+   "bncc_code": "EM13LGG302",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG303",
+   "code": "EM13LGG303",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG303",
+   "bncc_code": "EM13LGG303",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG304",
+   "code": "EM13LGG304",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG304",
+   "bncc_code": "EM13LGG304",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG305",
+   "code": "EM13LGG305",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG305",
+   "bncc_code": "EM13LGG305",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP05",
+   "code": "EM13LP05",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP05",
+   "bncc_code": "EM13LP05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP17",
+   "code": "EM13LP17",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP17",
+   "bncc_code": "EM13LP17",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP19",
+   "code": "EM13LP19",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP19",
+   "bncc_code": "EM13LP19",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP22",
+   "code": "EM13LP22",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP22",
+   "bncc_code": "EM13LP22",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP27",
+   "code": "EM13LP27",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP27",
+   "bncc_code": "EM13LP27",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP28",
+   "code": "EM13LP28",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP28",
+   "bncc_code": "EM13LP28",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP33",
+   "code": "EM13LP33",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP33",
+   "bncc_code": "EM13LP33",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP34",
+   "code": "EM13LP34",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP34",
+   "bncc_code": "EM13LP34",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP47",
+   "code": "EM13LP47",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP47",
+   "bncc_code": "EM13LP47",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP51",
+   "code": "EM13LP51",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP51",
+   "bncc_code": "EM13LP51",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG401",
+   "code": "EM13LGG401",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG401",
+   "bncc_code": "EM13LGG401",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG402",
+   "code": "EM13LGG402",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG402",
+   "bncc_code": "EM13LGG402",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG403",
+   "code": "EM13LGG403",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG403",
+   "bncc_code": "EM13LGG403",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP09",
+   "code": "EM13LP09",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP09",
+   "bncc_code": "EM13LP09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP10",
+   "code": "EM13LP10",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP10",
+   "bncc_code": "EM13LP10",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG501",
+   "code": "EM13LGG501",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG501",
+   "bncc_code": "EM13LGG501",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG502",
+   "code": "EM13LGG502",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG502",
+   "bncc_code": "EM13LGG502",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG503",
+   "code": "EM13LGG503",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG503",
+   "bncc_code": "EM13LGG503",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG601",
+   "code": "EM13LGG601",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG601",
+   "bncc_code": "EM13LGG601",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG602",
+   "code": "EM13LGG602",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG602",
+   "bncc_code": "EM13LGG602",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG603",
+   "code": "EM13LGG603",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG603",
+   "bncc_code": "EM13LGG603",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG604",
+   "code": "EM13LGG604",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG604",
+   "bncc_code": "EM13LGG604",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP46",
+   "code": "EM13LP46",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP46",
+   "bncc_code": "EM13LP46",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP50",
+   "code": "EM13LP50",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP50",
+   "bncc_code": "EM13LP50",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG701",
+   "code": "EM13LGG701",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG701",
+   "bncc_code": "EM13LGG701",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG702",
+   "code": "EM13LGG702",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG702",
+   "bncc_code": "EM13LGG702",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG703",
+   "code": "EM13LGG703",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG703",
+   "bncc_code": "EM13LGG703",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LGG704",
+   "code": "EM13LGG704",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LGG704",
+   "bncc_code": "EM13LGG704",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP11",
+   "code": "EM13LP11",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP11",
+   "bncc_code": "EM13LP11",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP18",
+   "code": "EM13LP18",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP18",
+   "bncc_code": "EM13LP18",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP30",
+   "code": "EM13LP30",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP30",
+   "bncc_code": "EM13LP30",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP32A",
+   "code": "EM13LP32A",
+   "by_code": "unfolded",
+   "bncc": "bncc-2018/EM13LP32",
+   "bncc_code": "EM13LP32",
+   "text": "reworded",
+   "similarity": 0.436
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP32B",
+   "code": "EM13LP32B",
+   "by_code": "unfolded",
+   "bncc": "bncc-2018/EM13LP32",
+   "bncc_code": "EM13LP32",
+   "text": "reworded",
+   "similarity": 0.622
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP32C",
+   "code": "EM13LP32C",
+   "by_code": "unfolded",
+   "bncc": "bncc-2018/EM13LP32",
+   "bncc_code": "EM13LP32",
+   "text": "reworded",
+   "similarity": 0.108
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP35",
+   "code": "EM13LP35",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP35",
+   "bncc_code": "EM13LP35",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP39",
+   "code": "EM13LP39",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP39",
+   "bncc_code": "EM13LP39",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP41A",
+   "code": "EM13LP41A",
+   "by_code": "unfolded",
+   "bncc": "bncc-2018/EM13LP41",
+   "bncc_code": "EM13LP41",
+   "text": "reworded",
+   "similarity": 0.506
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP41B",
+   "code": "EM13LP41B",
+   "by_code": "unfolded",
+   "bncc": "bncc-2018/EM13LP41",
+   "bncc_code": "EM13LP41",
+   "text": "reworded",
+   "similarity": 0.748
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13LP43",
+   "code": "EM13LP43",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13LP43",
+   "bncc_code": "EM13LP43",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT101",
+   "code": "EM13MAT101",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT101",
+   "bncc_code": "EM13MAT101",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT102",
+   "code": "EM13MAT102",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT102",
+   "bncc_code": "EM13MAT102",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT103",
+   "code": "EM13MAT103",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT103",
+   "bncc_code": "EM13MAT103",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT104",
+   "code": "EM13MAT104",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT104",
+   "bncc_code": "EM13MAT104",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT105",
+   "code": "EM13MAT105",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT105",
+   "bncc_code": "EM13MAT105",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT106",
+   "code": "EM13MAT106",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT106",
+   "bncc_code": "EM13MAT106",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT201",
+   "code": "EM13MAT201",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT201",
+   "bncc_code": "EM13MAT201",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT202",
+   "code": "EM13MAT202",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT202",
+   "bncc_code": "EM13MAT202",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT203",
+   "code": "EM13MAT203",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT203",
+   "bncc_code": "EM13MAT203",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT301",
+   "code": "EM13MAT301",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT301",
+   "bncc_code": "EM13MAT301",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT302",
+   "code": "EM13MAT302",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT302",
+   "bncc_code": "EM13MAT302",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT303",
+   "code": "EM13MAT303",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT303",
+   "bncc_code": "EM13MAT303",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT304",
+   "code": "EM13MAT304",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT304",
+   "bncc_code": "EM13MAT304",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT305",
+   "code": "EM13MAT305",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT305",
+   "bncc_code": "EM13MAT305",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT306",
+   "code": "EM13MAT306",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT306",
+   "bncc_code": "EM13MAT306",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT307",
+   "code": "EM13MAT307",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT307",
+   "bncc_code": "EM13MAT307",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT308",
+   "code": "EM13MAT308",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT308",
+   "bncc_code": "EM13MAT308",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT309",
+   "code": "EM13MAT309",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT309",
+   "bncc_code": "EM13MAT309",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT310",
+   "code": "EM13MAT310",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT310",
+   "bncc_code": "EM13MAT310",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT311",
+   "code": "EM13MAT311",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT311",
+   "bncc_code": "EM13MAT311",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT312",
+   "code": "EM13MAT312",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT312",
+   "bncc_code": "EM13MAT312",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT313",
+   "code": "EM13MAT313",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT313",
+   "bncc_code": "EM13MAT313",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT314",
+   "code": "EM13MAT314",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT314",
+   "bncc_code": "EM13MAT314",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT315",
+   "code": "EM13MAT315",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT315",
+   "bncc_code": "EM13MAT315",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT316",
+   "code": "EM13MAT316",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT316",
+   "bncc_code": "EM13MAT316",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT401",
+   "code": "EM13MAT401",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT401",
+   "bncc_code": "EM13MAT401",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT402",
+   "code": "EM13MAT402",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT402",
+   "bncc_code": "EM13MAT402",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT403",
+   "code": "EM13MAT403",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT403",
+   "bncc_code": "EM13MAT403",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT404",
+   "code": "EM13MAT404",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT404",
+   "bncc_code": "EM13MAT404",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT405",
+   "code": "EM13MAT405",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT405",
+   "bncc_code": "EM13MAT405",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT406",
+   "code": "EM13MAT406",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT406",
+   "bncc_code": "EM13MAT406",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT407",
+   "code": "EM13MAT407",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT407",
+   "bncc_code": "EM13MAT407",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT501",
+   "code": "EM13MAT501",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT501",
+   "bncc_code": "EM13MAT501",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT502",
+   "code": "EM13MAT502",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT502",
+   "bncc_code": "EM13MAT502",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT503",
+   "code": "EM13MAT503",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT503",
+   "bncc_code": "EM13MAT503",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT504",
+   "code": "EM13MAT504",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT504",
+   "bncc_code": "EM13MAT504",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT505",
+   "code": "EM13MAT505",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT505",
+   "bncc_code": "EM13MAT505",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT506",
+   "code": "EM13MAT506",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT506",
+   "bncc_code": "EM13MAT506",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT507",
+   "code": "EM13MAT507",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT507",
+   "bncc_code": "EM13MAT507",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT508",
+   "code": "EM13MAT508",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT508",
+   "bncc_code": "EM13MAT508",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT509",
+   "code": "EM13MAT509",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT509",
+   "bncc_code": "EM13MAT509",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT510",
+   "code": "EM13MAT510",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT510",
+   "bncc_code": "EM13MAT510",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13MAT511",
+   "code": "EM13MAT511",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13MAT511",
+   "bncc_code": "EM13MAT511",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT101",
+   "code": "EM13CNT101",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT101",
+   "bncc_code": "EM13CNT101",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT102",
+   "code": "EM13CNT102",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT102",
+   "bncc_code": "EM13CNT102",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT103",
+   "code": "EM13CNT103",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT103",
+   "bncc_code": "EM13CNT103",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT104",
+   "code": "EM13CNT104",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT104",
+   "bncc_code": "EM13CNT104",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT105",
+   "code": "EM13CNT105",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT105",
+   "bncc_code": "EM13CNT105",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT106",
+   "code": "EM13CNT106",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT106",
+   "bncc_code": "EM13CNT106",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT107",
+   "code": "EM13CNT107",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT107",
+   "bncc_code": "EM13CNT107",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT201",
+   "code": "EM13CNT201",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT201",
+   "bncc_code": "EM13CNT201",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT202",
+   "code": "EM13CNT202",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT202",
+   "bncc_code": "EM13CNT202",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT203",
+   "code": "EM13CNT203",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT203",
+   "bncc_code": "EM13CNT203",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT204",
+   "code": "EM13CNT204",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT204",
+   "bncc_code": "EM13CNT204",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT205",
+   "code": "EM13CNT205",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT205",
+   "bncc_code": "EM13CNT205",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT206",
+   "code": "EM13CNT206",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT206",
+   "bncc_code": "EM13CNT206",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT207",
+   "code": "EM13CNT207",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT207",
+   "bncc_code": "EM13CNT207",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT208",
+   "code": "EM13CNT208",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT208",
+   "bncc_code": "EM13CNT208",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT209",
+   "code": "EM13CNT209",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT209",
+   "bncc_code": "EM13CNT209",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT301",
+   "code": "EM13CNT301",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT301",
+   "bncc_code": "EM13CNT301",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT302",
+   "code": "EM13CNT302",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT302",
+   "bncc_code": "EM13CNT302",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT303",
+   "code": "EM13CNT303",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT303",
+   "bncc_code": "EM13CNT303",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT304",
+   "code": "EM13CNT304",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT304",
+   "bncc_code": "EM13CNT304",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT305",
+   "code": "EM13CNT305",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT305",
+   "bncc_code": "EM13CNT305",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT306",
+   "code": "EM13CNT306",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT306",
+   "bncc_code": "EM13CNT306",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT307",
+   "code": "EM13CNT307",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT307",
+   "bncc_code": "EM13CNT307",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT308",
+   "code": "EM13CNT308",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT308",
+   "bncc_code": "EM13CNT308",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT309",
+   "code": "EM13CNT309",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT309",
+   "bncc_code": "EM13CNT309",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CNT310",
+   "code": "EM13CNT310",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CNT310",
+   "bncc_code": "EM13CNT310",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS101",
+   "code": "EM13CHS101",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS101",
+   "bncc_code": "EM13CHS101",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS102",
+   "code": "EM13CHS102",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS102",
+   "bncc_code": "EM13CHS102",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS103",
+   "code": "EM13CHS103",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS103",
+   "bncc_code": "EM13CHS103",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS104",
+   "code": "EM13CHS104",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS104",
+   "bncc_code": "EM13CHS104",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS105",
+   "code": "EM13CHS105",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS105",
+   "bncc_code": "EM13CHS105",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS106",
+   "code": "EM13CHS106",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS106",
+   "bncc_code": "EM13CHS106",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS201",
+   "code": "EM13CHS201",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS201",
+   "bncc_code": "EM13CHS201",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS202",
+   "code": "EM13CHS202",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS202",
+   "bncc_code": "EM13CHS202",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS203",
+   "code": "EM13CHS203",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS203",
+   "bncc_code": "EM13CHS203",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS204",
+   "code": "EM13CHS204",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS204",
+   "bncc_code": "EM13CHS204",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS205",
+   "code": "EM13CHS205",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS205",
+   "bncc_code": "EM13CHS205",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS206",
+   "code": "EM13CHS206",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS206",
+   "bncc_code": "EM13CHS206",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS303",
+   "code": "EM13CHS303",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS303",
+   "bncc_code": "EM13CHS303",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS304",
+   "code": "EM13CHS304",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS304",
+   "bncc_code": "EM13CHS304",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS501",
+   "code": "EM13CHS501",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS501",
+   "bncc_code": "EM13CHS501",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS502",
+   "code": "EM13CHS502",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS502",
+   "bncc_code": "EM13CHS502",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS503",
+   "code": "EM13CHS503",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS503",
+   "bncc_code": "EM13CHS503",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS504",
+   "code": "EM13CHS504",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS504",
+   "bncc_code": "EM13CHS504",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS601",
+   "code": "EM13CHS601",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS601",
+   "bncc_code": "EM13CHS601",
+   "text": "reworded",
+   "similarity": 0.997
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS605",
+   "code": "EM13CHS605",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS605",
+   "bncc_code": "EM13CHS605",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS301",
+   "code": "EM13CHS301",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS301",
+   "bncc_code": "EM13CHS301",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS302",
+   "code": "EM13CHS302",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS302",
+   "bncc_code": "EM13CHS302",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS305",
+   "code": "EM13CHS305",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS305",
+   "bncc_code": "EM13CHS305",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS306",
+   "code": "EM13CHS306",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS306",
+   "bncc_code": "EM13CHS306",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS401",
+   "code": "EM13CHS401",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS401",
+   "bncc_code": "EM13CHS401",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS402",
+   "code": "EM13CHS402",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS402",
+   "bncc_code": "EM13CHS402",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS403",
+   "code": "EM13CHS403",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS403",
+   "bncc_code": "EM13CHS403",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS404",
+   "code": "EM13CHS404",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS404",
+   "bncc_code": "EM13CHS404",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS602",
+   "code": "EM13CHS602",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS602",
+   "bncc_code": "EM13CHS602",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS603",
+   "code": "EM13CHS603",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS603",
+   "bncc_code": "EM13CHS603",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS604",
+   "code": "EM13CHS604",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS604",
+   "bncc_code": "EM13CHS604",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EM13CHS606",
+   "code": "EM13CHS606",
+   "by_code": "same_code",
+   "bncc": "bncc-2018/EM13CHS606",
+   "bncc_code": "EM13CHS606",
+   "text": "identical",
+   "similarity": 1.0
+  }
+ ]
+}

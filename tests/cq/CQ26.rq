@@ -1,0 +1,6 @@
+# CQ26: How many groupings and content topics of framework $framework are based on one of the framework it derives from, and how many are not?
+SELECT ?kind ?based (COUNT(?x) AS ?n) WHERE {
+  VALUES (?class ?kind) { (v-edu:Grouping "grouping") (v-edu:ContentTopic "content topic") }
+  ?x a ?class ; skos:inScheme/v-edu:lookupKey "$framework" .
+  BIND(EXISTS { ?x v-edu:basedOn ?t } AS ?based)
+} GROUP BY ?kind ?based ORDER BY ?kind ?based

@@ -1,0 +1,441 @@
+@prefix v-edu: <https://w3id.org/v-edu/core/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/v-edu/core> a owl:Ontology ;
+    dcterms:title "v-edu core: curriculum"@en ;
+    dcterms:description "A country-agnostic vocabulary for curriculum frameworks. Country layers supply the data and their own vocabularies."@en ;
+    dcterms:creator "Eduardo Dati Dias" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.1.0" ;
+    owl:versionIRI <https://w3id.org/v-edu/core/0.1.0> ;
+    rdfs:comment "Draft. Not released: terms may still change. No domain, range or disjointness is asserted; constraints on data are SHACL shapes."@en .
+
+# ---------- Annotations of this vocabulary ----------
+
+v-edu:decidedIn a owl:AnnotationProperty ;
+    rdfs:label "decided in"@en ;
+    skos:definition "The decision record that justifies a term."@en ;
+    v-edu:decidedIn "ADR-0002" .
+
+v-edu:kind a owl:AnnotationProperty ;
+    rdfs:label "kind"@en ;
+    skos:definition "One plain statement of what kind of thing the instances of a class are: text, grouping, classification, place, process or document."@en ;
+    v-edu:decidedIn "ADR-0004" .
+
+v-edu:origin a owl:AnnotationProperty ;
+    rdfs:label "origin"@en ;
+    skos:definition "Whether instances of a class come from the official document (norm) or are added on top of it (curation)."@en ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:glossaryEntry a owl:AnnotationProperty ;
+    rdfs:label "glossary entry"@en ;
+    skos:definition "The entry of the UNESCO-IBE Glossary of Curriculum Terminology (2013) that a term corresponds to or is related to, with the page of the PDF. The text of the entry is not copied."@en ;
+    v-edu:decidedIn "ADR-0006" .
+
+# ---------- Classes: norm ----------
+
+v-edu:Framework a owl:Class ;
+    rdfs:subClassOf skos:ConceptScheme ;
+    rdfs:label "framework"@en ;
+    skos:definition "An official curriculum document of a jurisdiction, in one edition, together with the items it states."@en ;
+    v-edu:kind "document" ;
+    v-edu:origin "norm" ;
+    v-edu:glossaryEntry "Curriculum framework (p. 21)" ;
+    v-edu:glossaryEntry "National curriculum (p. 47)" ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:Jurisdiction a owl:Class ;
+    rdfs:label "jurisdiction"@en ;
+    skos:definition "The territory under one education authority, in which a framework is in force: a country, a state or a municipality."@en ;
+    v-edu:kind "place" ;
+    v-edu:origin "norm" ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:LegalAct a owl:Class ;
+    rdfs:label "legal act"@en ;
+    skos:definition "An official act that establishes or regulates a framework. Recorded only as the source of a framework."@en ;
+    v-edu:kind "document" ;
+    v-edu:origin "norm" ;
+    v-edu:decidedIn "ADR-0001" .
+
+v-edu:SourceDocument a owl:Class ;
+    rdfs:label "source document"@en ;
+    skos:definition "A file from which items were extracted, identified by its origin and its hash."@en ;
+    v-edu:kind "document" ;
+    v-edu:origin "norm" ;
+    v-edu:decidedIn "ADR-0002" .
+
+v-edu:Level a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "level"@en ;
+    skos:definition "A step in the organisation of schooling to which curriculum items apply: a stage, a phase within a stage, a year or an age group."@en ;
+    v-edu:kind "classification" ;
+    v-edu:origin "norm" ;
+    v-edu:glossaryEntry "Levels of education (p. 41)" ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:Subject a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "subject"@en ;
+    skos:definition "A field of study by which a framework organises its items: a learning area or a discipline within it."@en ;
+    v-edu:kind "classification" ;
+    v-edu:origin "norm" ;
+    v-edu:glossaryEntry "Subject/subject area (p. 58)" ;
+    v-edu:glossaryEntry "Learning area (p. 38)" ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:Grouping a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "grouping"@en ;
+    skos:definition "A named set by which a framework organises items within a subject or a level, other than subject and level themselves."@en ;
+    v-edu:kind "grouping" ;
+    v-edu:origin "norm" ;
+    v-edu:glossaryEntry "Curriculum organizers (p. 23)" ;
+    v-edu:glossaryEntry "Curriculum strands (p. 24)" ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:GroupingType a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "grouping type"@en ;
+    skos:definition "A kind of grouping used by a framework. The list of kinds belongs to each country layer."@en ;
+    v-edu:kind "classification" ;
+    v-edu:origin "norm" ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:Denomination a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "denomination"@en ;
+    skos:definition "The official name a framework gives to a kind of item, when it differs from the core term."@en ;
+    v-edu:kind "classification" ;
+    v-edu:origin "norm" ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:LearningObjective a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "learning objective"@en ;
+    skos:definition "A statement, in a framework, of what learners are expected to learn or be able to do. It is the normative text, not the capacity of any learner."@en ;
+    v-edu:kind "text" ;
+    v-edu:origin "norm" ;
+    v-edu:glossaryEntry "Learning objectives (p. 39)" ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:Competence a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "competence"@en ;
+    skos:definition "A statement, in a framework, of a broad capability that several learning objectives contribute to. It is the normative text, not the capacity of any learner."@en ;
+    v-edu:kind "text" ;
+    v-edu:origin "norm" ;
+    v-edu:glossaryEntry "Competence (p. 15)" ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:ContentTopic a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "content topic"@en ;
+    skos:definition "A topic of knowledge as a framework states it, within a subject. Its levels are those of the objectives that address it."@en ;
+    v-edu:kind "classification" ;
+    v-edu:origin "norm" ;
+    v-edu:glossaryEntry "Learning content (p. 39)" ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:GuidanceNote a owl:Class ;
+    rdfs:label "guidance note"@en ;
+    skos:definition "Official explanation and examples that a framework attaches to a learning objective."@en ;
+    v-edu:kind "text" ;
+    v-edu:origin "norm" ;
+    v-edu:decidedIn "ADR-0005" .
+
+# ---------- Classes: curation ----------
+
+v-edu:GeneralContentTopic a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "general content topic"@en ;
+    skos:definition "A topic of knowledge independent of any framework, level or country, to which content topics of different frameworks are linked."@en ;
+    v-edu:kind "classification" ;
+    v-edu:origin "curation" ;
+    v-edu:glossaryEntry "Learning content (p. 39)" ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:CognitiveProcess a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "cognitive process"@en ;
+    skos:definition "What a learning objective asks the learner to do with the content, as expressed by its verb."@en ;
+    v-edu:kind "process" ;
+    v-edu:origin "curation" ;
+    v-edu:glossaryEntry "Bloom's taxonomy (p. 12)" ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:Condition a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "condition"@en ;
+    skos:definition "The context or circumstance in which a learning objective applies, as expressed by its modifiers."@en ;
+    v-edu:kind "classification" ;
+    v-edu:origin "curation" ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:CompetenceComponent a owl:Class ;
+    rdfs:label "competence component"@en ;
+    skos:definition "A part identified in the statement of a competence: knowledge, skill, attitude or value. It is attached to the competence and does not replace its statement."@en ;
+    v-edu:kind "text" ;
+    v-edu:origin "curation" ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:ComponentType a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "component type"@en ;
+    skos:definition "The kind of a competence component: knowledge, skill, attitude or value."@en ;
+    v-edu:kind "classification" ;
+    v-edu:origin "curation" ;
+    v-edu:glossaryEntry "Knowledge (p. 37)" ;
+    v-edu:glossaryEntry "Skill (p. 56)" ;
+    v-edu:glossaryEntry "Attitude (p. 9)" ;
+    v-edu:glossaryEntry "Values (p. 63)" ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:ReviewStage a owl:Class ;
+    rdfs:subClassOf skos:Concept ;
+    rdfs:label "review stage"@en ;
+    skos:definition "A stage in the review of a mapping or a curation statement by a specialist."@en ;
+    v-edu:kind "classification" ;
+    v-edu:origin "curation" ;
+    v-edu:decidedIn "ADR-0008" .
+
+# ---------- Relations: frameworks ----------
+
+v-edu:reviewStage a owl:ObjectProperty ;
+    rdfs:label "review stage"@en ;
+    skos:definition "Links a mapping or a curation statement to the stage of its review."@en ;
+    v-edu:origin "curation" ;
+    v-edu:decidedIn "ADR-0008" .
+
+
+v-edu:inJurisdiction a owl:ObjectProperty ;
+    rdfs:label "in jurisdiction"@en ;
+    skos:definition "Links a framework to the jurisdiction where it is in force."@en ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:withinJurisdiction a owl:ObjectProperty ;
+    rdfs:label "within jurisdiction"@en ;
+    skos:definition "Links a jurisdiction to the jurisdiction that contains it, such as a state to its country."@en ;
+    v-edu:decidedIn "ADR-0006" .
+
+v-edu:derivedFrom a owl:ObjectProperty ;
+    rdfs:label "derived from"@en ;
+    skos:definition "Links a framework to the framework it was built from and must comply with, such as a state curriculum to the national one."@en ;
+    v-edu:glossaryEntry "Localization of curriculum (p. 43)" ;
+    v-edu:decidedIn "ADR-0006" .
+
+v-edu:complements a owl:ObjectProperty ;
+    rdfs:label "complements"@en ;
+    skos:definition "Links a framework to the framework it adds to, without replacing it."@en ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:establishedBy a owl:ObjectProperty ;
+    rdfs:label "established by"@en ;
+    skos:definition "Links a framework to a legal act that establishes or regulates it."@en ;
+    v-edu:decidedIn "ADR-0001" .
+
+v-edu:coversLevel a owl:ObjectProperty ;
+    rdfs:label "covers level"@en ;
+    skos:definition "Links a legal act to a level for which it establishes the framework."@en ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:extractedFrom a owl:ObjectProperty ;
+    rdfs:subPropertyOf dcterms:source ;
+    rdfs:label "extracted from"@en ;
+    skos:definition "Links an item to the source document it was extracted from."@en ;
+    v-edu:decidedIn "ADR-0002" .
+
+# ---------- Relations: structure ----------
+
+v-edu:subLevelOf a owl:ObjectProperty ;
+    rdfs:subPropertyOf skos:broader ;
+    rdfs:label "sub-level of"@en ;
+    skos:definition "Links a level to the level that contains it, such as a year to its stage."@en ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:subSubjectOf a owl:ObjectProperty ;
+    rdfs:subPropertyOf skos:broader ;
+    rdfs:label "sub-subject of"@en ;
+    skos:definition "Links a subject to the broader subject that contains it, such as a discipline to its learning area."@en ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:subGroupingOf a owl:ObjectProperty ;
+    rdfs:subPropertyOf skos:broader ;
+    rdfs:label "sub-grouping of"@en ;
+    skos:definition "Links a grouping to the grouping that contains it."@en ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:subTopicOf a owl:ObjectProperty ;
+    rdfs:subPropertyOf skos:broader ;
+    rdfs:label "sub-topic of"@en ;
+    skos:definition "Links a content topic to the content topic that contains it."@en ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:hasGroupingType a owl:ObjectProperty ;
+    rdfs:label "has grouping type"@en ;
+    skos:definition "Links a grouping to its kind."@en ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:hasDenomination a owl:ObjectProperty ;
+    rdfs:label "has denomination"@en ;
+    skos:definition "Links an item to the official name its framework gives to that kind of item."@en ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:appliesToLevel a owl:ObjectProperty ;
+    rdfs:label "applies to level"@en ;
+    skos:definition "Links an item to a level it applies to. An item can apply to several levels."@en ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:inSubject a owl:ObjectProperty ;
+    rdfs:label "in subject"@en ;
+    skos:definition "Links an item to the subject it belongs to. Not every item has one."@en ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:inGrouping a owl:ObjectProperty ;
+    rdfs:label "in grouping"@en ;
+    skos:definition "Links an item to a grouping that organises it. An item can be in several groupings."@en ;
+    v-edu:decidedIn "ADR-0005" .
+
+# ---------- Relations: objectives ----------
+
+v-edu:addresses a owl:ObjectProperty ;
+    rdfs:label "addresses"@en ;
+    skos:definition "Links a learning objective to a content topic it deals with."@en ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:develops a owl:ObjectProperty ;
+    rdfs:label "develops"@en ;
+    skos:definition "Links a learning objective to a competence it contributes to, where the framework states it."@en ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:hasGuidance a owl:ObjectProperty ;
+    rdfs:label "has guidance"@en ;
+    skos:definition "Links a learning objective to a guidance note."@en ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:buildsOn a owl:ObjectProperty ;
+    rdfs:label "builds on"@en ;
+    skos:definition "Links a learning objective to an earlier objective it presupposes."@en ;
+    v-edu:origin "curation" ;
+    v-edu:glossaryEntry "Learning progression (p. 39)" ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:requiresProcess a owl:ObjectProperty ;
+    rdfs:label "requires process"@en ;
+    skos:definition "Links a learning objective to the cognitive process expressed by its verb."@en ;
+    v-edu:origin "curation" ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:underCondition a owl:ObjectProperty ;
+    rdfs:label "under condition"@en ;
+    skos:definition "Links a learning objective to a condition expressed by its modifiers."@en ;
+    v-edu:origin "curation" ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:hasGeneralTopic a owl:ObjectProperty ;
+    rdfs:label "has general topic"@en ;
+    skos:definition "Links a content topic of a framework to the general content topic it is a case of."@en ;
+    v-edu:origin "curation" ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:hasComponent a owl:ObjectProperty ;
+    rdfs:label "has component"@en ;
+    skos:definition "Links a competence to a component identified in its statement."@en ;
+    v-edu:origin "curation" ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:hasComponentType a owl:ObjectProperty ;
+    rdfs:label "has component type"@en ;
+    skos:definition "Links a competence component to its kind."@en ;
+    v-edu:origin "curation" ;
+    v-edu:decidedIn "ADR-0003" .
+
+# ---------- Relations: items of a derived framework ----------
+
+v-edu:basedOn a owl:ObjectProperty ;
+    rdfs:label "based on"@en ;
+    skos:definition "Links an item of a derived framework to the item of the original framework it comes from, whatever the kind of derivation."@en ;
+    v-edu:decidedIn "ADR-0009" .
+
+v-edu:restates a owl:ObjectProperty ;
+    rdfs:subPropertyOf v-edu:basedOn ;
+    rdfs:label "restates"@en ;
+    skos:definition "Links an item of a derived framework to the item of the original that it repeats with the same code and the same text."@en ;
+    v-edu:decidedIn "ADR-0009" .
+
+v-edu:adapts a owl:ObjectProperty ;
+    rdfs:subPropertyOf v-edu:basedOn ;
+    rdfs:label "adapts"@en ;
+    skos:definition "Links an item of a derived framework to the item of the original that it keeps the code of and rewords."@en ;
+    v-edu:decidedIn "ADR-0009" .
+
+v-edu:unfolds a owl:ObjectProperty ;
+    rdfs:subPropertyOf v-edu:basedOn ;
+    rdfs:label "unfolds"@en ;
+    skos:definition "Links an item of a derived framework to the item of the original whose content was divided into parts, of which it is one."@en ;
+    v-edu:decidedIn "ADR-0009" .
+
+v-edu:specifiesForLevel a owl:ObjectProperty ;
+    rdfs:subPropertyOf v-edu:basedOn ;
+    rdfs:label "specifies for level"@en ;
+    skos:definition "Links an item of a derived framework to the item of the original that is given for several levels, of which it is the version for one."@en ;
+    v-edu:decidedIn "ADR-0009" .
+
+# ---------- Data ----------
+
+v-edu:statement a owl:DatatypeProperty ;
+    rdfs:label "statement"@en ;
+    skos:definition "The official text of a learning objective or a competence, in the language of the framework, unaltered."@en ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:explanation a owl:DatatypeProperty ;
+    rdfs:label "explanation"@en ;
+    skos:definition "The explanatory text of a guidance note."@en ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:examples a owl:DatatypeProperty ;
+    rdfs:label "examples"@en ;
+    skos:definition "The examples given in a guidance note."@en ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:order a owl:DatatypeProperty ;
+    rdfs:label "order"@en ;
+    skos:definition "The position of an item among its siblings, as printed in the framework."@en ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:lookupKey a owl:DatatypeProperty ;
+    rdfs:label "lookup key"@en ;
+    skos:definition "A readable secondary identifier made of the framework and the official code."@en ;
+    v-edu:decidedIn "ADR-0005" .
+
+v-edu:sourcePage a owl:DatatypeProperty ;
+    rdfs:label "source page"@en ;
+    skos:definition "The page of the source document where an item is stated."@en ;
+    v-edu:decidedIn "ADR-0002" .
+
+v-edu:sha256 a owl:DatatypeProperty ;
+    rdfs:label "SHA-256"@en ;
+    skos:definition "The SHA-256 hash of a source document."@en ;
+    v-edu:decidedIn "ADR-0002" .
+
+v-edu:originalUrl a owl:DatatypeProperty ;
+    rdfs:label "original URL"@en ;
+    skos:definition "The address where the publisher makes a source document or a legal act available."@en ;
+    v-edu:decidedIn "ADR-0002" .
+
+# ---------- Datatypes for notations ----------
+
+v-edu:isced2011Level a rdfs:Datatype ;
+    rdfs:label "ISCED 2011 level code"@en ;
+    skos:definition "The datatype of a notation holding a level code of ISCED 2011."@en ;
+    v-edu:decidedIn "ADR-0003" .
+
+v-edu:isced2011Programme a rdfs:Datatype ;
+    rdfs:label "ISCED-P 2011 programme code"@en ;
+    skos:definition "The datatype of a notation holding a three-digit programme code of ISCED 2011."@en ;
+    v-edu:decidedIn "ADR-0005" .

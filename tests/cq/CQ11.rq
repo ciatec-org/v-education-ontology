@@ -1,0 +1,5 @@
+# CQ11: Which objectives have no competence stated by the norm? Counted per framework.
+SELECT ?framework (COUNT(?o) AS ?n) WHERE {
+  ?o a v-edu:LearningObjective ; skos:inScheme/v-edu:lookupKey ?framework .
+  FILTER NOT EXISTS { ?o v-edu:develops ?c }
+} GROUP BY ?framework ORDER BY ?framework

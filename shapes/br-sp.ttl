@@ -1,0 +1,62 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix v-edu: <https://w3id.org/v-edu/core/> .
+@prefix br-sp: <https://w3id.org/v-edu/br-sp/> .
+@prefix shape: <https://w3id.org/v-edu/shapes/br-sp/> .
+
+# Rules of the layer of the State of São Paulo, on top of those of the core and of Brazil
+# (ADR-0015). Written by hand. They state what the Currículo Paulista says of its own codes.
+
+<https://w3id.org/v-edu/shapes/br-sp> a owl:Ontology ;
+    sh:declare [ sh:prefix "v-edu" ; sh:namespace "https://w3id.org/v-edu/core/"^^xsd:anyURI ] ,
+               [ sh:prefix "skos" ; sh:namespace "http://www.w3.org/2004/02/skos/core#"^^xsd:anyURI ] ,
+               [ sh:prefix "br-sp" ; sh:namespace "https://w3id.org/v-edu/br-sp/"^^xsd:anyURI ] .
+
+shape:Framework a sh:NodeShape ;
+    sh:targetClass v-edu:Framework ;
+    rdfs:comment "ADR-0006, ADR-0009"@en ;
+    sh:sparql [
+        sh:message "A framework of the State of São Paulo derives from at least one national framework."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/br-sp> ;
+        sh:select """SELECT $this WHERE {
+            $this v-edu:inJurisdiction br-sp:jurisdiction .
+            FILTER NOT EXISTS { $this v-edu:derivedFrom ?original }
+        }""" ] .
+
+shape:Code a sh:NodeShape ;
+    sh:targetSubjectsOf skos:notation ;
+    rdfs:comment "ADR-0009, ADR-0011, ADR-0012"@en ;
+    sh:sparql [
+        sh:message "A code of the Currículo Paulista follows the BNCC, with an optional letter of unfolding and an optional asterisk."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/br-sp> ;
+        sh:select """SELECT $this ?value WHERE {
+            $this skos:notation ?value . FILTER(datatype(?value) = br-sp:curriculoPaulistaCode)
+            FILTER(!REGEX(STR(?value), "^(EI0[123][A-Z]{2}[0-9]{2}|EF[0-9]{2}[A-Z]{2}[0-9]{2}[A-Z]?[*]?|EM13[A-Z]{2,3}[0-9]{2,3}[A-Z]?|EMIF(CG|LGG|MAT|CNT|CHS|FTP)[0-9]{2})$"))
+        }""" ] ;
+    sh:sparql [
+        sh:message "An asterisk marks an objective created for the state: it is based on no item of the BNCC."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/br-sp> ;
+        sh:select """SELECT $this ?value WHERE {
+            $this skos:notation ?value ; v-edu:basedOn ?original .
+            FILTER(datatype(?value) = br-sp:curriculoPaulistaCode && STRENDS(STR(?value), "*"))
+        }""" ] ;
+    sh:sparql [
+        sh:severity sh:Warning ;
+        sh:message "The code has no asterisk, yet the objective is based on no national item."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/br-sp> ;
+        sh:select """SELECT $this ?value WHERE {
+            $this skos:notation ?value ; a v-edu:LearningObjective .
+            FILTER(datatype(?value) = br-sp:curriculoPaulistaCode && !STRENDS(STR(?value), "*"))
+            FILTER NOT EXISTS { $this v-edu:basedOn ?original }
+        }""" ] ;
+    sh:sparql [
+        sh:message "A letter after the number marks an objective unfolded from a national skill: it unfolds one."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/br-sp> ;
+        sh:select """SELECT $this ?value WHERE {
+            $this skos:notation ?value ; v-edu:basedOn ?original .
+            FILTER(datatype(?value) = br-sp:curriculoPaulistaCode && REGEX(STR(?value), "[0-9][A-Z]$"))
+            FILTER NOT EXISTS { $this v-edu:unfolds ?original }
+        }""" ] .

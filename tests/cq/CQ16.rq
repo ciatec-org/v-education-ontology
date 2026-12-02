@@ -1,0 +1,6 @@
+# CQ16: Which objectives fall at ISCED level $isced? Counted per framework.
+SELECT ?framework (COUNT(DISTINCT ?o) AS ?n) WHERE {
+  ?o a v-edu:LearningObjective ; v-edu:appliesToLevel/v-edu:subLevelOf* ?l ; skos:inScheme/v-edu:lookupKey ?framework .
+  ?l skos:exactMatch|skos:closeMatch ?core .
+  ?core skos:notation "$isced"^^v-edu:isced2011Level .
+} GROUP BY ?framework ORDER BY ?framework

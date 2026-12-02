@@ -1,0 +1,6 @@
+# CQ25: Which frameworks are derived from framework $framework, and in which jurisdiction is each in force?
+SELECT ?derived ?jurisdiction ?within WHERE {
+  ?f a v-edu:Framework ; v-edu:lookupKey ?derived ; v-edu:derivedFrom/v-edu:lookupKey "$framework" ; v-edu:inJurisdiction ?j .
+  ?j skos:notation ?jurisdiction .
+  OPTIONAL { ?j v-edu:withinJurisdiction/skos:notation ?within }
+} ORDER BY ?derived

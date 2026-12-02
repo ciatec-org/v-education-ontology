@@ -1,0 +1,6 @@
+# CQ10b: Which objectives develop the competence with key $competence? Codes of type $codeType.
+SELECT ?code WHERE {
+  ?c a v-edu:Competence ; v-edu:lookupKey "$competence" .
+  ?o v-edu:develops ?c ; skos:notation ?code .
+  FILTER(datatype(?code) = $codeType)
+} ORDER BY ?code

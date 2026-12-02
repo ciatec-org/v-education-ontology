@@ -1,0 +1,1655 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>BBC Curriculum ontology</title>
+	<link rel="stylesheet" href="grid.css" />
+	<link rel="stylesheet" href="gridism.css" />
+	<link rel="stylesheet" href="main.css" />
+</head>
+
+<body>
+
+	<div id="content">
+		<div>
+			<div class="container">
+				<div class="container-inner">
+					<a id="bbc-blocks" href="https://www.bbc.co.uk/"><img src="bbc.svg" alt="BBC" /></a>
+				</div>
+			</div>
+		</div>
+		<div id="header">
+			<div class="container">
+				<div class="container-inner">
+					<h2><a class="index-title" href="index.html">Ontologies</a></h2>
+				</div>
+			</div>
+		</div>
+
+		<div id="main">
+			<div class="container">
+				<div class="container-inner">
+
+					<h1 class="ontology-label">Curriculum Ontology</h1>
+
+
+					<div class="grid no-gutters">
+						<div class="unit whole">
+
+							<div class="ontology-metadata">
+
+								<p class="description">This ontology aims to provide data model and vocabularies for describing the national curricula within the UK</p>
+
+
+								<div class="table table-metadata">
+
+
+
+									<div class="grid row created-date">
+										<div class="label unit one-fifth">Created Date</div>
+										<div class="value unit four-fifths">Date: 2013/10/11 12:18:00 </div>
+									</div>
+
+
+									<div class="grid row version">
+										<div class="label unit one-fifth">Version</div>
+										<div class="value unit four-fifths">1.3</div>
+									</div>
+
+
+									<div class="grid row licence">
+										<div class="label unit one-fifth">Licence</div>
+										<div class="value unit four-fifths"><a href="http://creativecommons.org/licenses/by/3.0#id">http://creativecommons.org/licenses/by/3.0#id</a></div>
+									</div>
+
+									<div class="grid row download">
+										<div class="label unit one-fifth">Download</div>
+										<div class="value unit four-fifths">
+											<a href="curriculum.ttl">RDF</a>
+										</div>
+									</div>
+
+								</div>
+
+
+								<div id="ontology-description">
+									<h2>Abstract</h2>
+									<p>This ontology provides a data model and vocabularies for describing the National Curricula within the UK.Copyright © 2013 the British Broadcasting Corporation.</p>
+									<p>This work is licensed under a Creative Commons Attribution License. This copyright applies to the Curriculum Ontology and accompanying documentation in RDF. This ontology uses W3C's RDF technology, an open Web
+										standard that can be freely used by anyone.</p>
+									<p>You can download the Curriculum Ontology in <a shape="rect" title="Curriculum Ontology (TTL)" href="https://www.bbc.co.uk/ontologies/curriculum.ttl" target="_blank">TTL</a>&nbsp;format. Some
+										instance data conforming to the Curriculum Ontology can be found <a shape="rect" title="BBC Curriculum Instance Data in github"
+										 href="https://github.com/BBC-Knowlearn/curriculum-data" target="_blank">BBC Knowledge &amp; Learning's GitHub account</a>.</p>
+									<h2>Introduction</h2>
+									<p>The Curriculum Ontology is a core data model for formally describing the national curricula across the UK. It aims to:</p>
+									<ul>
+										<li>provide a model of the national curricula across the UK</li>
+										<li>organise learning resources, e.g. video clips and revision content</li>
+										<li>allow users to discover content via the national curricula</li>
+									</ul>
+									<p>Where possible, the domain model uses curricula terms such as Topic, Field of Study and Programme of Study that are common in the curriculum domain.</p>
+									<p>The curriculum is modelled as a 3-dimensional space, as shown in the diagram below. Topics of Study, which are the combination of Levels (stages of education), Fields of Study and Topics, are the atomic or
+										elementary units of a curriculum. The generic data model may also be applicable for describing curricula taught in other countries or areas.</p>
+									<p><img src="curriculum_dimensions.png" style="max-width:100%" alt="Curriculum dimensions diagram"></p>
+									<h2>Rationale</h2>
+									<p>The Curriculum Ontology has been designed to organise content in a way that allows students and teachers to navigate and discover learning resources via the national curricula. It achieves this by providing
+										broad units of learning (e.g. a Topic) and more granular units of learning (e.g. a Topic of Study). The rationale for these concepts in the domain model are outlined below.</p>
+									<h3>Topic and Topic of Study</h3>
+									<p>A Topic can highlight the content of the learning resources in a more specific way than at just as a Field of Study e.g. Geography. Mapping content to a Topic of Study makes it easy to find specific content
+										whilst mapping to a generic Topic allows users to discover a wider range of content.</p>
+									<p>A Topic of Study is defined as a Topic in the context of Programme of Study. It addresses the following issues:</p>
+									<ul>
+										<li><strong>A Topic across Levels</strong>. The meaning of a Topic, e.g. Geometry (Shape &amp; Space), can vary for different Levels. Geometry for KS1, ususally called Shape &amp; Space, needs a different
+											description to Geometry in KS3 as KS1 is typically for primary-age students whereas KS3 is for secondary-age students</li>
+										<li><strong>A Topic across Fields of Study</strong>. For example, "energy resources" is a Topic of Physics and Geography, but the learning content for "physics energy resources" and "geography energy resources"
+											can be different.</li>
+										<li><strong>Topic synonyms</strong>. The topic of "algebra" is usually described as "relationships" in the Scottish national curricula but is described as "Algebra" in the English curricula.</li>
+									</ul>
+									<h3>Topic and Field of Study</h3>
+									<p>A Field of Study could be viewed as just a Topic covering a broader area of learning. The reasons for defining them as two separate concepts are:</p>
+									<ul>
+										<li><strong>Fields of Study are published by Government bodies</strong>. For instance, the Fields of Study taught at primary schools in England are published by the government here. In general the national
+											curricula define the breadth of a field of study but do not provide a prescriptive list of individual topics, although in some levels (e.g. GCSE) exam boards do specify a list of Topics of Study for each
+											Field of Study.</li>
+										<li><strong>A Topic across Fields of Study</strong>. As mentioned previously, some Topics can be used across Fields of Study.</li>
+									</ul>
+									<h3>Ordering of topics of study</h3>
+									<p>The ordering of Topics of Study is a key requirement in the Curriculum Ontology, because some Topics of Study can be pre-requisites of others. For instance, students have to learn the English alphabet before
+										English grammar. The TopicOfStudyList class uses the Ordered List Ontology to curate the sequences of Topics of Study.</p>
+									<h3>Open ends of properties</h3>
+									<p>It worth mentioning that the domains of these four properties: nation, language, examBoard and paperTier, are left open. The purpose is to keep the Curriculum Ontology generic and independent from models of
+										assets and content formats. In other words, these properties can be used to describe arbitrary learning resources</p>
+									<h3>Existing Work</h3>
+									<p>During the development of the Curriculum Ontology the following work was reviewed:</p>
+									<ul>
+										<li><a shape="rect" href="http://smiy.sourceforge.net/olo/spec/orderedlistontology.html">Ordered List Ontology</a></li>
+										<li><a shape="rect" href="http://wiki.creativecommons.org/LRMI">LRMI</a></li>
+										<li><a shape="rect" href="http://education.data.gov.uk/">education.data.gov.uk</a></li>
+										<li><a shape="rect" href="http://www.r4isstatic.com/179">A Curriculum Ontology</a></li>
+									</ul>
+									<p>The Ordered List Ontology has been adopted to capture the sequential order of Topics of Study. LRMI (Learning Resource Metadata Initiative) was used as a reference. The concept of educational phase was imported
+										from the data schema underlying <a shape="rect" href="http://education.data.gov.uk/" target="_blank">education.data.gov.uk.</a> The 'A Curriculum Ontology' work was a
+										precursor to the development of this ontology.</p>
+									<h2>Mappings to&nbsp;Schema.org</h2>
+									<p>Below we present the mappings between the Curriculum Ontology and the <a shape="rect" href="http://schema.org/AlignmentObject" target="_blank">Schema.org educational
+											vocabulary</a>.</p>
+									<p>The purpose of the mappings is to describe learning resources from an educational perspective using two distinct vocabularies, the Curriculum Ontology and the Schema.org educational vocabulary contributed by <a
+										 shape="rect" href="http://www.lrmi.net/" target="_blank">LRMI</a>. Using these vocabularies to describe learning resources enables easier discovery of content by
+										search engines and other organisations.</p>
+									<p>The candidate mappings between the Curriculum Ontology and Schema.org are expressed in the figure below.</p>
+									<p><img src="curriculum_schema.png" style="max-width:100%" alt="Curriculum to Schema.org connections diagram"></p>
+									<p>The diagram demonstrates Curriculum Ontology classes subclassing the Schema.org AlignmentObject. The AlignmentObject describes the alignment between a learning resource and a node in an educational framework.
+										The Curriculum Ontology classes shown in the diagram share the same intent as the Schema.org AlignmentObject, thus the Curriculum Ontology classes sub-class the AlignmentObject class. The AlignmentObject class
+										provides an alignmentType property that describes the type of alignment being specified. In the diagram, there are two types of alignment, 'educationLevel' and 'educationalSubject', these types allow alignment
+										to the respective Curriculum Ontology classes. OWL restictions are used to enforce that correct alignmentType properties are used.</p>
+									<p>It is expected that these mappings will evolve with the development of the Schema.org and LRMI vocabularies.</p>
+									<h2>Ontology Diagram</h2>
+									<p>The following diagram depicts the classes and properties defined in the curriculum ontology.</p>
+									<p>&nbsp;</p>
+									<p><img src="curriculum.png" style="max-width:100%;" alt="Curriculum ontology diagram"></p>
+								</div>
+
+
+								<h2>Ontology Terms</h2>
+								<p>Automatically generated documentation for the ontology terms.</p>
+
+
+								<div class="ontology-classes">
+									<h3>Classes</h3>
+
+									<div class="results-table">
+										<div class="grid header ontology-class-label-value">
+											<a name="terms_Age">
+												Age
+											</a>
+										</div>
+										<div class="grid row ontology-class-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/Age</div>
+										</div>
+
+										<div class="grid row ontology-class-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Age or age range is a way to specify the stages of education.</div>
+										</div>
+
+
+										<div class="grid row ontology-class-super">
+											<div class="label unit one-fifth">Superclasses</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Level">Level</a>
+
+
+
+											</div>
+										</div>
+
+
+
+									</div>
+									<div class="clearfix"></div>
+
+									<div class="results-table">
+										<div class="grid header ontology-class-label-value">
+											<a name="terms_ExamBoard">
+												ExamBoard
+											</a>
+										</div>
+										<div class="grid row ontology-class-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/ExamBoard</div>
+										</div>
+
+										<div class="grid row ontology-class-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Exam board is the organization holds some exams.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-class-properties">
+											<div class="label unit one-fifth">Properties</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_examBoard">examBoard</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+									<div class="clearfix"></div>
+
+									<div class="results-table">
+										<div class="grid header ontology-class-label-value">
+											<a name="terms_FieldOfStudy">
+												FiledOfStudy
+											</a>
+										</div>
+										<div class="grid row ontology-class-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/FieldOfStudy</div>
+										</div>
+
+										<div class="grid row ontology-class-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Fields of study refers to the disciplines of a curriculum, e.g. Science, Maths, Science, etc.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-class-properties">
+											<div class="label unit one-fifth">Properties</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_subFieldOf">subFieldOf</a>,
+
+
+
+
+
+												<a href="#terms_taughtInField">taughtInField</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+									<div class="clearfix"></div>
+
+									<div class="results-table">
+										<div class="grid header ontology-class-label-value">
+											<a name="terms_KeyStage">
+												KeyStage
+											</a>
+										</div>
+										<div class="grid row ontology-class-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/KeyStage</div>
+										</div>
+
+										<div class="grid row ontology-class-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Key Stage is a way to specify the stage of the state education system in England, Wales, Northern Ireland.</div>
+										</div>
+
+
+										<div class="grid row ontology-class-super">
+											<div class="label unit one-fifth">Superclasses</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Level">Level</a>
+
+
+
+											</div>
+										</div>
+
+
+
+									</div>
+									<div class="clearfix"></div>
+
+									<div class="results-table">
+										<div class="grid header ontology-class-label-value">
+											<a name="terms_Language">
+												Language
+											</a>
+										</div>
+										<div class="grid row ontology-class-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/Language</div>
+										</div>
+
+										<div class="grid row ontology-class-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Examples of language are English, Welsh, Scottish Gaelic and Irish Gaelic.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-class-properties">
+											<div class="label unit one-fifth">Properties</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_language">language</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+									<div class="clearfix"></div>
+
+									<div class="results-table">
+										<div class="grid header ontology-class-label-value">
+											<a name="terms_Level">
+												Level
+											</a>
+										</div>
+										<div class="grid row ontology-class-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/Level</div>
+										</div>
+
+										<div class="grid row ontology-class-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Levels refers to the stages of education. Typically, there are four different ways to specify the levels: age range, year, key stage and phase.</div>
+										</div>
+
+
+
+										<div class="grid row ontology-class-sub">
+											<div class="label unit one-fifth">Subclasses</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Age">Age</a>,
+
+
+
+
+
+												<a href="#terms_KeyStage">KeyStage</a>,
+
+
+
+
+
+												<a href="#terms_Phase">Phase</a>,
+
+
+
+
+
+												<a href="#terms_Year">Year</a>
+
+
+
+											</div>
+										</div>
+
+
+										<div class="grid row ontology-class-properties">
+											<div class="label unit one-fifth">Properties</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_lowerAgeBoundary">lowerAgeBoundary</a>,
+
+
+
+
+
+												<a href="#terms_subLevelOf">subLevelOf</a>,
+
+
+
+
+
+												<a href="#terms_taughtAtLevel">taughtAtLevel</a>,
+
+
+
+
+
+												<a href="#terms_taughtInNation">taughtInNation</a>,
+
+
+
+
+
+												<a href="#terms_upperAgeBoundary">upperAgeBoundary</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+									<div class="clearfix"></div>
+
+									<div class="results-table">
+										<div class="grid header ontology-class-label-value">
+											<a name="terms_Nation">
+												Nation
+											</a>
+										</div>
+										<div class="grid row ontology-class-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/Nation</div>
+										</div>
+
+										<div class="grid row ontology-class-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Nation is the concept to describe the four parts of the UK, i.e. England, Wales, Scotland and Northern Ireland.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-class-properties">
+											<div class="label unit one-fifth">Properties</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_nation">nation</a>,
+
+
+
+
+
+												<a href="#terms_taughtInNation">taughtInNation</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+									<div class="clearfix"></div>
+
+									<div class="results-table">
+										<div class="grid header ontology-class-label-value">
+											<a name="terms_PaperTier">
+												PaperTier
+											</a>
+										</div>
+										<div class="grid row ontology-class-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/PaperTier</div>
+										</div>
+
+										<div class="grid row ontology-class-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Paper tier reflects the difficulty of a exam. It can be standard or higher.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-class-properties">
+											<div class="label unit one-fifth">Properties</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_paperTier">paperTier</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+									<div class="clearfix"></div>
+
+									<div class="results-table">
+										<div class="grid header ontology-class-label-value">
+											<a name="terms_Phase">
+												Phase
+											</a>
+										</div>
+										<div class="grid row ontology-class-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/Phase</div>
+										</div>
+
+										<div class="grid row ontology-class-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">This concept is borrowed from the controlled terms for describing phase of education, which are published by the data.gov.uk. The phases of education include Primary,
+												Secondary and 16-Plus.</div>
+										</div>
+
+
+										<div class="grid row ontology-class-super">
+											<div class="label unit one-fifth">Superclasses</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Level">Level</a>
+
+
+
+											</div>
+										</div>
+
+
+
+									</div>
+									<div class="clearfix"></div>
+
+									<div class="results-table">
+										<div class="grid header ontology-class-label-value">
+											<a name="terms_ProgrammeOfStudy">
+												ProgrammeOfStudy
+											</a>
+										</div>
+										<div class="grid row ontology-class-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/ProgrammeOfStudy</div>
+										</div>
+
+										<div class="grid row ontology-class-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">A programme of study is the combination of a nation, an educational level such as Key Stage 3 and the subject being studied, Science, Maths etc.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-class-properties">
+											<div class="label unit one-fifth">Properties</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_appropriateFor">appropriateFor</a>,
+
+
+
+
+
+												<a href="#terms_subProgrammeOf">subProgrammeOf</a>,
+
+
+
+
+
+												<a href="#terms_taughtAtLevel">taughtAtLevel</a>,
+
+
+
+
+
+												<a href="#terms_taughtInField">taughtInField</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+									<div class="clearfix"></div>
+
+									<div class="results-table">
+										<div class="grid header ontology-class-label-value">
+											<a name="terms_Topic">
+												Topic
+											</a>
+										</div>
+										<div class="grid row ontology-class-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/Topic</div>
+										</div>
+
+										<div class="grid row ontology-class-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Topic can highlight the content of the learning resources in a way more specific than the Field of Study. For example, energy is a topic of physics.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-class-properties">
+											<div class="label unit one-fifth">Properties</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_about">about</a>,
+
+
+
+
+
+												<a href="#terms_subTopicOf">subTopicOf</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+									<div class="clearfix"></div>
+
+									<div class="results-table">
+										<div class="grid header ontology-class-label-value">
+											<a name="terms_TopicOfStudy">
+												TopicOfStudy
+											</a>
+										</div>
+										<div class="grid row ontology-class-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/TopicOfStudy</div>
+										</div>
+
+										<div class="grid row ontology-class-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Topic of study is topic within the context of a programme of study. It aims to provide a formal learning context to an asset or a collection of assets.</div>
+										</div>
+
+
+										<div class="grid row ontology-class-super">
+											<div class="label unit one-fifth">Superclasses</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="tagging.html#terms_TagConcept">http://www.bbc.co.uk/ontologies/tagging/TagConcept</a>
+
+
+
+											</div>
+										</div>
+
+
+
+										<div class="grid row ontology-class-properties">
+											<div class="label unit one-fifth">Properties</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_about">about</a>,
+
+
+
+
+
+												<a href="#terms_appropriateFor">appropriateFor</a>,
+
+
+
+
+
+												<a href="#terms_includesTopicOfStudy">includesTopicOfStudy</a>,
+
+
+
+
+
+												<a href="#terms_providesContextTo">providesContextTo</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+									<div class="clearfix"></div>
+
+									<div class="results-table">
+										<div class="grid header ontology-class-label-value">
+											<a name="terms_TopicOfStudyList">
+												TopicOfStudyList
+											</a>
+										</div>
+										<div class="grid row ontology-class-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/TopicOfStudyList</div>
+										</div>
+
+										<div class="grid row ontology-class-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">A ordered list of topics of study</div>
+										</div>
+
+
+										<div class="grid row ontology-class-super">
+											<div class="label unit one-fifth">Superclasses</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="http://purl.org/ontology/olo/core#OrderedList">http://purl.org/ontology/olo/core#OrderedList</a>
+
+
+
+											</div>
+										</div>
+
+
+
+										<div class="grid row ontology-class-properties">
+											<div class="label unit one-fifth">Properties</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_topics">topics</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+									<div class="clearfix"></div>
+
+									<div class="results-table">
+										<div class="grid header ontology-class-label-value">
+											<a name="terms_Year">
+												Year
+											</a>
+										</div>
+										<div class="grid row ontology-class-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/Year</div>
+										</div>
+
+										<div class="grid row ontology-class-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Year is a way to specify the stages of education.</div>
+										</div>
+
+
+										<div class="grid row ontology-class-super">
+											<div class="label unit one-fifth">Superclasses</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Level">Level</a>
+
+
+
+											</div>
+										</div>
+
+
+
+									</div>
+									<div class="clearfix"></div>
+
+								</div>
+
+
+								<hr>
+
+
+								<div class="ontology-properties">
+									<h3>Properties</h3>
+
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_about">
+												about
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/about</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Link topic of study views to topics.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-property-domain">
+											<div class="label unit one-fifth">Domain</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_TopicOfStudy">TopicOfStudy</a>
+
+
+
+											</div>
+										</div>
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Topic">Topic</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_appropriateFor">
+												appropriateFor
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/appropriateFor</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Link topic of study to a programme of study.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-property-domain">
+											<div class="label unit one-fifth">Domain</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_TopicOfStudy">TopicOfStudy</a>
+
+
+
+											</div>
+										</div>
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_ProgrammeOfStudy">ProgrammeOfStudy</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_depictionPID">
+												depictionPID
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/depictionPID</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">The PID of the depiction (image).</div>
+										</div>
+
+
+
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="http://www.w3.org/2001/XMLSchema#string">http://www.w3.org/2001/XMLSchema#string</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_examBoard">
+												examBoard
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/examBoard</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Specify an asset is useful for preparing exams provided by an exam board.</div>
+										</div>
+
+
+
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_ExamBoard">ExamBoard</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_includesTopicOfStudy">
+												includesTopicOfStudy
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/includesTopicOfStudy</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">a short cut from a programme of study or a topic of study to the member of its topic of study list</div>
+										</div>
+
+
+
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_TopicOfStudy">TopicOfStudy</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_language">
+												language
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/language</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">The property of an asset being in a specific language.</div>
+										</div>
+
+
+
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Language">Language</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_lowerAgeBoundary">
+												lowerAgeBoundary
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/lowerAgeBoundary</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">The lower bound of the age range of a educational level.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-property-domain">
+											<div class="label unit one-fifth">Domain</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Level">Level</a>
+
+
+
+											</div>
+										</div>
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="http://www.w3.org/2001/XMLSchema#integer">http://www.w3.org/2001/XMLSchema#integer</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_nation">
+												nation
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/nation</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Specify an asset could be useful for a certain nation</div>
+										</div>
+
+
+
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Nation">Nation</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_paperTier">
+												paperTier
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/paperTier</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Specify the difficulty level of an asset</div>
+										</div>
+
+
+
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_PaperTier">PaperTier</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_providesContextTo">
+												providesContextTo
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/providesContextTo</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Link topics of study to BBC assets.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-property-domain">
+											<div class="label unit one-fifth">Domain</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_TopicOfStudy">TopicOfStudy</a>
+
+
+
+											</div>
+										</div>
+
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_publishedAt">
+												publishedAt
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/publishedAt</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">The date when a programme of study is published</div>
+										</div>
+
+
+
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="http://www.w3.org/2001/XMLSchema#dateTime">http://www.w3.org/2001/XMLSchema#dateTime</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_subFieldOf">
+												subFieldOf
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/subFieldOf</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Capture the hierarchy of fields of study.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-property-domain">
+											<div class="label unit one-fifth">Domain</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_FieldOfStudy">FieldOfStudy</a>
+
+
+
+											</div>
+										</div>
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_FieldOfStudy">FieldOfStudy</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_subLevelOf">
+												subLevelOf
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/subLevelOf</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Capture the hierarchy of level.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-property-domain">
+											<div class="label unit one-fifth">Domain</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Level">Level</a>
+
+
+
+											</div>
+										</div>
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Level">Level</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_subProgrammeOf">
+												subProgrammeOf
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/subProgrammeOf</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Capture the hierarchy of programmes of study.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-property-domain">
+											<div class="label unit one-fifth">Domain</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_ProgrammeOfStudy">ProgrammeOfStudy</a>
+
+
+
+											</div>
+										</div>
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_ProgrammeOfStudy">ProgrammeOfStudy</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_subTopicOf">
+												subTopicOf
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/subTopicOf</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Capture the hierarchy of topics.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-property-domain">
+											<div class="label unit one-fifth">Domain</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Topic">Topic</a>
+
+
+
+											</div>
+										</div>
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Topic">Topic</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_taughtAtLevel">
+												taughtAtLevel
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/taughtAtLevel</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Specify the level of a programme of study.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-property-domain">
+											<div class="label unit one-fifth">Domain</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_ProgrammeOfStudy">ProgrammeOfStudy</a>
+
+
+
+											</div>
+										</div>
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Level">Level</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_taughtInField">
+												taughtInField
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/taughtInField</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Specify the field of a programme of study.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-property-domain">
+											<div class="label unit one-fifth">Domain</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_ProgrammeOfStudy">ProgrammeOfStudy</a>
+
+
+
+											</div>
+										</div>
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_FieldOfStudy">FieldOfStudy</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_taughtInNation">
+												taughtInNation
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/taughtInNation</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Specify the nation of a level.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-property-domain">
+											<div class="label unit one-fifth">Domain</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Level">Level</a>
+
+
+
+											</div>
+										</div>
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Nation">Nation</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_topics">
+												topics
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/topics</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">Link a topic of study or a programme of study to an ordered list of topics of study.</div>
+										</div>
+
+
+
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_TopicOfStudyList">TopicOfStudyList</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+									<div class="results-table">
+										<div class="grid header ontology-property-label-value">
+											<a name="terms_upperAgeBoundary">
+												upperAgeBoundary
+											</a>
+										</div>
+										<div class="grid row ontology-property-uri">
+											<div class="label unit one-fifth">URI</div>
+											<div class="value unit four-fifths">http://www.bbc.co.uk/ontologies/curriculum/upperAgeBoundary</div>
+										</div>
+
+										<div class="grid row ontology-property-description">
+											<div class="label unit one-fifth">Description</div>
+											<div class="value unit four-fifths">The upper bound of the age range of a educational level.</div>
+										</div>
+
+
+
+
+										<div class="grid row ontology-property-domain">
+											<div class="label unit one-fifth">Domain</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="#terms_Level">Level</a>
+
+
+
+											</div>
+										</div>
+
+
+										<div class="grid row ontology-property-range">
+											<div class="label unit one-fifth">Range</div>
+											<div class="value unit four-fifths">
+
+
+
+												<a href="http://www.w3.org/2001/XMLSchema#integer">http://www.w3.org/2001/XMLSchema#integer</a>
+
+
+
+											</div>
+										</div>
+
+									</div>
+
+								</div>
+								<div class="clearfix"></div>
+
+							</div>
+
+							<div class="clearfix"></div>
+						</div>
+
+					</div>
+				</div>
+			</div>
+		</div>
+
+	</div>
+</body>
+
+</html>

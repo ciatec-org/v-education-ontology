@@ -1,0 +1,1335 @@
+@prefix br: <https://w3id.org/v-edu/br/> .
+@prefix brd: <https://w3id.org/v-edu/br/denomination/> .
+@prefix brl: <https://w3id.org/v-edu/br/level/> .
+@prefix brs: <https://w3id.org/v-edu/br/subject/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix v-edu: <https://w3id.org/v-edu/core/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+br:00357940-ff70-4493-b5ce-1a1827906a29 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:ecfc0ceb-ef7a-4681-97e6-c5d961230d70 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/6/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 19 ;
+    v-edu:statement "Explorar práticas culturais, valores e tradições associadas à(s) língua(s) estrangeira(s), analisando suas conexões com a própria cultura e sua relevância na mediação sociocultural e no fortalecimento do diálogo intercultural."@pt-BR .
+
+br:0048e2e3-ffb8-432e-b23f-af216dd987e9 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:525da96c-e57f-43c0-8723-0ce84a3733c9 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/3/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Comparar práticas empíricas e científicas na exploração de recursos naturais, como na agropecuária, na mineração e na fabricação de combustíveis fósseis e renováveis, avaliando seus impactos na biodiversidade e nos ecossistemas."@pt-BR .
+
+br:010387e7-1278-4fb3-a0b6-f4bd77d1b8d8 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:b8f8ae40-6ceb-4577-84a3-55b0e68e2b58 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/1/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 18 ;
+    v-edu:statement "Examinar criticamente conteúdos digitais e midiáticos, mobilizando abordagens científicas e investigativas para avaliar aspectos de privacidade, representatividade e os impactos das redes sociais na construção da identidade e das relações interpessoais, bem como seu papel no enfrentamento da desinformação e das Fake News."@pt-BR .
+
+br:04e25704-0c3f-4a4f-a20e-04a9bfdb61e4 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:9fad6346-be93-4818-aaa1-2c05080b9f75 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/3/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 19 ;
+    v-edu:statement "Desenvolver produções artísticas e culturais, como performances, vídeos, jogos e produções multimodais, articuladas às identidades e pluralidades dos territórios, ampliando o repertório cultural e promovendo a mediação sociocultural para contribuir com a transformação social."@pt-BR .
+
+br:07672f4f-b189-4581-a083-0131b329d4dd a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:37a74b8b-cb62-46d7-b8a0-18ae232c8b48 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/5/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Elaborar modelos matemáticos, por meio do uso de ferramentas tecnológicas digitais e da sistematização de dados e evidências, para a representação, investigação e solução de problemas interdisciplinares, considerando critérios científicos, éticos e sociais e favorecendo a formação integral e a intervenção sociocultural."@pt-BR .
+
+br:07b049d1-8573-45f4-8e80-dd2e9a9f2426 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:37a74b8b-cb62-46d7-b8a0-18ae232c8b48 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/5/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Investigar situações-problema, a partir da análise de variáveis e hipóteses relevantes, da integração de conhecimentos matemáticos e de outras áreas, e da seleção de estratégias adequadas, para a interpretação de dados e a solução de problemas em diferentes contextos."@pt-BR .
+
+br:09329fd7-1b2c-4146-b0cc-561622ead7b7 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:1a0358d6-0f6f-4043-acd6-fbabb040949e ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/4/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Compreender os fundamentos científicos das TDICs, considerando os impactos nos recursos naturais resultantes das dinâmicas econômicas, sociais e culturais associadas a essas tecnologias."@pt-BR .
+
+br:0a256538-e9db-42a1-bd12-5219f3986c89 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:bb679688-35c3-4809-96c8-1ecd74cd0605 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/1/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 20 ;
+    v-edu:statement "Aplicar conceitos estatísticos e modelagem matemática na interpretação de dados em áreas como saúde pública, educação, cultura, economia, mercado de trabalho, desigualdades sociais e mudanças climáticas, utilizando tabelas, gráficos e medidas de tendência central e dispersão."@pt-BR .
+
+br:0c45a25e-0f58-4738-ab19-2827d88f3076 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:common-competence ;
+    v-edu:lookupKey "parametros-itinerarios-2025/cc/5" ;
+    v-edu:order 5 ;
+    v-edu:sourcePage 17 ;
+    v-edu:statement "Propor ações de intervenção social, analisando com base em dados, as desigualdades históricas e estruturais que impactam diferentes grupos sociais, atuando de forma individual e coletiva no desenvolvimento de iniciativas para a promoção e defesa dos direitos humanos e da justiça social, exercitando seu protagonismo e participação em processos democráticos de mobilização, tomada de decisões e acompanhamento e controle social das políticas públicas."@pt-BR .
+
+br:11f9bf15-8801-45a6-97cd-8d47e266f6db a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:333d7de4-d1d5-40c0-a31d-651006b03ccc ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/4/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 24 ;
+    v-edu:statement "Analisar criticamente as desigualdades históricas e estruturais que impactam diferentes grupos sociais, compreendendo os mecanismos de exclusão e os desafios enfrentados pelas minorias na luta por direitos e transformações sociais."@pt-BR .
+
+br:132de437-4b68-43c4-97b6-4c90971f6299 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:37a74b8b-cb62-46d7-b8a0-18ae232c8b48 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/5/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Avaliar modelos matemáticos, com base na seleção de dados, fatos e evidências, na integração de conhecimentos interdisciplinares e no uso de ferramentas tecnológicas, considerando critérios científicos, éticos, sociais e ambientais."@pt-BR .
+
+br:14076b42-bb2d-47d1-a5a2-70bdb7d72a9c a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:8ba89644-16c7-492e-8e2d-698873c7418a ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/4/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 19 ;
+    v-edu:statement "Explorar práticas corporais e intervenções artísticas que integrem múltiplas linguagens (corporais, visuais, digitais e performáticas), mobilizando conhecimentos interdisciplinares e recursos tecnológicos para promover mediação sociocultural, saúde e bem-estar campos da vida pessoal e da vida pública."@pt-BR .
+
+br:147ab7bb-b25e-4a11-8954-cd2d11f41f95 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:413dc194-c93c-4b8e-8c00-0665b767b6ca ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/2/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Utilizar os conhecimentos das Ciências da Natureza na explicação da fisiologia humana e sua relação com hábitos e condições de vida, agindo individual e coletivamente para promoção da saúde e bem-estar."@pt-BR .
+
+br:1500d097-9896-4016-beae-247c47c028a2 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:09393bed-ebe5-492a-8e14-7c71f13d53e3 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/3/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 20 ;
+    v-edu:statement "Analisar informações econômicas a partir de conceitos matemáticos e indicadores sociais, compreendendo como as dinâmicas econômicas influenciam a organização da vida social, as relações com o meio ambiente e a superação de desafios contemporâneos, como desigualdades sociais, emergência climática, questões de saúde pública e os desafios do mundo do trabalho."@pt-BR .
+
+br:15064110-d3e7-409b-bf8d-a379b5a86092 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:333d7de4-d1d5-40c0-a31d-651006b03ccc ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/4/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 24 ;
+    v-edu:statement "Desenvolver iniciativas que reflitam sobre a educação decolonial, o combate ao racismo, a valorização da diversidade cultural e a preservação dos Direitos Humanos, fortalecendo ações coletivas que busquem transformar realidades sociais e promover a inclusão e a equidade de forma ética e sustentável."@pt-BR .
+
+br:18b795f3-0171-46cf-935f-5f8902fde995 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:bb679688-35c3-4809-96c8-1ecd74cd0605 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/1/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 20 ;
+    v-edu:statement "Analisar a relação entre variáveis matemáticas e indicadores utilizados em diferentes campos da vida social e profissional investigando padrões e tendências por meio de cálculos estatísticos, correlações e representações gráficas."@pt-BR .
+
+br:19721fa6-47f3-4125-99df-edabdd6cfd78 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:c2526261-9f79-41a5-ab4c-6f8df2048481 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/1/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Avaliar criticamente as relações entre as Ciências da Natureza e as tecnologias, reconhecendo seus impactos, positivos e negativos, na vida das pessoas e comunidades ao longo do tempo."@pt-BR .
+
+br:1a5a79d4-9201-49ad-b212-4db9a28dd3b3 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:b8f8ae40-6ceb-4577-84a3-55b0e68e2b58 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/1/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 18 ;
+    v-edu:statement "Elaborar produções textuais e multimodais em diferentes gêneros e suportes, utilizando métodos investigativos e analíticos para articular conhecimentos interdisciplinares, valorizando a diversidade cultural, a acessibilidade e a transformação social nos territórios."@pt-BR .
+
+br:26c98eaf-de5a-4f31-9b15-5582cd04ee10 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:ecfc0ceb-ef7a-4681-97e6-c5d961230d70 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/6/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 19 ;
+    v-edu:statement "Participar da produção de conteúdos orais, escritos e multimodais em língua estrangeira e/ou materna, aplicando estratégias de comunicação eficazes para debater temas globais e locais, como Direitos Humanos, justiça social e diversidade, promovendo a consciência política e o engajamento cidadão."@pt-BR .
+
+br:2fd242c6-ae9a-467e-ad49-cff58e0e7f14 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:f9eae858-2d80-435b-9d01-3f757f276763 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/2/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 18 ;
+    v-edu:statement "Analisar criticamente manifestações artísticas, discursivas e culturais como expressões identitárias e históricas, considerando seus contextos de produção, circulação e recepção e evidenciando as contribuições de grupos historicamente marginalizados na construção do conhecimento e das artes."@pt-BR .
+
+br:31492369-4a09-4f76-845f-9621ce120080 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:09393bed-ebe5-492a-8e14-7c71f13d53e3 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/3/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 20 ;
+    v-edu:statement "Compreender padrões de consumo e estratégias de planejamento financeiro e ambiental sustentável, considerando evidências, análises econômicas e projeções responsáveis, aplicando conceitos matemáticos e tomada de decisões conscientes para incentivar práticas de economia solidária, agricultura familiar, responsabilidade socioambiental e sustentabilidade."@pt-BR .
+
+br:317dbe68-7118-4431-9a1c-de67f3e60dec a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:3ec0876f-c08d-429d-b3d1-adf027bdc3e2 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/1/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 23 ;
+    v-edu:statement "Analisar dados e evidências provenientes de diferentes métodos científicos, como análises quantitativas e qualitativas, utilizando-os para compreender fenômenos locais, regionais, nacionais e globais em diferentes contextos temporais."@pt-BR .
+
+br:321b621e-53c8-4ca9-940c-14b214e9ed75 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:c2526261-9f79-41a5-ab4c-6f8df2048481 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/1/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Explicar a contribuição das Ciências da Natureza para a compreensão e tratamento de questões contemporâneas relacionadas a diferentes instâncias da vida humana, como profissional, social, econômica, cultural e ambiental."@pt-BR .
+
+br:358eef09-fa41-492d-8e71-4e7a5dfb980f a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:9f7d8500-9d0e-489e-baff-fce436391894 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/5/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Promover ações de divulgação científica, utilizando os conhecimentos das Ciências da Natureza, para promover campanhas informativas focadas em temas como sustentabilidade socioambiental, justiça social e climática, hábitos saudáveis, combate ao preconceito e uso consciente das TDICs, fomentando a construção de uma sociedade mais justa, sustentável e saudável."@pt-BR .
+
+br:39dfc55e-f6c0-47ae-a52a-0e0e016467e2 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:c502f858-ecb5-45df-aa67-8e2b65507d07 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/3/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 23 ;
+    v-edu:statement "Avaliar os impactos das decisões mediadas sobre diferentes grupos sociais, garantindo que os processos de resolução de conflitos sejam inclusivos, equitativos e coerentes com princípios éticos e democráticos."@pt-BR .
+
+br:4115d58a-d993-4d60-b5a3-63993cbd5f19 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:1a0358d6-0f6f-4043-acd6-fbabb040949e ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/4/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Analisar, de modo interdisciplinar e contextualizado, os impactos do uso intensivo de TDICs na fisiologia e metabolismo humanos, incluindo questões de saúde física e mental relacionadas à compulsão e excesso de telas."@pt-BR .
+
+br:425c000e-2989-49e4-a5e8-c29a61b54a25 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:9fad6346-be93-4818-aaa1-2c05080b9f75 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/3/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 18 ;
+    v-edu:statement "Produzir textos orais, escritos e multimodais em diferentes contextos sociais, mobilizando conhecimentos linguísticos e discursivos para analisar criticamente desigualdades históricas e estruturais, promover o diálogo intercultural e fortalecer a participação cidadã."@pt-BR .
+
+br:47b55dd0-128a-48ec-902d-0b43136bbac7 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:9f7d8500-9d0e-489e-baff-fce436391894 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/5/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Analisar criticamente hipóteses e explicações sobre fenômenos naturais e suas relações com dinâmicas sociais, exercitando o diálogo democrático, o compromisso com os direitos humanos e a ética, identificando desinformação, dados e argumentos equivocados e vieses em discursos."@pt-BR .
+
+br:4c2abab7-e58a-4543-a59c-8899111012f0 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:525da96c-e57f-43c0-8723-0ce84a3733c9 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/3/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Analisar métodos de produção de materiais alternativos, como bioplásticos e materiais reciclados, comparando seus aspectos ambientais, socioeconômicos e culturais, avaliando vantagens e desvantagens."@pt-BR .
+
+br:4e71cc73-835b-40b1-867f-813289f64971 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:f9eae858-2d80-435b-9d01-3f757f276763 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/2/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 18 ;
+    v-edu:statement "Relacionar discursos artísticos e culturais regionais e globais, articulando conhecimentos interdisciplinares e valores ancestrais para compreender suas funções sociais e propor narrativas que favoreçam a inclusão e o respeito às múltiplas identidades."@pt-BR .
+
+br:4eeea17e-1a7e-4ce7-ac1e-8c30da65ae77 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:c502f858-ecb5-45df-aa67-8e2b65507d07 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/3/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 23 ;
+    v-edu:statement "Analisar criticamente conflitos em diferentes contextos históricos, culturais, sociais e políticos, com foco no Sul Global, identificando suas causas e impactos para fundamentar debates, aprimorar processos de mediação e fortalecer a construção de argumentações embasadas em perspectivas éticas, democráticas e sustentáveis."@pt-BR .
+
+br:570e9581-cb84-45e4-b635-9ad5be498f47 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:common-competence ;
+    v-edu:lookupKey "parametros-itinerarios-2025/cc/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 17 ;
+    v-edu:statement "Analisar a história, as dinâmicas e as diversas expressões culturais dos movimentos sociais protagonizados por grupos historicamente marginalizados na luta pela afirmação, promoção, proteção e defesa dos direitos humanos, compreendendo suas pautas e reivindicações e seus impactos na construção de uma sociedade mais diversa, justa e equitativa."@pt-BR .
+
+br:5712ad9c-5367-42de-b061-d177e390edcd a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:common-competence ;
+    v-edu:lookupKey "parametros-itinerarios-2025/cc/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 17 ;
+    v-edu:statement "Comunicar, com clareza, objetividade e de forma acessível, informações fundamentadas em conhecimentos das ciências e da filosofia, utilizando diferentes linguagens e ferramentas tecnológicas e exercitando práticas comprometidas com a democratização dos conhecimentos acumulados pela humanidade, o diálogo intercultural, a equidade, a justiça social, a sustentabilidade e a transformação das comunidades escolares e dos territórios."@pt-BR .
+
+br:58042cf6-0269-404f-b131-871137eefb9b a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:525da96c-e57f-43c0-8723-0ce84a3733c9 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/3/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Propor soluções para produção sustentável, técnicas de manejo ambiental e remediação biológica, visando o desenvolvimento econômico sustentável, o respeito aos direitos ambientais e a promoção da justiça social e climática."@pt-BR .
+
+br:584d8374-1715-47ee-837e-0fa680738202 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:b8f8ae40-6ceb-4577-84a3-55b0e68e2b58 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/1/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 18 ;
+    v-edu:statement "Investigar discursos midiáticos, científicos, literários e artísticos, considerando suas intencionalidades, modos de construção e circulação, identificando mecanismos de persuasão, estratégias argumentativas e representações sociais, na promoção de uma leitura crítica da realidade."@pt-BR .
+
+br:5c9e1236-c8ee-4c5c-bfa4-39495c2eedf6 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:a3854180-8cbc-4c39-8c50-fe388ed23e72 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/2/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 20 ;
+    v-edu:statement "Analisar criticamente a qualidade das informações compartilhadas em mídias digitais e redes sociais, identificando Fake News, manipulação de dados e a influência dos algoritmos, utilizando métodos matemáticos, como análise de dados e modelagem, para entender suas consequências sociais e culturais."@pt-BR .
+
+br:5e965a3d-2381-44f5-91d7-409dc2fe92fa a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:0212a77d-2742-4c4d-84f9-2c44650f4bb8 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/5/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 24 ;
+    v-edu:statement "Avaliar a participação ativa dos jovens na sociedade, promovendo reflexões sobre sua contribuição para a diversidade, o bem-estar coletivo e a transformação social, com base nos princípios dos Direitos Humanos e no fortalecimento de uma convivência ética e inclusiva."@pt-BR .
+
+br:60b3a7ea-e21e-400b-beb9-226f2803423c a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:3ec0876f-c08d-429d-b3d1-adf027bdc3e2 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/1/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 23 ;
+    v-edu:statement "Relacionar os resultados das análises científicas às dinâmicas sociais e culturais, avaliando os impactos políticos, econômicos e ambientais de decisões humanas e refletindo sobre sua própria atuação como agente transformador na sociedade."@pt-BR .
+
+br:6211a118-98bb-4051-baec-0b7034737840 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:9fad6346-be93-4818-aaa1-2c05080b9f75 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/3/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 19 ;
+    v-edu:statement "Avaliar produções linguísticas e artísticas em diversos suportes, identificando suas implicações culturais, políticas e ideológicas, promovendo reflexões sobre inclusão, diversidade e resolução colaborativa de conflitos em contextos locais e globais."@pt-BR .
+
+br:62eb1242-cead-4e67-a203-6ed6e96c33a9 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:4b0d0bcb-b3c5-4ed4-96a7-afd316448689 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/2/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 23 ;
+    v-edu:statement "Analisar os impactos ambientais sobre as populações mais vulneráveis, refletindo sobre as desigualdades socioambientais e propondo estratégias para o enfrentamento do racismo ambiental e a promoção da justiça climática."@pt-BR .
+
+br:6432c45e-c39f-465f-98d1-f4d7049de420 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:37a74b8b-cb62-46d7-b8a0-18ae232c8b48 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/5/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Analisar dados e resultados de investigações científicas, com base na variação de grandezas em contextos sociais, econômicos e ambientais, considerando suas implicações no cotidiano e em diferentes áreas do conhecimento."@pt-BR .
+
+br:689186e5-33bc-4408-90ea-804a57aafc23 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:9f7d8500-9d0e-489e-baff-fce436391894 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/5/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Analisar criticamente textos de divulgação e artigos científicos produzidos pelas comunidades acadêmico-científicas da Física, Química e Biologia, identificando hipóteses, tratamento de dados, conceitos, explicações, relevância, aplicabilidade e confiabilidade das informações."@pt-BR .
+
+br:6c02cd24-6841-470a-a3ee-e5a068ea1e77 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:common-competence ;
+    v-edu:lookupKey "parametros-itinerarios-2025/cc/9" ;
+    v-edu:order 9 ;
+    v-edu:sourcePage 18 ;
+    v-edu:statement "Desenvolver um projeto de vida integrando autoconhecimento, o compromisso com o bem-estar coletivo e a sustentabilidade socioambiental definindo objetivos e metas pessoais, profissional e acadêmicas de forma a conciliar aspirações individuais com ações coletivas transformadoras que dialoguem com o mundo do trabalho e com desafios locais, regionais, nacionais e globais."@pt-BR .
+
+br:6f8b1de5-055d-4c51-aae8-8082ccc59e43 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:d3504ec0-c454-4bb8-80c0-5abb747cf278 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/5/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 19 ;
+    v-edu:statement "Reconhecer as relações entre linguagem, tecnologia e cultura, analisando como diferentes mídias e plataformas digitais influenciam os processos de comunicação e criação no mundo contemporâneo."@pt-BR .
+
+br:719a46ed-d2a4-4a9e-bdc6-d76b5f0d0bec a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:3ec0876f-c08d-429d-b3d1-adf027bdc3e2 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/1/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 23 ;
+    v-edu:statement "Avaliar fontes confiáveis e variadas para analisar processos históricos, políticos, econômicos, sociais, ambientais e culturais, considerando diferentes perspectivas, inclusive a feminina, assegurando a diversidade epistemológica no estudo de fenômenos sociais, promovendo o combate à desinformação por meio da verificação crítica e da disseminação responsável do conhecimento."@pt-BR .
+
+br:73302397-e4eb-4e9c-b079-8c6697d9debb a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:common-competence ;
+    v-edu:lookupKey "parametros-itinerarios-2025/cc/6" ;
+    v-edu:order 6 ;
+    v-edu:sourcePage 17 ;
+    v-edu:statement "Utilizar a mediação como ferramenta de resolução de conflitos de ordem pessoal e coletiva, na sua participação social em esfera local, regional e global, exercitando o diálogo, a empatia e a escuta ativa nas estratégias de negociação, argumentação e tomada de decisão, considerando diferentes perspectivas culturais, sociais e políticas para construir soluções colaborativas, sustentáveis e éticas no enfrentamento às desigualdades, no combate da violência e na defesa e fortalecimento de instituições democráticas."@pt-BR .
+
+br:73c913f4-1e82-4d67-8832-df5f4113cae3 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:c2526261-9f79-41a5-ab4c-6f8df2048481 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/1/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Analisar as contribuições de grupos historicamente marginalizados, como mulheres, povos africanos e povos originários, no processo de construção do conhecimento, desconstruindo representações machistas, racistas e eurocêntricas presentes na produção e circulação do conhecimento científico."@pt-BR .
+
+br:7e45e658-3e0d-411f-92e3-18da22b1a00e a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:0212a77d-2742-4c4d-84f9-2c44650f4bb8 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/5/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 24 ;
+    v-edu:statement "Discutir o papel do jovem como agente social, político, ambiental, profissional e cultural, compreendendo as dinâmicas que moldam suas identidades e expressões nas culturas juvenis contemporâneas."@pt-BR .
+
+br:7ffcac1c-b02f-4dc4-aedc-a1f25ec714b0 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:413dc194-c93c-4b8e-8c00-0665b767b6ca ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/2/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Utilizar os conhecimentos das Ciências da Natureza na análise de desafios contemporâneos, apontando soluções relacionadas à sustentabilidade ambiental, saúde individual e coletiva, transição energética e cadeias produtivas."@pt-BR .
+
+br:809fd074-5d1a-48f4-9c98-04d5f293e604 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:4b0d0bcb-b3c5-4ed4-96a7-afd316448689 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/2/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 23 ;
+    v-edu:statement "Avaliar as relações entre ações humanas e o espaço geográfico, utilizando a análise de dados, padrões e variações de fenômenos naturais para compreender impactos ambientais e subsidiar a tomada de decisões frente à emergência climática."@pt-BR .
+
+br:81298493-ee53-40d7-bb5e-c021c53816ba a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:09393bed-ebe5-492a-8e14-7c71f13d53e3 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/3/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 20 ;
+    v-edu:statement "Aplicar elementos da matemática financeira no planejamento pessoal, familiar e comunitário, considerando conceitos como juros simples e compostos, amortização de dívidas e elaboração de orçamentos, com foco na sustentabilidade financeira, tomada de decisões responsáveis e redução das desigualdades econômicas."@pt-BR .
+
+br:825f96b1-d78c-4818-8452-08ebe0759dc5 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:413dc194-c93c-4b8e-8c00-0665b767b6ca ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/2/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Analisar propriedades de materiais utilizados em produtos e processos tecnológicos, como na produção agropecuária, indústria automobilística e produção de medicamentos e cosméticos, propondo ações que ajudem a solucionar riscos à saúde e promovam a sustentabilidade e a justiça social e climática."@pt-BR .
+
+br:84c55a77-64d5-4d65-b934-14b140506454 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:9fad6346-be93-4818-aaa1-2c05080b9f75 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/3/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 19 ;
+    v-edu:statement "Empregar estratégias argumentativas e discursivas em debates, mediações e produções textuais, utilizando diferentes linguagens (artísticas, corporais, verbais, multimodais e digitais) para propor intervenções sociais e culturais voltadas à equidade, à justiça social e à defesa dos Direitos Humanos."@pt-BR .
+
+br:8860a734-e533-41ae-8702-604c3fcb017d a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:dcdc7652-6698-4551-8a91-6e73cf83c7ae ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/4/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Analisar dados sociais, econômicos e ambientais, aplicando medidas estatísticas e modelagem matemática para identificar padrões e tendências que influenciam a inclusão social e o desenvolvimento sustentável."@pt-BR .
+
+br:88cc3a52-2a28-420b-abd0-0159c84098b4 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:a3854180-8cbc-4c39-8c50-fe388ed23e72 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/2/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 20 ;
+    v-edu:statement "Compreender os impactos do uso das tecnologias nas relações interpessoais, analisando seus benefícios e os desafios éticos, como segurança, privacidade, exclusão digital, acessibilidade e inclusão social, e aplicando conceitos matemáticos como estatísticas, modelagem matemática, e análise de dados para abordar questões de justiça e Direitos Humanos no contexto sociocultural e ambiental."@pt-BR .
+
+br:892f4ab3-f899-4004-a187-741beef86d6e a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:d3504ec0-c454-4bb8-80c0-5abb747cf278 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/5/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 19 ;
+    v-edu:statement "Explorar as tecnologias emergentes, como inteligência artificial e narrativas digitais e participar da criação de experiências interativas e na experimentação de novas formas de expressão e produção cultural, promovendo a democratização do acesso aos bens culturais e à informação."@pt-BR .
+
+br:8bd6cc7b-e295-425d-93e4-a4f34464e270 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:09393bed-ebe5-492a-8e14-7c71f13d53e3 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/3/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 20 ;
+    v-edu:statement "Propor alternativas para a administração eficiente, eficaz e equitativa de recursos financeiros, aplicando conceitos de economia solidária, planejamento orçamentário e análise de custos, visando a autonomia financeira, a equidade social e a sustentabilidade econômica, com ênfase na transformação positiva do mundo do trabalho e da sociedade."@pt-BR .
+
+br:8d311981-0752-4c9d-8b04-5b43318baaa6 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:4b0d0bcb-b3c5-4ed4-96a7-afd316448689 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/2/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 23 ;
+    v-edu:statement "Explorar ferramentas tecnológicas emergentes, na implementação de projetos sustentáveis, fundamentados na consciência socioambiental e no consumo responsável, com o objetivo de minimizar impactos ambientais e promover uma relação equilibrada entre sociedade e natureza."@pt-BR .
+
+br:8f32587d-0f96-4d93-adb7-c77dfecc86b2 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:4b0d0bcb-b3c5-4ed4-96a7-afd316448689 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/2/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 23 ;
+    v-edu:statement "Elaborar argumentos fundamentados, considerando as discussões e acordos ambientais internacionais, de modo a articular o conhecimento científico e ético para defender alternativas sustentáveis a problemas socioambientais em nível local, regional, nacional e global."@pt-BR .
+
+br:91261565-e21e-4915-9512-eca1359a8e59 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:1a0358d6-0f6f-4043-acd6-fbabb040949e ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/4/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Propor soluções inovadoras para problemas complexos, utilizando tecnologias emergentes como Inteligência Artificial – IA e Internet das Coisas – IoT integradas aos conhecimentos de Ciências da Natureza, fortalecendo a pesquisa e a inovação científica para solução de problemas socioambiental com foco no bem-estar coletivo."@pt-BR .
+
+br:96fbaa53-0cc1-4f48-abd7-bb8c689345c6 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:525da96c-e57f-43c0-8723-0ce84a3733c9 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/3/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Avaliar o impacto das ações humanas nos ciclos biogeoquímicos e processos ecológicos, analisando como a conservação de biomas contribui para mitigar as emergências climáticas e promover a sustentabilidade ambiental."@pt-BR .
+
+br:981457b5-3e49-4f93-8c34-d3e3a75357bb a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:common-competence ;
+    v-edu:lookupKey "parametros-itinerarios-2025/cc/8" ;
+    v-edu:order 8 ;
+    v-edu:sourcePage 17 ;
+    v-edu:statement "Implementar iniciativas e soluções inovadoras, com uso de tecnologias emergentes, que contribuam para a solução de problemas complexos, exercitando o comportamento investigativo, com a mobilização de estratégias de pesquisa e inovação científica, com compromisso na promoção do bem-estar coletivo e da sustentabilidade socioambiental."@pt-BR .
+
+br:9dfac2f2-c15f-48bd-91b3-14c39ab37569 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:c502f858-ecb5-45df-aa67-8e2b65507d07 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/3/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 23 ;
+    v-edu:statement "Desenvolver estratégias de escuta ativa, autoconhecimento, empatia e argumentação, favorecendo o diálogo e a construção de consensos na compreensão e mediação de conflitos pessoais, coletivos e relacionados ao mundo do trabalho."@pt-BR .
+
+br:9f9896b4-839c-42d4-890d-6afd70110001 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:0212a77d-2742-4c4d-84f9-2c44650f4bb8 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/5/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 24 ;
+    v-edu:statement "Desenvolver a criticidade para elaborar projetos de vida éticos e autênticos, articulando aspirações pessoais ao protagonismo juvenil e ao impacto positivo na sociedade, explorando diferentes possibilidades de carreira."@pt-BR .
+
+br:a7396bf4-11f8-4245-83d9-2c4692fa7d3e a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:common-competence ;
+    v-edu:lookupKey "parametros-itinerarios-2025/cc/10" ;
+    v-edu:order 10 ;
+    v-edu:sourcePage 18 ;
+    v-edu:statement "Mobilizar conhecimentos, atitudes e valores para planejar e executar projetos compartilhados de curto, médio e longo prazo conectados às demandas sociais, econômicas e profissionais contemporâneas, exercitando cooperação, liderança colaborativa e autorregulação socioemocional."@pt-BR .
+
+br:b19d49fb-c8a0-4753-8442-c367e22b4d58 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:333d7de4-d1d5-40c0-a31d-651006b03ccc ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/4/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 24 ;
+    v-edu:statement "Valorizar os saberes tradicionais de povos originários, comunidades quilombolas e outros grupos historicamente marginalizados, compreendendo sua importância na construção de conhecimentos, na preservação cultural e na promoção da diversidade."@pt-BR .
+
+br:b4f5fafe-2f33-4de5-b887-9c9bdcdc5ce2 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:9f7d8500-9d0e-489e-baff-fce436391894 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/5/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Formular hipóteses e explicações sobre fenômenos naturais e suas relações com dinâmicas sociais, fundamentando-se no método científico e mobilizando conceitos de Física, Química e Biologia, além de diferentes linguagens e tecnologias."@pt-BR .
+
+br:b79a276f-7b1c-4ae3-acb5-4867fa2b32b7 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:ecfc0ceb-ef7a-4681-97e6-c5d961230d70 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/6/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 19 ;
+    v-edu:statement "Empregar estratégias de comunicação em diferentes contextos socioprofissionais, utilizando a língua estrangeira e língua materna para interagir de forma ética e adequada, compreendendo normas discursivas, variações linguísticas e aspectos interculturais que se manifestam nas relações de trabalho em contextos local, regional, nacional e global."@pt-BR .
+
+br:b93a1a4a-589f-4d7f-a1b2-2999ad29c2c8 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:common-competence ;
+    v-edu:lookupKey "parametros-itinerarios-2025/cc/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 17 ;
+    v-edu:statement "Aplicar o método científico, mobilizando suas diversas formas de estruturação e arquiteturas epistemológicas, para construir e sistematizar conhecimentos, em interação com os saberes e valores ancestrais, exercitando a autonomia investigativa na compreensão de fenômenos naturais, sociais, culturais, históricos e linguísticos por meio de metodologias e conhecimentos entre áreas."@pt-BR .
+
+br:bb7f8885-821b-4421-ac88-730396a47e7e a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:8ba89644-16c7-492e-8e2d-698873c7418a ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/4/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 19 ;
+    v-edu:statement "Participar de práticas corporais como manifestações culturais e identitárias, compreendendo seus significados sociais, históricos e políticos, e avaliando seu impacto na promoção da inclusão, da diversidade e da convivência democrática."@pt-BR .
+
+br:be538e50-2af2-43e1-948d-16204b7895cd a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:333d7de4-d1d5-40c0-a31d-651006b03ccc ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/4/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 24 ;
+    v-edu:statement "Analisar as contribuições de movimentos sociais e grupos historicamente marginalizados, como povos originários, quilombolas, negros, mulheres, refugiados e da população LGBTQIAPN+, analisando suas pautas e reivindicações sociais e seus impactos na construção de uma sociedade mais justa e equitativa."@pt-BR .
+
+br:c2dbadb2-ccd4-4d9b-b4a0-7edec1bf3f3d a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:8ba89644-16c7-492e-8e2d-698873c7418a ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/4/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 19 ;
+    v-edu:statement "Aplicar conhecimentos teórico-práticos sobre atividade física, práticas meditativas, exercício e cultura do movimento na proposição de soluções para desafios relacionados a promoção da saúde e bem-estar individual e coletivo."@pt-BR .
+
+br:cba68e79-ad16-456b-892e-114e73228dd4 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:dcdc7652-6698-4551-8a91-6e73cf83c7ae ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/4/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Identificar dados relacionados a desafios sociais, econômicos e ambientais, por meio de ferramentas tecnológicas e representações gráficas para organizar e visualizar as informações de maneira estruturada."@pt-BR .
+
+br:cd522359-33d4-4172-ae3f-33a4663e650e a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:0212a77d-2742-4c4d-84f9-2c44650f4bb8 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/5/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 24 ;
+    v-edu:statement "Analisar criticamente as influências da globalização e mundialização nas juventudes, avaliando como esses processos impactam diferentes contextos sociais, econômicos e culturais e as oportunidades e desafios no mundo do trabalho."@pt-BR .
+
+br:cef3e6fb-cd9b-4617-9de8-84866bed09f4 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:a3854180-8cbc-4c39-8c50-fe388ed23e72 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/2/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 20 ;
+    v-edu:statement "Avaliar o impacto das tecnologias digitais e das mídias sociais nas dinâmicas sociais, econômicas e culturais, utilizando modelagem matemática para simular cenários e auxiliar na formulação de políticas públicas e decisões que promovam a equidade, a inclusão digital e a sustentabilidade, com foco no bem-estar coletivo."@pt-BR .
+
+br:cf653404-40ff-472b-ab11-54e19129b0d7 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:a3854180-8cbc-4c39-8c50-fe388ed23e72 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/2/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 20 ;
+    v-edu:statement "Propor soluções para desafios sociais aplicando algoritmos, linguagens de programação e princípios de Inteligência Artificial – IA para gerar impactos sociais positivos em áreas como saúde, educação e meio ambiente."@pt-BR .
+
+br:cf848d60-faa1-4a84-bd0a-5f7309dd9548 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:dcdc7652-6698-4551-8a91-6e73cf83c7ae ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/4/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Interpretar representações gráficas de dados sociais e ambientais, utilizando ferramentas digitais para comunicar as informações e apoiar a compreensão de questões relacionadas à emergência climática e outros elementos críticos relacionados à sustentabilidade socioambiental."@pt-BR .
+
+br:cf975928-1455-4805-8681-4be97b4d1550 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:common-competence ;
+    v-edu:lookupKey "parametros-itinerarios-2025/cc/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 17 ;
+    v-edu:statement "Valorizar a contribuição de grupos historicamente marginalizados na construção do conhecimento científico, filosófico e tecnológico, bem como na circulação de repertórios de saberes ancestrais e tradicionais; reconhecendo e atuando para superar as barreiras culturais, econômicas, políticas e sociais que diminuem ou impedem o protagonismo das mulheres, da população negra e quilombola, das populações do campo, das águas e das florestas, dos povos originários, da população LGBTQIAPN+ e das pessoas com deficiência, desconstruindo visões machistas, capacitistas, homofóbicas, racistas e eurocêntricas."@pt-BR .
+
+br:d2336ae8-5930-4d43-8ccb-f56efb43b615 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:bb679688-35c3-4809-96c8-1ecd74cd0605 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/1/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 20 ;
+    v-edu:statement "Discutir a eficácia de modelos matemáticos na previsão de cenários políticos, econômicos, sociais, epidemiológicos e ambientais, considerando limitações e incertezas por meio da análise de padrões, variações e simulações."@pt-BR .
+
+br:d31f24b2-48fb-4b02-b624-f293caeb20b3 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:f9eae858-2d80-435b-9d01-3f757f276763 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/2/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 18 ;
+    v-edu:statement "Criar produções artísticas e culturais a partir de diferentes linguagens e suportes, mobilizando referências estéticas, históricas e identitárias na promoção de equidade, justiça social e valorização da diversidade cultural e dos Direitos Humanos."@pt-BR .
+
+br:daba7a8d-fe3a-4560-8267-92811254d24b a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:3ec0876f-c08d-429d-b3d1-adf027bdc3e2 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/1/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 23 ;
+    v-edu:statement "Construir argumentos fundamentados e coerentes, integrando conhecimentos científicos, históricos e culturais, contemplando a valorização da produção científica de grupos marginalizados, para posicionar-se criticamente sobre questões sociais e propor soluções para problemas contemporâneos de maneira ética e embasada."@pt-BR .
+
+br:e8e2868b-2cec-48e5-98a5-23acbbb468be a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:bb679688-35c3-4809-96c8-1ecd74cd0605 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/1/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 20 ;
+    v-edu:statement "Explorar modelos matemáticos para a formulação de soluções inovadoras para os desafios da sociedade, utilizando análise de dados, estatística e ferramentas tecnológicas para prever impactos e embasar tomadas de decisão sustentáveis."@pt-BR .
+
+br:ec94a928-123b-4daf-8a8d-e1d3306331dc a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:1a0358d6-0f6f-4043-acd6-fbabb040949e ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/4/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Elaborar propostas de intervenção sociocultural e inovação tecnológica, em escala local, regional, nacional e global, de forma interdisciplinar e contextualizada, considerando as questões referentes às tecnologias, a democracia, direitos humanos, inclusão, acessibilidade e equidade."@pt-BR .
+
+br:f14ef374-0045-4a70-aedd-dd306442a2da a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:b8f8ae40-6ceb-4577-84a3-55b0e68e2b58 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/1/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 18 ;
+    v-edu:statement "Analisar criticamente os processos de produção, circulação e recepção das diversas formas de linguagem (verbal, visual, corporal, multimodal e digital), avaliando seus impactos sociais, políticos e culturais nos diferentes campos de atuação, com foco na equidade, na justiça social e na democratização do saber."@pt-BR .
+
+br:f1b6e7a4-e1c5-4852-bae1-0fae58ae8dfd a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:common-competence ;
+    v-edu:lookupKey "parametros-itinerarios-2025/cc/7" ;
+    v-edu:order 7 ;
+    v-edu:sourcePage 17 ;
+    v-edu:statement "Propor soluções para desafios sociais complexos relacionados aos diferentes campos da vida comum, em áreas como saúde pública, economia e emergência climática, articulando conhecimentos teóricos e práticos em perspectivas interdisciplinares, utilizando análise de dados, padrões e variações em fenômenos naturais e dinâmicas sociais na formulação e validação de modelos para a compreensão e resolução de problemas contemporâneos."@pt-BR .
+
+br:f6195128-77d6-48aa-9252-2e72c36f9697 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:c502f858-ecb5-45df-aa67-8e2b65507d07 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/3/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 23 ;
+    v-edu:statement "Debater estratégias de mediação de conflitos e solução coletiva de problemas, de ordem política, econômica, ambiental, com base na diplomacia internacional, a partir do desenvolvimento de projetos que articulem teoria e prática."@pt-BR .
+
+br:f6d71ce4-d875-4b9d-99af-c76250aad35b a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:d3504ec0-c454-4bb8-80c0-5abb747cf278 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/5/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 19 ;
+    v-edu:statement "Analisar criticamente o impacto das TDICs na produção, circulação e recepção de informações, avaliando sua influência na construção do conhecimento, nas práticas sociais e no enfrentamento da desinformação."@pt-BR .
+
+br:f8f89944-f69b-4de8-8cde-98c29c4ecc0d a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:c2526261-9f79-41a5-ab4c-6f8df2048481 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/1/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Caracterizar a evolução histórica do conhecimento científico, compreendendo suas relações com as transformações sociais, econômicas, culturais e políticas, e reconhecendo suas interfaces com outros saberes, tanto na interação com o os fenômenos da natureza quanto no desenvolvimento das sociedades."@pt-BR .
+
+br:faa7569b-766b-40f6-9f17-70a9eacbdfa8 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:ecfc0ceb-ef7a-4681-97e6-c5d961230d70 ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/6/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 19 ;
+    v-edu:statement "Participar de situações comunicativas em contextos formais e informais utilizando a língua estrangeira ou a língua originária, mobilizando conhecimentos linguísticos, discursivos e culturais para promover o diálogo, a inclusão e a valorização da diversidade sociocultural."@pt-BR .
+
+br:fb8d0256-35ef-4d3c-8ae3-560f1890b1ef a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:dcdc7652-6698-4551-8a91-6e73cf83c7ae ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/4/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Investigar a desigualdade social e econômica, empregando métodos de análise de dados para compreender as diferenças entre grupos e promover a justiça social, com ênfase no protagonismo das minorias."@pt-BR .
+
+br:fbf72b7d-dd6e-41f2-a7a9-685ebad9f5a2 a v-edu:LearningObjective ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:develops br:413dc194-c93c-4b8e-8c00-0665b767b6ca ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:skill ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/2/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Aplicar os conhecimentos das Ciências da Natureza reconhecendo a diversidade humana, formulando soluções para desigualdades, como o racismo climático, acesso desigual a recursos e direitos, exclusão digital e violação de direitos ambientais."@pt-BR .
+
+br:2490b9a2-9784-4cfc-a077-13157168d6ad a v-edu:LegalAct ;
+    dcterms:date "2025-05-12"^^xsd:date ;
+    dcterms:description "Institui os Parâmetros Nacionais para a Oferta dos Itinerários Formativos de Aprofundamento IFAs no Ensino Médio."@pt-BR ;
+    dcterms:identifier "BR-RES-CNE-CEB-4-2025" ;
+    dcterms:title "Resolução CNE/CEB nº 4, de 12 de maio de 2025"@pt-BR ;
+    v-edu:coversLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:lookupKey "ato/BR-RES-CNE-CEB-4-2025" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/2025/maio-2025/rceb004_25.pdf"^^xsd:anyURI .
+
+br:8ba89644-16c7-492e-8e2d-698873c7418a a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 19 ;
+    v-edu:statement "Reconhecer as manifestações da cultura corporal de movimento e os sentidos e significados do corpo humano e das práticas corporais na área de Linguagens e suas Tecnologias nos campos da vida pessoal e da vida pública, compreendendo-as como expressões culturais e identitárias, mobilizando conhecimentos interdisciplinares e recursos tecnológicos, promovendo inclusão social, sustentabilidade e convivência democrática."@pt-BR .
+
+br:d3504ec0-c454-4bb8-80c0-5abb747cf278 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/5" ;
+    v-edu:order 5 ;
+    v-edu:sourcePage 19 ;
+    v-edu:statement "Mobilizar práticas de linguagem, apropriando-se das Tecnologias Digitais de Informação e Comunicação – TDICs para ampliar as formas de comunicação, produção e compartilhamento de conhecimentos, promovendo produções autorais que articulem criatividade, estética, responsabilidade social e inovação tecnológica, promovendo a democratização do saber, a participação cidadã e a fruição de bens culturais materiais e imateriais."@pt-BR .
+
+br:f9eae858-2d80-435b-9d01-3f757f276763 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 18 ;
+    v-edu:statement "Desenvolver o senso estético ampliando o repertório cultural para reconhecer, valorizar e fruir manifestações artísticas, discursivas e culturais como expressões identitárias e históricas nos campos artístico-literário e midiático, analisando criticamente suas relações com os contextos sociais e evidenciando as contribuições de grupos historicamente marginalizados na construção de performances narrativas e das artes, promovendo a diversidade, a equidade e os Direitos Humanos na produção, circulação e recepção de discursos e práticas culturais."@pt-BR .
+
+br:0212a77d-2742-4c4d-84f9-2c44650f4bb8 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/5" ;
+    v-edu:order 5 ;
+    v-edu:sourcePage 24 ;
+    v-edu:statement "Desenvolver ações de protagonismo juvenil, enquanto agente social, político, ambiental, profissional e cultural, analisando suas identidades e culturas juvenis em diferentes contextos, promovendo reflexões para o planejamento de projetos de vida éticos e conscientes, alinhando aspirações pessoais ao bem-estar coletivo e à transformação social."@pt-BR .
+
+br:09393bed-ebe5-492a-8e14-7c71f13d53e3 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 20 ;
+    v-edu:statement "Avaliar práticas econômicas e financeiras no contexto pessoal, comunitário e profissional, considerando suas implicações nas relações sociais e de trabalho, aplicando conceitos de planejamento financeiro, consumo sustentável e economia solidária para propor soluções inovadoras que promovam a equidade, a justiça social e a sustentabilidade, utilizando estratégias de comunicação eficazes para facilitar a tomada de decisões conscientes e responsáveis."@pt-BR .
+
+br:1a0358d6-0f6f-4043-acd6-fbabb040949e a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Avaliar dinâmicas próprias das Tecnologias Digitais da Informação e da Comunicação – TDICs, articulando conhecimentos das Ciências da Natureza com outras áreas, propondo ações individuais e coletivas que promovam o desenvolvimento sustentável e o bem-estar social."@pt-BR .
+
+br:333d7de4-d1d5-40c0-a31d-651006b03ccc a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 23 ;
+    v-edu:statement "Analisar criticamente as desigualdades históricas e estruturais que impactam diferentes grupos sociais, reconhecendo os saberes tradicionais, o papel dos movimentos sociais e das minorias na construção de conhecimentos e na promoção da diversidade, desenvolvendo iniciativas que fortaleçam a educação decolonial, o combate ao racismo, a valorização dos Direitos Humanos e a inclusão social de forma ética e sustentável."@pt-BR .
+
+br:37a74b8b-cb62-46d7-b8a0-18ae232c8b48 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/5" ;
+    v-edu:order 5 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Elaborar modelos matemáticos, por meio da seleção de dados, da integração de conhecimentos interdisciplinares e do uso de ferramentas tecnológicas digitais, para a experimentação, investigação e solução de problemas, considerando critérios científicos, éticos, sociais e ambientais e favorecendo a formação integral e a intervenção sociocultural."@pt-BR .
+
+br:3ec0876f-c08d-429d-b3d1-adf027bdc3e2 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 23 ;
+    v-edu:statement "Aplicar métodos e procedimentos científicos das Ciências Humanas para investigar, analisar e interpretar processos políticos, econômicos, sociais, ambientais e culturais, articulando diferentes perspectivas e fontes, de modo a construir argumentos, para posicionar-se de forma ética, crítica e propositiva em relação às dinâmicas da sociedade."@pt-BR .
+
+br:413dc194-c93c-4b8e-8c00-0665b767b6ca a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Compreender criticamente fenômenos complexos, articulando conhecimentos das Ciências da Natureza com saberes de outras áreas para propor ações individuais e coletivas."@pt-BR .
+
+br:4b0d0bcb-b3c5-4ed4-96a7-afd316448689 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 23 ;
+    v-edu:statement "Avaliar as interações entre as atividades humanas e o espaço geográfico, discutindo os impactos ambientais e suas implicações socioambientais, incluindo o racismo ambiental, propondo soluções éticas e sustentáveis, e promovendo a consciência e o consumo responsável nos âmbitos local, regional, nacional e global."@pt-BR .
+
+br:525da96c-e57f-43c0-8723-0ce84a3733c9 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Propor alternativas inovadoras para a exploração e gestão de recursos naturais, articulando saberes ancestrais com avanços científicos e tecnológicos, com ênfase na promoção da saúde, sustentabilidade, viabilidade econômica e desenvolvimento social."@pt-BR .
+
+br:9f7d8500-9d0e-489e-baff-fce436391894 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/5" ;
+    v-edu:order 5 ;
+    v-edu:sourcePage 22 ;
+    v-edu:statement "Comunicar informações científicas de forma clara, crítica e acessível, utilizando diferentes linguagens e ferramentas tecnológicas, promovendo a democratização do conhecimento científico e o diálogo fundamentado sobre desafios contemporâneos."@pt-BR .
+
+br:9fad6346-be93-4818-aaa1-2c05080b9f75 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 18 ;
+    v-edu:statement "Utilizar, de maneira autônoma, ética e responsável, as diferentes linguagens (artísticas, corporais, verbais, multimodais e digitais) como instrumentos de mediação e intervenção social mobilizando conhecimentos sobre práticas discursivas e linguísticas para promover o diálogo intercultural, a justiça social e os Direitos Humanos e para fortalecer a participação cidadã."@pt-BR .
+
+br:a3854180-8cbc-4c39-8c50-fe388ed23e72 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/2" ;
+    v-edu:order 2 ;
+    v-edu:sourcePage 20 ;
+    v-edu:statement "Propor ações de intervenção comunitária e social, avaliando criticamente o uso de tecnologias, mídias e redes sociais, analisando a qualidade das informações, os riscos à saúde mental, a Lei Geral de Proteção de Dados – LGPD, o bullying e a desinformação, e utilizando conhecimentos matemáticos para desenvolver soluções para desafios socioeconômicos, ambientais e culturais, promovendo equidade e desenvolvimento sustentável."@pt-BR .
+
+br:b8f8ae40-6ceb-4577-84a3-55b0e68e2b58 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 18 ;
+    v-edu:statement "Aplicar métodos investigativos e analíticos na compreensão crítica dos processos de produção, circulação e recepção das diversas formas de linguagem (verbal, visual, corporal, multimodal e digital), reconhecendo-as como fenômenos socio-histórico-culturais e político-econômicos, mobilizando conhecimentos interdisciplinares para avaliar e utilizar os discursos e as práticas sociais da linguagem, promovendo autonomia na produção e interpretação de sentidos para a na democratização dos saberes."@pt-BR .
+
+br:bb679688-35c3-4809-96c8-1ecd74cd0605 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 20 ;
+    v-edu:statement "Propor soluções para desafios sociais complexos por meio da coleta, organização e interpretação de dados, utilizando conceitos estatísticos e modelagem matemática para a previsão de tendências e validação de hipóteses."@pt-BR .
+
+br:c2526261-9f79-41a5-ab4c-6f8df2048481 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-CNT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-cnt/1" ;
+    v-edu:order 1 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Analisar criticamente as diferentes formas de produção, organização e aplicação do conhecimento científico, compreendendo sua evolução ao longo do tempo, valorizando as contribuições de diferentes povos e culturas."@pt-BR .
+
+br:c502f858-ecb5-45df-aa67-8e2b65507d07 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-CHS ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-chs/3" ;
+    v-edu:order 3 ;
+    v-edu:sourcePage 23 ;
+    v-edu:statement "Mediar conflitos, promovendo o diálogo, a empatia e a escuta ativa, por meio de estratégias de negociação e tomada de decisão, considerando contextos históricos, culturais, sociais e políticos, com especial atenção ao Sul Global, para discutir soluções colaborativas que respondam a desafios locais e globais."@pt-BR .
+
+br:dcdc7652-6698-4551-8a91-6e73cf83c7ae a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-MAT ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-mat/4" ;
+    v-edu:order 4 ;
+    v-edu:sourcePage 21 ;
+    v-edu:statement "Analisar desafios sociais, econômicos e ambientais, aplicando o método científico e integrando conhecimentos interdisciplinares, por meio da análise de dados e do uso de ferramentas tecnológicas para identificar padrões, promover a inclusão social, o protagonismo das minorias e sustentabilidade socioambiental."@pt-BR .
+
+br:ecfc0ceb-ef7a-4681-97e6-c5d961230d70 a v-edu:Competence ;
+    skos:inScheme br:942422df-2f23-4748-8d2d-413de8617746 ;
+    v-edu:appliesToLevel brl:EM ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:hasDenomination brd:specific-learning-objective ;
+    v-edu:inSubject brs:area-LGG ;
+    v-edu:lookupKey "parametros-itinerarios-2025/oa/em-lgg/6" ;
+    v-edu:order 6 ;
+    v-edu:sourcePage 19 ;
+    v-edu:statement "Aplicar estratégias de comunicação nos campos da vida pessoal, das práticas de estudo e pesquisa e da vida pública para mobilizar conhecimentos linguísticos, discursivos e culturais, articulando autoconhecimento e consciência política e intercultural nas relações sociais e de trabalho, promovendo o diálogo, a inclusão e a valorização da diversidade linguística e cultural."@pt-BR .
+
+br:942422df-2f23-4748-8d2d-413de8617746 a v-edu:Framework ;
+    dcterms:title "Parâmetros Nacionais para a Oferta dos Itinerários Formativos de Aprofundamento no Ensino Médio"@pt-BR ;
+    v-edu:complements br:c4691dc6-aea2-4e1a-ab44-a091f04f8f65 ;
+    v-edu:establishedBy br:2490b9a2-9784-4cfc-a077-13157168d6ad ;
+    v-edu:extractedFrom br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 ;
+    v-edu:inJurisdiction br:jurisdiction ;
+    v-edu:lookupKey "parametros-itinerarios-2025" .
+
+br:c6ac9808-e2d2-4f7a-9189-a322dfed8b78 a v-edu:SourceDocument ;
+    dcterms:title "rceb004_25.pdf" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/2025/maio-2025/rceb004_25.pdf"^^xsd:anyURI ;
+    v-edu:sha256 "a5106772cf840e0fc852c50ed0e5c59d33af8c59c43bfd396d63b23325c508cb" .
+

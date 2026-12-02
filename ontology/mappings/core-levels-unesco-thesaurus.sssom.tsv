@@ -1,0 +1,21 @@
+# curie_map:
+#   levels: "https://w3id.org/v-edu/core/levels/"
+#   unesco: "http://vocabularies.unesco.org/thesaurus/"
+# extension_definitions:
+#   - slot_name: "ext_review_stage"
+#     property: "https://w3id.org/v-edu/core/reviewStage"
+# mapping_set_id: "https://w3id.org/v-edu/mappings/core-levels-unesco-thesaurus"
+# mapping_set_title: "v-edu core levels to the UNESCO Thesaurus"
+# mapping_set_description: "The international levels of the core, linked to the concepts of the UNESCO Thesaurus."
+# license: "https://creativecommons.org/licenses/by/4.0/"
+# mapping_date: "2026-12-01"
+# subject_source: "https://w3id.org/v-edu/core/levels"
+# object_source: "http://vocabularies.unesco.org/thesaurus"
+# object_source_version: "modified 2026-11-16"
+subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification	comment	ext_review_stage
+levels:early-childhood	early childhood education	skos:exactMatch	unesco:concept5081	Early childhood education	semapv:UnspecifiedMatching		awaiting-review
+levels:early-childhood-development	early childhood educational development	skos:broadMatch	unesco:concept5081	Early childhood education	semapv:UnspecifiedMatching	The thesaurus does not split early childhood education in two.	awaiting-review
+levels:pre-primary	pre-primary education	skos:broadMatch	unesco:concept5081	Early childhood education	semapv:UnspecifiedMatching	The thesaurus gives preschool and preprimary education as alternative labels of this concept.	awaiting-review
+levels:primary	primary education	skos:exactMatch	unesco:concept9290	Primary education	semapv:UnspecifiedMatching		awaiting-review
+levels:lower-secondary	lower secondary education	skos:exactMatch	unesco:concept9919	Lower secondary education	semapv:UnspecifiedMatching		awaiting-review
+levels:upper-secondary	upper secondary education	skos:exactMatch	unesco:concept9921	Upper secondary education	semapv:UnspecifiedMatching		awaiting-review

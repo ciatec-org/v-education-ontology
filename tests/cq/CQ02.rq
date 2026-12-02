@@ -1,0 +1,6 @@
+# CQ02: Which file, page and file hash does the item with code $code come from?
+SELECT ?file ?page ?sha256 WHERE {
+  ?o skos:notation ?c ; v-edu:sourcePage ?page ; v-edu:extractedFrom ?d .
+  ?d dcterms:title ?file ; v-edu:sha256 ?sha256 .
+  FILTER(str(?c) = "$code")
+}

@@ -1,0 +1,1375 @@
+{
+ "framework": "curriculo-paulista-em-2020",
+ "source": {
+  "file": "sources/br-sp/CURRICULO-PAULISTA-etapa-Ensino-Medio_ISBN.pdf",
+  "sha256": "e4c262968644a78181a308af6dea4f7d06260e4c232b61548479fe69b4d2da04",
+  "url": "https://efape.educacao.sp.gov.br/curriculopaulista/wp-content/uploads/2023/02/CURR%C3%8DCULO-PAULISTA-etapa-Ensino-M%C3%A9dio_ISBN.pdf"
+ },
+ "extractor": "extract_itineraries.py 0.1",
+ "counts": {
+  "skills": 72,
+  "by_scope": {
+   "CG": 12,
+   "LGG": 12,
+   "MAT": 12,
+   "CNT": 12,
+   "CHS": 12,
+   "FTP": 12
+  },
+  "occurrences": 336
+ },
+ "review": {
+  "codes_in_text_layer_not_extracted": [],
+  "occurrence_count_mismatch": [],
+  "skills_continued_on_another_page": 85,
+  "other_forms_printed": [
+   {
+    "code": "EMIFMAT01",
+    "pages": [
+     213
+    ],
+    "text": "Investigar e analisar situações-problema identificando e selecionando conhecimentos matemáticos relevantes para uma dada situação, elaborando modelos para sua representação."
+   },
+   {
+    "code": "EMIFMAT02",
+    "pages": [
+     213
+    ],
+    "text": "Levantar e testar hipóteses sobre variáveis que interferem na explicação ou resolução de uma situação- problema elaborando modelos com a linguagem matemática para analisá-la e avaliar sua adequação em termos de possíveis limitações, eficiência e possibilidades de generalização."
+   },
+   {
+    "code": "EMIFMAT02",
+    "pages": [
+     264
+    ],
+    "text": "Levantar e testar hipóteses sobre variáveis que interferem na explicação ou resolução de uma situação problema elaborando modelos com a linguagem matemática para analisá-la e avaliar a sua adequação em termos de possíveis limitações, eficiências e possibilidades de generalização."
+   },
+   {
+    "code": "EMIFMAT03",
+    "pages": [
+     213
+    ],
+    "text": "Selecionar e sistematizar, com base em estudos e/ou pesquisas (bibliográfica, exploratória, de campo, experimental etc.) em fontes confiáveis, informações sobre a contribuição da Matemática na explicação de fenômenos de natureza científica, social, profissional, tecnológicos, identificando os diversos pontos de vista e posicionando-se mediante argumentação, com o cuidado de citar as fontes dos recursos utilizados na pesquisa e buscando apresentar conclusões com o uso de diferentes mídias."
+   },
+   {
+    "code": "EMIFMAT04",
+    "pages": [
+     214
+    ],
+    "text": "Reconhecer produtos e/ou processos criativos por meio de fruição, vivências reflexão crítica na produção do conhecimento matemático e sua aplicação no desenvolvimento de processos tecnológicos diversos."
+   },
+   {
+    "code": "EMIFMAT05",
+    "pages": [
+     215
+    ],
+    "text": "Selecionar e mobilizar intencionalmente recursos criativos relacionados à Matemática para resolver problemas de natureza diversa, incluindo aqueles que permitam a produção de novos conhecimentos matemáticos, comunicando com precisão suas ações e reflexões relacionadas a constatações, interpretações e argumentos, bem como adequando-os às situações originais."
+   },
+   {
+    "code": "EMIFCNT04",
+    "pages": [
+     225
+    ],
+    "text": "Reconhecer produtos e/ou processos criativos por meio de fruição, vivências e reflexão crítica sobre a dinâmica dos fenômenos naturais e/ou de processos tecnológicos, com ou sem o uso de dispositivos e aplicativos digitais (como softwares de simulação e de realidade virtual, entre outros)."
+   },
+   {
+    "code": "EMIFCNT10",
+    "pages": [
+     284
+    ],
+    "text": "Avaliar como oportunidades, conhecimentos e recursos relacionados às Ciências da Natureza podem ser utilizados na concretização de projetos pessoais ou produtivos, considerando as diversas tecnologias Disponíveis e os impactos socioambientais."
+   },
+   {
+    "code": "EMIFCHS05",
+    "pages": [
+     237
+    ],
+    "text": "Selecionar e mobilizar intencionalmente recursos criativos para resolver problemas reais relacionados temas e processo de natureza histórica, social, econômica, filosófica, política e/ou cultural, em âmbito local, regional, nacional e/ou global."
+   },
+   {
+    "code": "EMIFCHS09",
+    "pages": [
+     239,
+     275,
+     292
+    ],
+    "text": "Propor e testar estratégias de mediação e intervenção para resolver problemas de natureza sociocultural e de natureza ambiental, em âmbito local, regional, nacional e/ou global, relacionados às Ciências Humanas e Sociais Aplicadas"
+   }
+  ]
+ },
+ "hyphenation": [],
+ "items": [
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCG01",
+   "code": "EMIFCG01",
+   "scope": "CG",
+   "sequence": 1,
+   "type": "habilidade",
+   "text": "Identificar, selecionar, processar e analisar dados, fatos e evidências com curiosidade, atenção, criticidade e ética, inclusive utilizando o apoio de tecnologias digitais.",
+   "stage": "EM",
+   "pdf_page": 205,
+   "pages": [
+    205,
+    213,
+    223,
+    236,
+    245,
+    252,
+    258,
+    264,
+    272,
+    279,
+    287
+   ],
+   "occurrences_with_this_text": 11
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCG02",
+   "code": "EMIFCG02",
+   "scope": "CG",
+   "sequence": 2,
+   "type": "habilidade",
+   "text": "Posicionar-se com base em critérios científicos, éticos e estéticos, utilizando dados, fatos e evidências para respaldar conclusões, opiniões e argumentos, por meio de afirmações claras, ordenadas, coerentes e compreensíveis, sempre respeitando valores universais, como liberdade, democracia, justiça social, pluralidade, solidariedade e sustentabilidade.",
+   "stage": "EM",
+   "pdf_page": 205,
+   "pages": [
+    205,
+    213,
+    223,
+    236,
+    245,
+    252,
+    258,
+    264,
+    272,
+    279,
+    287
+   ],
+   "occurrences_with_this_text": 11
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCG03",
+   "code": "EMIFCG03",
+   "scope": "CG",
+   "sequence": 3,
+   "type": "habilidade",
+   "text": "Utilizar informações, conhecimentos e ideias resultantes de investigações científicas para criar ou propor soluções para problemas diversos.",
+   "stage": "EM",
+   "pdf_page": 205,
+   "pages": [
+    205,
+    214,
+    223,
+    236,
+    246,
+    253,
+    259,
+    265,
+    273,
+    280,
+    288
+   ],
+   "occurrences_with_this_text": 11
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCG04",
+   "code": "EMIFCG04",
+   "scope": "CG",
+   "sequence": 4,
+   "type": "habilidade",
+   "text": "Reconhecer e analisar diferentes manifestações criativas, artísticas e culturais, por meio de vivências presenciais e virtuais que ampliem a visão de mundo, sensibilidade, criticidade e criatividade.",
+   "stage": "EM",
+   "pdf_page": 206,
+   "pages": [
+    206,
+    215,
+    225,
+    237,
+    246,
+    254,
+    260,
+    266,
+    273,
+    280,
+    289
+   ],
+   "occurrences_with_this_text": 11
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCG05",
+   "code": "EMIFCG05",
+   "scope": "CG",
+   "sequence": 5,
+   "type": "habilidade",
+   "text": "Questionar, modificar e adaptar ideias existentes e criar propostas, obras ou soluções criativas, originais ou inovadoras, avaliando e assumindo riscos para lidar com as incertezas e colocá-las em prática.",
+   "stage": "EM",
+   "pdf_page": 206,
+   "pages": [
+    206,
+    215,
+    225,
+    237,
+    246,
+    254,
+    260,
+    266,
+    274,
+    281,
+    289
+   ],
+   "occurrences_with_this_text": 11
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCG06",
+   "code": "EMIFCG06",
+   "scope": "CG",
+   "sequence": 6,
+   "type": "habilidade",
+   "text": "Difundir novas ideias, propostas, obras ou soluções por meio de diferentes linguagens, mídias e plataformas, analógicas e digitais, com confiança e coragem, assegurando que alcancem os interlocutores pretendidos.",
+   "stage": "EM",
+   "pdf_page": 206,
+   "pages": [
+    206,
+    215,
+    225,
+    238,
+    247,
+    254,
+    255,
+    260,
+    261,
+    267,
+    268,
+    274,
+    275,
+    281,
+    283,
+    290,
+    291
+   ],
+   "occurrences_with_this_text": 17
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCG07",
+   "code": "EMIFCG07",
+   "scope": "CG",
+   "sequence": 7,
+   "type": "habilidade",
+   "text": "Reconhecer e analisar questões sociais, culturais e ambientais diversas, identificando e incorporando valores importantes para si e para o coletivo que assegurem a tomada de decisões conscientes, consequentes, colaborativas e responsáveis.",
+   "stage": "EM",
+   "pdf_page": 207,
+   "pages": [
+    207,
+    216,
+    226,
+    238,
+    247,
+    255,
+    261,
+    268,
+    275,
+    283,
+    291
+   ],
+   "occurrences_with_this_text": 11
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCG08",
+   "code": "EMIFCG08",
+   "scope": "CG",
+   "sequence": 8,
+   "type": "habilidade",
+   "text": "Compreender e considerar a situação, a opinião e o sentimento do outro, agindo com empatia, flexibilidade e resiliência para promover o diálogo, a colaboração, a mediação e resolução de conflitos, o combate ao preconceito e a valorização da diversidade.",
+   "stage": "EM",
+   "pdf_page": 207,
+   "pages": [
+    207,
+    216,
+    226,
+    239,
+    247,
+    256,
+    261,
+    268,
+    276,
+    283,
+    292
+   ],
+   "occurrences_with_this_text": 11
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCG09",
+   "code": "EMIFCG09",
+   "scope": "CG",
+   "sequence": 9,
+   "type": "habilidade",
+   "text": "Participar ativamente da proposição, implementação e avaliação de solução para problemas socioculturais e/ou ambientais em nível local, regional, nacional e/ou global, corresponsabilizando-se pela realização de ações e projetos voltados ao bem comum.",
+   "stage": "EM",
+   "pdf_page": 208,
+   "pages": [
+    208,
+    216,
+    226,
+    239,
+    248
+   ],
+   "occurrences_with_this_text": 5
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCG10",
+   "code": "EMIFCG10",
+   "scope": "CG",
+   "sequence": 10,
+   "type": "habilidade",
+   "text": "Reconhecer e utilizar qualidades e fragilidades pessoais com confiança para superar desafios e alcançar objetivos pessoais e profissionais, agindo de forma proativa e empreendedora e perseverando em situações de estresse, frustração, fracasso e adversidade.",
+   "stage": "EM",
+   "pdf_page": 208,
+   "pages": [
+    208,
+    217,
+    228,
+    239,
+    248,
+    256,
+    262,
+    269,
+    276,
+    284,
+    293
+   ],
+   "occurrences_with_this_text": 11
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCG11",
+   "code": "EMIFCG11",
+   "scope": "CG",
+   "sequence": 11,
+   "type": "habilidade",
+   "text": "Utilizar estratégias de planejamento, organização e empreendedorismo para estabelecer e adaptar metas, identificar caminhos, mobilizar apoios e recursos, para realizar projetos pessoais e produtivos com foco, persistência e efetividade.",
+   "stage": "EM",
+   "pdf_page": 208,
+   "pages": [
+    208,
+    217,
+    228,
+    239,
+    249,
+    257,
+    262,
+    270,
+    277,
+    285,
+    293
+   ],
+   "occurrences_with_this_text": 11
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCG12",
+   "code": "EMIFCG12",
+   "scope": "CG",
+   "sequence": 12,
+   "type": "habilidade",
+   "text": "Refletir continuamente sobre seu próprio desenvolvimento e sobre seus objetivos presentes e futuros, identificando aspirações e oportunidades, inclusive relacionadas ao mundo do trabalho, que orientem escolhas, esforços e ações em relação à sua vida pessoal, profissional e cidadã.",
+   "stage": "EM",
+   "pdf_page": 209,
+   "pages": [
+    209,
+    217,
+    229,
+    240,
+    249,
+    257,
+    263,
+    270,
+    277,
+    285,
+    294
+   ],
+   "occurrences_with_this_text": 11
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFLGG01",
+   "code": "EMIFLGG01",
+   "scope": "LGG",
+   "sequence": 1,
+   "type": "habilidade",
+   "text": "Investigar e analisar a organização, o funcionamento e/ou os efeitos de sentido de enunciados e discursos materializados nas diversas línguas e linguagens (imagens estáticas e em movimento; música; linguagens corporais e do movimento, entre outras), situando-os no contexto de um ou mais campos de atuação social e considerando dados e informações disponíveis em diferentes mídias.",
+   "stage": "EM",
+   "pdf_page": 205,
+   "pages": [
+    205,
+    252,
+    272,
+    279
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFLGG02",
+   "code": "EMIFLGG02",
+   "scope": "LGG",
+   "sequence": 2,
+   "type": "habilidade",
+   "text": "Levantar e testar hipóteses sobre a organização, o funcionamento e/ou os efeitos de sentido de enunciados e discursos materializados nas diversas línguas e linguagens (imagens estáticas e em movimento; música; linguagens corporais e do movimento, entre outras), situando-os no contexto de um ou mais campos de atuação social e utilizando procedimentos e linguagens adequados à investigação científica.",
+   "stage": "EM",
+   "pdf_page": 205,
+   "pages": [
+    205,
+    252,
+    272,
+    279
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFLGG03",
+   "code": "EMIFLGG03",
+   "scope": "LGG",
+   "sequence": 3,
+   "type": "habilidade",
+   "text": "Selecionar e sistematizar, com base em estudos e/ou pesquisas (bibliográfica, exploratória, de campo, experimental etc.) em fontes confiáveis, informações sobre português brasileiro, língua(s) e/ou linguagem(ns) específicas, visando fundamentar reflexões e hipóteses sobre a organização, o funcionamento e/ou os efeitos de sentido de enunciados e discursos materializados nas diversas línguas e linguagens (imagens estáticas e em movimento; música; linguagens corporais e do movimento, entre outras), identificando os diversos pontos de vista e posicionando-se mediante argumentação, com o cuidado de citar as fontes dos recursos utilizados na pesquisa e buscando apresentar conclusões com o uso de diferentes mídias.",
+   "stage": "EM",
+   "pdf_page": 205,
+   "pages": [
+    205,
+    253,
+    273,
+    280
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFLGG04",
+   "code": "EMIFLGG04",
+   "scope": "LGG",
+   "sequence": 4,
+   "type": "habilidade",
+   "text": "Reconhecer produtos e/ou processos criativos por meio de fruição, vivências e reflexão crítica sobre obras ou eventos de diferentes práticas artísticas, culturais e/ou corporais, ampliando o repertório/domínio pessoal sobre o funcionamento e os recursos da(s) língua(s) ou da(s) linguagem(ns).",
+   "stage": "EM",
+   "pdf_page": 206,
+   "pages": [
+    206,
+    253,
+    273,
+    280
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFLGG05",
+   "code": "EMIFLGG05",
+   "scope": "LGG",
+   "sequence": 5,
+   "type": "habilidade",
+   "text": "Selecionar e mobilizar intencionalmente, em um ou mais campos de atuação social, recursos criativos de diferentes línguas e linguagens (imagens estáticas e em movimento; música; linguagens corporais e do movimento, entre outras), para participar de projetos e/ou processos criativos.",
+   "stage": "EM",
+   "pdf_page": 206,
+   "pages": [
+    206,
+    254,
+    274,
+    281
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFLGG06",
+   "code": "EMIFLGG06",
+   "scope": "LGG",
+   "sequence": 6,
+   "type": "habilidade",
+   "text": "Propor e testar soluções éticas, estéticas, criativas e inovadoras para problemas reais, utilizando as diversas línguas e linguagens (imagens estáticas e em movimento; línguas; linguagens corporais e do movimento, entre outras), em um ou mais campos de atuação social, combatendo a estereotipia, o lugar-comum e o clichê.",
+   "stage": "EM",
+   "pdf_page": 206,
+   "pages": [
+    206,
+    254,
+    274,
+    281
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFLGG07",
+   "code": "EMIFLGG07",
+   "scope": "LGG",
+   "sequence": 7,
+   "type": "habilidade",
+   "text": "Identificar e explicar questões socioculturais e ambientais passíveis de mediação e intervenção por meio de práticas de linguagem.",
+   "stage": "EM",
+   "pdf_page": 207,
+   "pages": [
+    207,
+    255,
+    275,
+    283
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFLGG08",
+   "code": "EMIFLGG08",
+   "scope": "LGG",
+   "sequence": 8,
+   "type": "habilidade",
+   "text": "Selecionar e mobilizar intencionalmente conhecimentos e recursos das práticas de linguagem para propor ações individuais e/ou coletivas de mediação e intervenção sobre formas de interação e de atuação social, artístico-cultural ou ambiental, visando colaborar para o convívio democrático e republicano com a diversidade humana e para o cuidado com o meio ambiente.",
+   "stage": "EM",
+   "pdf_page": 207,
+   "pages": [
+    207,
+    255,
+    275,
+    283
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFLGG09",
+   "code": "EMIFLGG09",
+   "scope": "LGG",
+   "sequence": 9,
+   "type": "habilidade",
+   "text": "Propor e testar estratégias de mediação e intervenção sociocultural e ambiental, selecionando adequadamente elementos das diferentes linguagens.",
+   "stage": "EM",
+   "pdf_page": 207,
+   "pages": [
+    207,
+    255,
+    275,
+    283
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFLGG10",
+   "code": "EMIFLGG10",
+   "scope": "LGG",
+   "sequence": 10,
+   "type": "habilidade",
+   "text": "Avaliar como oportunidades, conhecimentos e recursos relacionados às várias linguagens podem ser utilizados na concretização de projetos pessoais ou produtivos, considerando as diversas tecnologias disponíveis e os impactos socioambientais.",
+   "stage": "EM",
+   "pdf_page": 208,
+   "pages": [
+    208,
+    256,
+    276,
+    284
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFLGG11",
+   "code": "EMIFLGG11",
+   "scope": "LGG",
+   "sequence": 11,
+   "type": "habilidade",
+   "text": "Selecionar e mobilizar intencionalmente conhecimentos e recursos das práticas de linguagem para desenvolver um projeto pessoal ou um empreendimento produtivo.",
+   "stage": "EM",
+   "pdf_page": 208,
+   "pages": [
+    208,
+    256,
+    277,
+    284
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFLGG12",
+   "code": "EMIFLGG12",
+   "scope": "LGG",
+   "sequence": 12,
+   "type": "habilidade",
+   "text": "Desenvolver projetos pessoais ou produtivos, utilizando as práticas de linguagens socialmente relevantes, em diferentes campos de atuação, para formular propostas concretas, articuladas com o projeto de vida.",
+   "stage": "EM",
+   "pdf_page": 208,
+   "pages": [
+    208,
+    257,
+    277,
+    285
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFMAT01",
+   "code": "EMIFMAT01",
+   "scope": "MAT",
+   "sequence": 1,
+   "type": "habilidade",
+   "text": "Investigar e analisar situações problema identificando e selecionando conhecimentos matemáticos relevantes para uma dada situação, elaborando modelos para sua representação.",
+   "stage": "EM",
+   "pdf_page": 213,
+   "pages": [
+    213,
+    252,
+    258,
+    264
+   ],
+   "occurrences_with_this_text": 3
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFMAT02",
+   "code": "EMIFMAT02",
+   "scope": "MAT",
+   "sequence": 2,
+   "type": "habilidade",
+   "text": "Levantar e testar hipóteses sobre variáveis que interferem na explicação ou resolução de uma situação-problema elaborando modelos com a linguagem matemática para analisá-la e avaliar a sua adequação em termos de possíveis limitações, eficiências e possibilidades de generalização.",
+   "stage": "EM",
+   "pdf_page": 213,
+   "pages": [
+    213,
+    252,
+    258,
+    264
+   ],
+   "occurrences_with_this_text": 2
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFMAT03",
+   "code": "EMIFMAT03",
+   "scope": "MAT",
+   "sequence": 3,
+   "type": "habilidade",
+   "text": "Selecionar e sistematizar, com base em estudos e/ou pesquisas (bibliográfica, exploratória, de campo, experimental etc. em fontes confiáveis, informações sobre a contribuição da matemática na explicação de fenômenos de natureza científica, social, profissional, cultural, de processos tecnológicos, identificando os diversos pontos de vista e posicionando-se mediante argumentação com o cuidado de citar fontes dos recursos utilizados na pesquisa e buscando apresentar conclusões com o uso de diferentes mídias.",
+   "stage": "EM",
+   "pdf_page": 213,
+   "pages": [
+    213,
+    252,
+    258,
+    264
+   ],
+   "occurrences_with_this_text": 3
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFMAT04",
+   "code": "EMIFMAT04",
+   "scope": "MAT",
+   "sequence": 4,
+   "type": "habilidade",
+   "text": "Reconhecer produtos e/ou processos criativos por meio de fruição, vivências e reflexão crítica na produção do conhecimento matemático e sua aplicação no desenvolvimento de processos tecnológicos diversos.",
+   "stage": "EM",
+   "pdf_page": 214,
+   "pages": [
+    214,
+    253,
+    260,
+    266
+   ],
+   "occurrences_with_this_text": 3
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFMAT05",
+   "code": "EMIFMAT05",
+   "scope": "MAT",
+   "sequence": 5,
+   "type": "habilidade",
+   "text": "Selecionar e mobilizar intencionalmente recursos criativos relacionados à matemática para resolver problemas de natureza diversa, incluindo aqueles que permitam a produção de novos conhecimentos matemáticos, comunicando com precisão suas ações e reflexões relacionadas a constatações, interpretações e argumentos, bem como adequando-os às situações originais.",
+   "stage": "EM",
+   "pdf_page": 215,
+   "pages": [
+    215,
+    254,
+    260,
+    266
+   ],
+   "occurrences_with_this_text": 3
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFMAT06",
+   "code": "EMIFMAT06",
+   "scope": "MAT",
+   "sequence": 6,
+   "type": "habilidade",
+   "text": "Propor e testar soluções éticas, estéticas, criativas e inovadoras para problemas reais, considerando a aplicação dos conhecimentos matemáticos associados ao domínio de operações e relações matemáticas simbólicas e formais, de modo a desenvolver novas abordagens e estratégias para enfrentar novas situações.",
+   "stage": "EM",
+   "pdf_page": 215,
+   "pages": [
+    215,
+    254,
+    260,
+    267
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFMAT07",
+   "code": "EMIFMAT07",
+   "scope": "MAT",
+   "sequence": 7,
+   "type": "habilidade",
+   "text": "Identificar e explicar questões socioculturais e ambientais aplicando conhecimentos e habilidades matemáticas para avaliar e tomar decisões em relação ao que foi observado.",
+   "stage": "EM",
+   "pdf_page": 215,
+   "pages": [
+    215,
+    255,
+    261,
+    268
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFMAT08",
+   "code": "EMIFMAT08",
+   "scope": "MAT",
+   "sequence": 8,
+   "type": "habilidade",
+   "text": "Selecionar e mobilizar intencionalmente conhecimentos e recursos matemáticos para propor ações individuais e/ou coletivas de mediação e intervenção sobre problemas socioculturais e problemas ambientais.",
+   "stage": "EM",
+   "pdf_page": 215,
+   "pages": [
+    215,
+    255,
+    261,
+    268
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFMAT09",
+   "code": "EMIFMAT09",
+   "scope": "MAT",
+   "sequence": 9,
+   "type": "habilidade",
+   "text": "Propor e testar estratégias de mediação e intervenção para resolver problemas de natureza sociocultural e de natureza ambiental relacionados à Matemática.",
+   "stage": "EM",
+   "pdf_page": 216,
+   "pages": [
+    216,
+    255,
+    261,
+    268
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFMAT10",
+   "code": "EMIFMAT10",
+   "scope": "MAT",
+   "sequence": 10,
+   "type": "habilidade",
+   "text": "Avaliar como oportunidades, conhecimentos e recursos relacionados à Matemática podem ser utilizados na concretização de projetos pessoais ou produtivos, considerando as diversas tecnologias disponíveis e os impactos socioambientais.",
+   "stage": "EM",
+   "pdf_page": 217,
+   "pages": [
+    217,
+    256,
+    262,
+    269
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFMAT11",
+   "code": "EMIFMAT11",
+   "scope": "MAT",
+   "sequence": 11,
+   "type": "habilidade",
+   "text": "Selecionar e mobilizar intencionalmente conhecimentos e recursos da Matemática para desenvolver um projeto pessoal ou um empreendimento produtivo.",
+   "stage": "EM",
+   "pdf_page": 217,
+   "pages": [
+    217,
+    256,
+    262,
+    270
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFMAT12",
+   "code": "EMIFMAT12",
+   "scope": "MAT",
+   "sequence": 12,
+   "type": "habilidade",
+   "text": "Desenvolver projetos pessoais ou produtivos, utilizando processos e conhecimentos matemáticos para formular propostas concretas, articuladas com o projeto de vida.",
+   "stage": "EM",
+   "pdf_page": 217,
+   "pages": [
+    217,
+    257,
+    262,
+    270
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCNT01",
+   "code": "EMIFCNT01",
+   "scope": "CNT",
+   "sequence": 1,
+   "type": "habilidade",
+   "text": "Investigar e analisar situações-problema e variáveis que interferem na dinâmica de fenômenos da natureza e/ou de processos tecnológicos, considerando dados e informações disponíveis em diferentes mídias, com ou sem o uso de dispositivos e aplicativos digitais.",
+   "stage": "EM",
+   "pdf_page": 223,
+   "pages": [
+    223,
+    264,
+    279,
+    287
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCNT02",
+   "code": "EMIFCNT02",
+   "scope": "CNT",
+   "sequence": 2,
+   "type": "habilidade",
+   "text": "Levantar e testar hipóteses sobre variáveis que interferem na dinâmica de fenômenos da natureza e/ou de processos tecnológicos, com ou sem o uso de dispositivos e aplicativos digitais, utilizando procedimentos e linguagens adequados à investigação científica.",
+   "stage": "EM",
+   "pdf_page": 223,
+   "pages": [
+    223,
+    264,
+    279,
+    287
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCNT03",
+   "code": "EMIFCNT03",
+   "scope": "CNT",
+   "sequence": 3,
+   "type": "habilidade",
+   "text": "Selecionar e sistematizar, com base em estudos e/ou pesquisas (bibliográfica, exploratória, de campo, experimental etc.) em fontes confiáveis, informações sobre a dinâmica dos fenômenos da natureza e/ou de processos tecnológicos, identificando os diversos pontos de vista e posicionando-se mediante argumentação, com o cuidado de citar as fontes dos recursos utilizados na pesquisa e buscando apresentar conclusões com o uso de diferentes mídias.",
+   "stage": "EM",
+   "pdf_page": 223,
+   "pages": [
+    223,
+    264,
+    279,
+    288
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCNT04",
+   "code": "EMIFCNT04",
+   "scope": "CNT",
+   "sequence": 4,
+   "type": "habilidade",
+   "text": "Reconhecer produtos e/ou Processos criativos por meio de fruição, vivências e reflexão crítica sobre a dinâmica dos fenômenos naturais e/ou de processos tecnológicos, com ou sem o uso de dispositivos e aplicativos digitais (como softwares de simulação e de realidade virtual, entre outros).",
+   "stage": "EM",
+   "pdf_page": 225,
+   "pages": [
+    225,
+    266,
+    280,
+    289
+   ],
+   "occurrences_with_this_text": 3
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCNT05",
+   "code": "EMIFCNT05",
+   "scope": "CNT",
+   "sequence": 5,
+   "type": "habilidade",
+   "text": "Selecionar e mobilizar intencionalmente recursos criativos relacionados às Ciências da Natureza para resolver problemas reais do ambiente e da sociedade, explorando e contrapondo diversas fontes de informação.",
+   "stage": "EM",
+   "pdf_page": 225,
+   "pages": [
+    225,
+    266,
+    281,
+    289
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCNT06",
+   "code": "EMIFCNT06",
+   "scope": "CNT",
+   "sequence": 6,
+   "type": "habilidade",
+   "text": "Propor e testar soluções éticas, estéticas, criativas e inovadoras para problemas reais, considerando a aplicação de design de soluções e o uso de tecnologias digitais, programação e/ou pensamento computacional que apoiem a construção de protótipos, dispositivos e/ou equipamentos, com o intuito de melhorar a qualidade de vida e/ou os processos produtivos.",
+   "stage": "EM",
+   "pdf_page": 225,
+   "pages": [
+    225,
+    267,
+    281,
+    290
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCNT07",
+   "code": "EMIFCNT07",
+   "scope": "CNT",
+   "sequence": 7,
+   "type": "habilidade",
+   "text": "Identificar e explicar questões socioculturais e ambientais relacionadas a fenômenos físicos, químicos e/ou biológicos.",
+   "stage": "EM",
+   "pdf_page": 226,
+   "pages": [
+    226,
+    268,
+    283,
+    291
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCNT08",
+   "code": "EMIFCNT08",
+   "scope": "CNT",
+   "sequence": 8,
+   "type": "habilidade",
+   "text": "Selecionar e mobilizar intencionalmente conhecimentos e recursos das Ciências da Natureza para propor ações individuais e/ou coletivas de mediação e intervenção sobre problemas socioculturais e problemas ambientais.",
+   "stage": "EM",
+   "pdf_page": 226,
+   "pages": [
+    226,
+    268,
+    283,
+    291
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCNT09",
+   "code": "EMIFCNT09",
+   "scope": "CNT",
+   "sequence": 9,
+   "type": "habilidade",
+   "text": "Propor e testar estratégias de mediação e intervenção para resolver problemas de natureza sociocultural e de natureza ambiental relacionados às Ciências da Natureza.",
+   "stage": "EM",
+   "pdf_page": 226,
+   "pages": [
+    226,
+    268,
+    283,
+    291
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCNT10",
+   "code": "EMIFCNT10",
+   "scope": "CNT",
+   "sequence": 10,
+   "type": "habilidade",
+   "text": "Avaliar como oportunidades, conhecimentos e recursos relacionados às Ciências da Natureza podem ser utilizados na concretização de projetos pessoais ou produtivos, considerando as diversas tecnologias disponíveis e os impactos socioambientais.",
+   "stage": "EM",
+   "pdf_page": 228,
+   "pages": [
+    228,
+    269,
+    284,
+    293
+   ],
+   "occurrences_with_this_text": 3
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCNT11",
+   "code": "EMIFCNT11",
+   "scope": "CNT",
+   "sequence": 11,
+   "type": "habilidade",
+   "text": "Selecionar e mobilizar intencionalmente conhecimentos e recursos das Ciências da Natureza para desenvolver um projeto pessoal ou um empreendimento produtivo.",
+   "stage": "EM",
+   "pdf_page": 228,
+   "pages": [
+    228,
+    270,
+    284,
+    293
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCNT12",
+   "code": "EMIFCNT12",
+   "scope": "CNT",
+   "sequence": 12,
+   "type": "habilidade",
+   "text": "Desenvolver projetos pessoais ou produtivos, utilizando as Ciências da Natureza e suas Tecnologias para formular propostas concretas, articuladas com o projeto de vida.",
+   "stage": "EM",
+   "pdf_page": 228,
+   "pages": [
+    228,
+    270,
+    285,
+    293
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCHS01",
+   "code": "EMIFCHS01",
+   "scope": "CHS",
+   "sequence": 1,
+   "type": "habilidade",
+   "text": "Investigar e analisar situações problema envolvendo temas e processos de natureza histórica, social, econômica, filosófica, política e/ou cultural, em âmbito local, regional, nacional e/ou global, considerando dados e informações disponíveis em diferentes mídias.",
+   "stage": "EM",
+   "pdf_page": 236,
+   "pages": [
+    236,
+    258,
+    272,
+    287
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCHS02",
+   "code": "EMIFCHS02",
+   "scope": "CHS",
+   "sequence": 2,
+   "type": "habilidade",
+   "text": "Levantar e testar hipóteses sobre temas e processos de natureza histórica, social, econômica, filosófica, política e/ou cultural, em âmbito local, regional, nacional e/ou global, contextualizando os conhecimentos em sua realidade local e utilizando procedimentos e linguagens adequados à investigação científica.",
+   "stage": "EM",
+   "pdf_page": 236,
+   "pages": [
+    236,
+    258,
+    272,
+    287
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCHS03",
+   "code": "EMIFCHS03",
+   "scope": "CHS",
+   "sequence": 3,
+   "type": "habilidade",
+   "text": "Selecionar e sistematizar, com base em estudos e/ou pesquisas (bibliográfica, exploratória, de campo, experimental etc.) em fontes confiáveis, informações sobre temas e processos de natureza histórica, social, econômica, filosófica, política e/ou cultural, em âmbito local, regional, nacional e/ou global, identificando os diversos pontos de vista e posicionando-se mediante argumentação, com o cuidado de citar as fontes dos recursos utilizados na pesquisa e buscando apresentar conclusões com o uso de diferentes mídias.",
+   "stage": "EM",
+   "pdf_page": 236,
+   "pages": [
+    236,
+    258,
+    273,
+    288
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCHS04",
+   "code": "EMIFCHS04",
+   "scope": "CHS",
+   "sequence": 4,
+   "type": "habilidade",
+   "text": "Reconhecer produtos e/ou processos criativos por meio de fruição, vivências e reflexão crítica sobre temas e processos de natureza histórica, social, econômica, filosófica, política e/ou cultural, em âmbito local, regional, nacional e/ou global.",
+   "stage": "EM",
+   "pdf_page": 237,
+   "pages": [
+    237,
+    260,
+    273,
+    289
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCHS05",
+   "code": "EMIFCHS05",
+   "scope": "CHS",
+   "sequence": 5,
+   "type": "habilidade",
+   "text": "Selecionar e mobilizar intencionalmente recursos criativos para resolver problemas reais relacionados temas e processos de natureza histórica, social, econômica, filosófica, política e/ou cultural, em âmbito local, regional, nacional e/ou global.",
+   "stage": "EM",
+   "pdf_page": 237,
+   "pages": [
+    237,
+    260,
+    274,
+    289
+   ],
+   "occurrences_with_this_text": 3
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCHS06",
+   "code": "EMIFCHS06",
+   "scope": "CHS",
+   "sequence": 6,
+   "type": "habilidade",
+   "text": "Propor e testar soluções éticas, estéticas, criativas e inovadoras para problemas reais relacionados a temas e processos de natureza histórica, social, econômica, filosófica, política e/ou cultural, em âmbito local, regional, nacional e/ou global.",
+   "stage": "EM",
+   "pdf_page": 238,
+   "pages": [
+    238,
+    260,
+    274,
+    290
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCHS07",
+   "code": "EMIFCHS07",
+   "scope": "CHS",
+   "sequence": 7,
+   "type": "habilidade",
+   "text": "Identificar e explicar situações em que ocorram conflitos, desequilíbrios e ameaças a grupos sociais, à diversidade de modos de vida, às diferentes identidades culturais e ao meio ambiente, em âmbito local, regional, nacional e/ou global, com base em fenômenos relacionados às Ciências Humanas e Sociais Aplicadas.",
+   "stage": "EM",
+   "pdf_page": 238,
+   "pages": [
+    238,
+    261,
+    275,
+    291
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCHS08",
+   "code": "EMIFCHS08",
+   "scope": "CHS",
+   "sequence": 8,
+   "type": "habilidade",
+   "text": "Selecionar e mobilizar intencionalmente conhecimentos e recursos das Ciências Humanas e Sociais Aplicadas para propor ações individuais e/ou coletivas de mediação e intervenção sobre problemas de natureza sociocultural e de natureza ambiental, em âmbito local, regional, nacional e/ou global, baseadas no respeito às diferenças, na escuta, na empatia e na responsabilidade socioambiental.",
+   "stage": "EM",
+   "pdf_page": 238,
+   "pages": [
+    238,
+    261,
+    275,
+    291
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCHS09",
+   "code": "EMIFCHS09",
+   "scope": "CHS",
+   "sequence": 9,
+   "type": "habilidade",
+   "text": "Propor e testar estratégias de mediação e intervenção para resolver problemas de natureza sociocultural e de natureza ambiental, em âmbito local, regional, nacional e/ou global, relacionados às Ciências Humanas e Sociais Aplicadas.",
+   "stage": "EM",
+   "pdf_page": 239,
+   "pages": [
+    239,
+    261,
+    275,
+    292
+   ],
+   "occurrences_with_this_text": 1
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCHS10",
+   "code": "EMIFCHS10",
+   "scope": "CHS",
+   "sequence": 10,
+   "type": "habilidade",
+   "text": "Avaliar como oportunidades, conhecimentos e recursos relacionados às Ciências Humanas e Sociais Aplicadas podem ser utilizadas na concretização de projetos pessoais ou produtivos, em âmbito local, regional, nacional e/ou global, considerando as diversas tecnologias disponíveis, os impactos socioambientais, os direitos humanos e a promoção da cidadania.",
+   "stage": "EM",
+   "pdf_page": 239,
+   "pages": [
+    239,
+    262,
+    276,
+    293
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCHS11",
+   "code": "EMIFCHS11",
+   "scope": "CHS",
+   "sequence": 11,
+   "type": "habilidade",
+   "text": "Selecionar e mobilizar intencionalmente conhecimentos e recursos das Ciências Humanas e Sociais Aplicadas para desenvolver um projeto pessoal ou um empreendimento produtivo, em âmbito local, regional, nacional e/ou global.",
+   "stage": "EM",
+   "pdf_page": 239,
+   "pages": [
+    239,
+    262,
+    277,
+    293
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFCHS12",
+   "code": "EMIFCHS12",
+   "scope": "CHS",
+   "sequence": 12,
+   "type": "habilidade",
+   "text": "Desenvolver projetos pessoais ou produtivos, utilizando as Ciências Humanas e Sociais Aplicadas para formular propostas concretas, articuladas com o projeto de vida, em âmbito local, regional, nacional e/ou global.",
+   "stage": "EM",
+   "pdf_page": 240,
+   "pages": [
+    240,
+    262,
+    277,
+    294
+   ],
+   "occurrences_with_this_text": 4
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFFTP01",
+   "code": "EMIFFTP01",
+   "scope": "FTP",
+   "sequence": 1,
+   "type": "habilidade",
+   "text": "Investigar, analisar e resolver problemas do cotidiano pessoal, da escola e do trabalho, considerando dados e informações disponíveis em diferentes mídias, planejando, desenvolvendo e avaliando as atividades realizadas, compreendendo a proposição de soluções para o problema identificado, a descrição de proposições lógicas por meio de fluxogramas, a aplicação de variáveis e constantes, a aplicação de operadores lógicos, de operadores aritméticos, de laços de repetição, de decisão e de condição.",
+   "stage": "EM",
+   "pdf_page": 245,
+   "pages": [
+    245
+   ],
+   "occurrences_with_this_text": 1
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFFTP02",
+   "code": "EMIFFTP02",
+   "scope": "FTP",
+   "sequence": 2,
+   "type": "habilidade",
+   "text": "Levantar e testar hipóteses para resolver problemas do cotidiano pessoal, da escola e do trabalho, utilizando procedimentos e linguagens adequados à investigação científica.",
+   "stage": "EM",
+   "pdf_page": 245,
+   "pages": [
+    245
+   ],
+   "occurrences_with_this_text": 1
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFFTP03",
+   "code": "EMIFFTP03",
+   "scope": "FTP",
+   "sequence": 3,
+   "type": "habilidade",
+   "text": "Selecionar e sistematizar, com base em estudos e/ou pesquisas (bibliográfica, exploratória, de campo, experimental etc.) em fontes confiáveis, informações sobre problemas do cotidiano pessoal, da escola e do trabalho, identificando os diversos pontos de vista e posicionando-se mediante argumentação, com o cuidado de citar as fontes dos recursos utilizados na pesquisa e buscando apresentar conclusões com o uso de diferentes mídias.",
+   "stage": "EM",
+   "pdf_page": 245,
+   "pages": [
+    245
+   ],
+   "occurrences_with_this_text": 1
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFFTP04",
+   "code": "EMIFFTP04",
+   "scope": "FTP",
+   "sequence": 4,
+   "type": "habilidade",
+   "text": "Reconhecer produtos, serviços e/ou processos criativos por meio de fruição, vivências e reflexão crítica sobre as funcionalidades de ferramentas de produtividade, colaboração e/ou comunicação.",
+   "stage": "EM",
+   "pdf_page": 246,
+   "pages": [
+    246
+   ],
+   "occurrences_with_this_text": 1
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFFTP05",
+   "code": "EMIFFTP05",
+   "scope": "FTP",
+   "sequence": 5,
+   "type": "habilidade",
+   "text": "Selecionar e mobilizar intencionalmente recursos criativos para resolver problemas reais relacionados à produtividade, à colaboração e/ou à comunicação.",
+   "stage": "EM",
+   "pdf_page": 246,
+   "pages": [
+    246
+   ],
+   "occurrences_with_this_text": 1
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFFTP06",
+   "code": "EMIFFTP06",
+   "scope": "FTP",
+   "sequence": 6,
+   "type": "habilidade",
+   "text": "Propor e testar soluções éticas, estéticas, criativas e inovadoras para problemas reais relacionados à produtividade, à colaboração e/ou à comunicação, observando a necessidade de seguir as boas práticas de segurança da informação no uso das ferramentas.",
+   "stage": "EM",
+   "pdf_page": 246,
+   "pages": [
+    246
+   ],
+   "occurrences_with_this_text": 1
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFFTP07",
+   "code": "EMIFFTP07",
+   "scope": "FTP",
+   "sequence": 7,
+   "type": "habilidade",
+   "text": "Identificar e explicar normas e valores sociais relevantes à convivência cidadã no trabalho, considerando os seus próprios valores e crenças, suas aspirações profissionais, avaliando o próprio comportamento frente ao meio em que está inserido, a importância do respeito às diferenças individuais e a preservação do meio ambiente.",
+   "stage": "EM",
+   "pdf_page": 247,
+   "pages": [
+    247
+   ],
+   "occurrences_with_this_text": 1
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFFTP08",
+   "code": "EMIFFTP08",
+   "scope": "FTP",
+   "sequence": 8,
+   "type": "habilidade",
+   "text": "Selecionar e mobilizar intencionalmente conhecimentos sobre o mundo do trabalho, demonstrando comprometimento em suas atividades pessoais e profissionais, realizando as atividades dentro dos prazos estabelecidos, o cumprimento de suas atribuições na equipe de forma colaborativa, valorizando as diferenças socioculturais e a conservação ambiental.",
+   "stage": "EM",
+   "pdf_page": 247,
+   "pages": [
+    247
+   ],
+   "occurrences_with_this_text": 1
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFFTP09",
+   "code": "EMIFFTP09",
+   "scope": "FTP",
+   "sequence": 9,
+   "type": "habilidade",
+   "text": "Propor e testar estratégias de mediação e intervenção para atuar em equipes de forma colaborativa, respeitando as diferenças individuais e socioculturais, níveis hierárquicos, as ideias propostas para a discussão e a contribuição necessária para o alcance dos objetivos da equipe, desenvolvendo uma avaliação crítica dos desempenhos individuais de acordo com critérios estabelecidos e o feedback aos seus pares, tendo em vista a melhoria de desempenhos e a conservação ambiental.",
+   "stage": "EM",
+   "pdf_page": 248,
+   "pages": [
+    248
+   ],
+   "occurrences_with_this_text": 1
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFFTP10",
+   "code": "EMIFFTP10",
+   "scope": "FTP",
+   "sequence": 10,
+   "type": "habilidade",
+   "text": "Avaliar as relações entre a formação escolar, geral e profissional, e a construção da carreira profissional, analisando as características do estágio, do programa de aprendizagem profissional, do programa de trainee, para identificar os programas alinhados a cada objetivo profissional.",
+   "stage": "EM",
+   "pdf_page": 248,
+   "pages": [
+    248
+   ],
+   "occurrences_with_this_text": 1
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFFTP11",
+   "code": "EMIFFTP11",
+   "scope": "FTP",
+   "sequence": 11,
+   "type": "habilidade",
+   "text": "Selecionar e mobilizar intencionalmente conhecimentos sobre o mundo do trabalho para desenvolver um projeto pessoal, profissional ou um empreendimento produtivo, estabelecendo objetivos e metas, avaliando as condições e recursos necessários para seu alcance e definindo um modelo de negócios.",
+   "stage": "EM",
+   "pdf_page": 248,
+   "pages": [
+    248
+   ],
+   "occurrences_with_this_text": 1
+  },
+  {
+   "key": "curriculo-paulista-em-2020/EMIFFTP12",
+   "code": "EMIFFTP12",
+   "scope": "FTP",
+   "sequence": 12,
+   "type": "habilidade",
+   "text": "Empreender projetos pessoais ou produtivos, considerando o contexto local, regional, nacional e/ou global, o próprio potencial, as características dos cursos de qualificação e dos cursos técnicos, do domínio de idiomas relevantes para o mundo do trabalho, identificando as oportunidades de formação profissional existentes no mundo do trabalho e o alinhamento das oportunidades ao projeto de vida.",
+   "stage": "EM",
+   "pdf_page": 249,
+   "pages": [
+    249
+   ],
+   "occurrences_with_this_text": 1
+  }
+ ]
+}

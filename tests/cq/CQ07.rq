@@ -1,0 +1,6 @@
+# CQ07: Which content topics does subject $subject address, and at which levels does each appear? Per framework.
+SELECT DISTINCT ?framework ?topic ?level WHERE {
+  ?t a v-edu:ContentTopic ; v-edu:inSubject $subject ; skos:prefLabel ?topic ;
+     skos:inScheme/v-edu:lookupKey ?framework .
+  ?o v-edu:addresses ?t ; v-edu:appliesToLevel/skos:prefLabel ?level .
+} ORDER BY ?framework ?topic ?level

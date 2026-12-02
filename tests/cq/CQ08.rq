@@ -1,0 +1,6 @@
+# CQ08: Which objectives address content topic "$topic"?
+SELECT ?code WHERE {
+  ?t a v-edu:ContentTopic ; skos:prefLabel ?name .
+  ?o v-edu:addresses ?t ; skos:notation ?code .
+  FILTER(str(?name) = "$topic" && datatype(?code) = br:bnccCode)
+} ORDER BY ?code

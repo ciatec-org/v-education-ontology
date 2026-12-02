@@ -1,0 +1,5 @@
+# CQ03: In which frameworks does the code $code exist?
+SELECT ?framework WHERE {
+  ?o a v-edu:LearningObjective ; skos:notation ?c ; skos:inScheme/v-edu:lookupKey ?framework .
+  FILTER(str(?c) = "$code")
+} ORDER BY ?framework

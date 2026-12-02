@@ -1,0 +1,8 @@
+# CQ16, second part: Which objectives span ISCED levels $a and $b?
+SELECT DISTINCT ?o WHERE {
+  ?o a v-edu:LearningObjective ; v-edu:appliesToLevel/v-edu:subLevelOf* ?l1 ; v-edu:appliesToLevel/v-edu:subLevelOf* ?l2 .
+  ?l1 skos:exactMatch|skos:closeMatch ?c1 .
+  ?c1 skos:notation "$a"^^v-edu:isced2011Level .
+  ?l2 skos:exactMatch|skos:closeMatch ?c2 .
+  ?c2 skos:notation "$b"^^v-edu:isced2011Level .
+}

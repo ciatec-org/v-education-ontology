@@ -1,0 +1,584 @@
+{
+ "dataset": "atos-normativos",
+ "extractors": [
+  "extract_acts.py"
+ ],
+ "counts": {
+  "acts": 8,
+  "resolutions": 4,
+  "opinions": 4,
+  "based_on": 4,
+  "framework_links": 5
+ },
+ "acts": [
+  {
+   "key": "ato/BR-PAR-CNE-CP-15-2017",
+   "identifier": "BR-PAR-CNE-CP-15-2017",
+   "type": "parecer",
+   "body": "CNE/CP",
+   "number": 15,
+   "year": 2017,
+   "title": "Parecer CNE/CP nº 15/2017",
+   "summary": "Base Nacional Comum Curricular (BNCC)",
+   "act_date": "2017-12-15",
+   "gazette_date": null,
+   "gazette_section": null,
+   "gazette_page": null,
+   "in_force_from": null,
+   "approval_instrument": "Portaria n° 1.570",
+   "approval_date": "2017-12-20",
+   "approval_gazette_date": "2017-12-21",
+   "approval_gazette_section": 1,
+   "approval_gazette_page": "146",
+   "urn_lex": null,
+   "based_on": [],
+   "frameworks": [],
+   "source": {
+    "file": "sources/br-bncc/parecer-cne-cp-no-15-2017.pdf",
+    "sha256": "9f704ec4c199b283727e6b335ed845d6240c6678f3c871226ebea506e1b3a87f",
+    "url": "https://www.gov.br/mec/pt-br/cne/pdf/base-nacional-comum-curricular-bncc/parecer-cne-cp-no-15-2017-aprovado-em-15-de-dezembro-de-2017-base-nacional-comum-curricular-bncc"
+   },
+   "evidence": [
+    {
+     "field": "homologacao",
+     "file": "sources/br-bncc/parecer-cne-cp-no-15-2017.pdf",
+     "page": 1,
+     "excerpt": "PARECER HOMOLOGADO Portaria n° 1.570, publicada no D.O.U. de 21/12/2017, Seção 1, Pág. 146."
+    },
+    {
+     "field": "identificacao",
+     "file": "sources/br-bncc/parecer-cne-cp-no-15-2017.pdf",
+     "page": 1,
+     "excerpt": "PARECER CNE/CP Nº: 15/2017 COLEGIADO: CP APROVADO EM: 15/12/2017"
+    },
+    {
+     "field": "assunto",
+     "file": "sources/br-bncc/parecer-cne-cp-no-15-2017.pdf",
+     "page": 1,
+     "excerpt": "ASSUNTO: Base Nacional Comum Curricular (BNCC) COMISSÃO:"
+    },
+    {
+     "field": "homologacao_data",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-2-2017.pdf",
+     "page": 1,
+     "excerpt": "Parecer CNE/CP nº 15/2017, homologado pela Portaria MEC nº 1.570, de 20 de dezembro de 2017, publicada"
+    }
+   ]
+  },
+  {
+   "key": "ato/BR-RES-CNE-CP-2-2017",
+   "identifier": "BR-RES-CNE-CP-2-2017",
+   "type": "resolucao",
+   "body": "CNE/CP",
+   "number": 2,
+   "year": 2017,
+   "title": "Resolução CNE/CP nº 2, de 22 de dezembro de 2017",
+   "summary": "Institui e orienta a implantação da Base Nacional Comum Curricular, a ser respeitada obrigatoriamente ao longo das etapas e respectivas modalidades no âmbito da Educação Básica.",
+   "act_date": "2017-12-22",
+   "gazette_date": "2017-12-22",
+   "gazette_section": 1,
+   "gazette_page": "41-44",
+   "in_force_from": "2017-12-22",
+   "approval_instrument": null,
+   "approval_date": null,
+   "approval_gazette_date": null,
+   "approval_gazette_section": null,
+   "approval_gazette_page": null,
+   "urn_lex": "urn:lex:br:conselho.nacional.educacao;conselho.pleno:resolucao:2017-12-22;2",
+   "based_on": [
+    "ato/BR-PAR-CNE-CP-15-2017"
+   ],
+   "frameworks": [
+    {
+     "framework": "bncc-2018",
+     "relation": "institui",
+     "stages": [
+      "EI",
+      "EF"
+     ]
+    }
+   ],
+   "source": {
+    "file": "sources/br-bncc/resolucao-cne-cp-no-2-2017.pdf",
+    "sha256": "c8efab8f95341275027112d9244ceec8d49976682fb9d6f667842daa7faecae3",
+    "url": "https://www.gov.br/mec/pt-br/cne/pdf/base-nacional-comum-curricular-bncc/resolucao-cne-cp-no-2-de-22-de-dezembro-de-2017-institui-e-orienta-a-implantacao-da-base-nacional-comum-curricular-a-ser-respeitada-obrigatoriamente-ao-longo-das-etapas-e-respectivas-modalidades-no-ambito-da-educacao-basica"
+   },
+   "evidence": [
+    {
+     "field": "cabecalho",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-2-2017.pdf",
+     "page": 1,
+     "excerpt": "RESOLUÇÃO CNE/CP Nº 2, DE 22 DE DEZEMBRO DE 2017 (*)"
+    },
+    {
+     "field": "orgao",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-2-2017.pdf",
+     "page": 1,
+     "excerpt": "CONSELHO NACIONAL DE EDUCAÇÃO CONSELHO PLENO "
+    },
+    {
+     "field": "ementa",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-2-2017.pdf",
+     "page": 1,
+     "excerpt": "(*) Institui e orienta a implantação da Base Nacional Comum Curricular, a ser respeitada obrigatoriamente ao longo das etapas e respectivas modalidades no âmbito da Educação Básica. O Presidente"
+    },
+    {
+     "field": "dou",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-2-2017.pdf",
+     "page": 1,
+     "excerpt": "(*) Resolução CNE/CP 2/2017. Diário Oficial da União, Brasília, 22 de dezembro de 2017, Seção 1, pp. 41 a 44."
+    },
+    {
+     "field": "vigencia",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-2-2017.pdf",
+     "page": 12,
+     "excerpt": "Esta Resolução entra em vigor na data de sua publicação"
+    },
+    {
+     "field": "fundamento",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-2-2017.pdf",
+     "page": 1,
+     "excerpt": "Parecer CNE/CP nº 15/2017, homologad"
+    },
+    {
+     "field": "curriculo:institui",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-2-2017.pdf",
+     "page": 4,
+     "excerpt": "Art. 1º A presente Resolução e seu Anexo instituem a Base Nacional Comum Curricular (BNCC)"
+    },
+    {
+     "field": "curriculo:institui",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-2-2017.pdf",
+     "page": 7,
+     "excerpt": "CAPÍTULO IV DA BNCC NA EDUCAÇÃO INFANTIL"
+    },
+    {
+     "field": "curriculo:institui",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-2-2017.pdf",
+     "page": 7,
+     "excerpt": "CAPÍTULO IV DA BNCC NO ENSINO FUNDAMENTAL"
+    }
+   ]
+  },
+  {
+   "key": "ato/BR-PAR-CNE-CP-15-2018",
+   "identifier": "BR-PAR-CNE-CP-15-2018",
+   "type": "parecer",
+   "body": "CNE/CP",
+   "number": 15,
+   "year": 2018,
+   "title": "Parecer CNE/CP nº 15/2018",
+   "summary": "Instituição da Base Nacional Comum Curricular do Ensino Médio (BNCC-EM) e orientação aos sistemas de ensino e às instituições e redes escolares para sua implementação, em regime de colaboração entre os sistemas de ensino, nos termos do Art. 211 da Constituição Federal e Art. 8 º da Lei nº 9.394/1996 (LDB).",
+   "act_date": "2018-12-04",
+   "gazette_date": null,
+   "gazette_section": null,
+   "gazette_page": null,
+   "in_force_from": null,
+   "approval_instrument": "Portaria n° 1.348",
+   "approval_date": "2018-12-14",
+   "approval_gazette_date": "2018-12-17",
+   "approval_gazette_section": 1,
+   "approval_gazette_page": "33",
+   "urn_lex": null,
+   "based_on": [],
+   "frameworks": [],
+   "source": {
+    "file": "sources/br-bncc/parecer-cne-cp-no-15-2018.pdf",
+    "sha256": "99c8d8468a8eeee3e53b51fef311e2f842b9938a704949abf2f8a18f533fb9a7",
+    "url": "https://www.gov.br/mec/pt-br/cne/pdf/bncc-ensino-medio/parecer-cne-cp-no-15-2018-aprovado-em-4-de-dezembro-de-2018"
+   },
+   "evidence": [
+    {
+     "field": "homologacao",
+     "file": "sources/br-bncc/parecer-cne-cp-no-15-2018.pdf",
+     "page": 1,
+     "excerpt": "PARECER HOMOLOGADO Portaria n° 1.348, publicada no D.O.U. de 17/12/2018, Seção 1, Pág. 33."
+    },
+    {
+     "field": "identificacao",
+     "file": "sources/br-bncc/parecer-cne-cp-no-15-2018.pdf",
+     "page": 1,
+     "excerpt": "PARECER CNE/CP Nº: 15/2018 COLEGIADO: CP APROVADO EM: 4/12/2018"
+    },
+    {
+     "field": "assunto",
+     "file": "sources/br-bncc/parecer-cne-cp-no-15-2018.pdf",
+     "page": 1,
+     "excerpt": "ASSUNTO: Instituição da Base Nacional Comum Curricular do Ensino Médio (BNCC-EM) e orientação aos sistemas de ensino e às instituições e redes escolares para sua implementação, em regime de colaboração entre os sistemas de ensino, nos termos do Art. 211 da Constituição Federal e Art. 8 º da Lei nº 9.394/1996 (LDB). COMISSÃO:"
+    },
+    {
+     "field": "homologacao_data",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-4-2018.pdf",
+     "page": 1,
+     "excerpt": "Parecer CNE/CP nº 15/2018, homologado pela Portaria MEC nº 1.348, de 14 de dezembro de 2018, publicada"
+    }
+   ]
+  },
+  {
+   "key": "ato/BR-RES-CNE-CP-4-2018",
+   "identifier": "BR-RES-CNE-CP-4-2018",
+   "type": "resolucao",
+   "body": "CNE/CP",
+   "number": 4,
+   "year": 2018,
+   "title": "Resolução CNE/CP nº 4, de 17 de dezembro de 2018",
+   "summary": "Institui a Base Nacional Comum Curricular na Etapa do Ensino Médio (BNCC-EM), como etapa final da Educação Básica, nos termos do artigo 35 da LDB, completando o conjunto constituído pela BNCC da Educação Infantil e do Ensino Fundamental, com base na Resolução CNE/CP nº 2/2017, fundamentada no Parecer CNE/CP nº 15/2017.",
+   "act_date": "2018-12-17",
+   "gazette_date": "2018-12-18",
+   "gazette_section": 1,
+   "gazette_page": "120-122",
+   "in_force_from": "2018-12-18",
+   "approval_instrument": null,
+   "approval_date": null,
+   "approval_gazette_date": null,
+   "approval_gazette_section": null,
+   "approval_gazette_page": null,
+   "urn_lex": "urn:lex:br:conselho.nacional.educacao;conselho.pleno:resolucao:2018-12-17;4",
+   "based_on": [
+    "ato/BR-PAR-CNE-CP-15-2018"
+   ],
+   "frameworks": [
+    {
+     "framework": "bncc-2018",
+     "relation": "institui",
+     "stages": [
+      "EM"
+     ]
+    }
+   ],
+   "source": {
+    "file": "sources/br-bncc/resolucao-cne-cp-no-4-2018.pdf",
+    "sha256": "c63e3f5a7ebc481a5e8e5eb64e603674c781bbdb05b29e5f56c228399769e27f",
+    "url": "https://www.gov.br/mec/pt-br/cne/pdf/bncc-ensino-medio/resolucao-cne-cp-no-4-de-17-de-dezembro-de-2018"
+   },
+   "evidence": [
+    {
+     "field": "cabecalho",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-4-2018.pdf",
+     "page": 1,
+     "excerpt": "RESOLUÇÃO Nº 4, DE 17 DE DEZEMBRO DE 2018 (*)"
+    },
+    {
+     "field": "orgao",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-4-2018.pdf",
+     "page": 1,
+     "excerpt": "CONSELHO NACIONAL DE EDUCAÇÃO CONSELHO PLENO "
+    },
+    {
+     "field": "ementa",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-4-2018.pdf",
+     "page": 1,
+     "excerpt": "(*) Institui a Base Nacional Comum Curricular na Etapa do Ensino Médio (BNCC-EM), como etapa final da Educação Básica, nos termos do artigo 35 da LDB, completando o conjunto constituído pela BNCC da Educação Infantil e do Ensino Fundamental, com base na Resolução CNE/CP nº 2/2017, fundamentada no Parecer CNE/CP nº 15/2017. O Presidente"
+    },
+    {
+     "field": "dou",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-4-2018.pdf",
+     "page": 1,
+     "excerpt": "(*) Resolução CNE/CP 4/2018. Diário Oficial da União, Brasília, 18 de dezembro de 2018, Seção 1, pp. 120 a 122."
+    },
+    {
+     "field": "vigencia",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-4-2018.pdf",
+     "page": 9,
+     "excerpt": "Esta Resolução entra em vigor na data de sua publicação"
+    },
+    {
+     "field": "fundamento",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-4-2018.pdf",
+     "page": 1,
+     "excerpt": "Parecer CNE/CP nº 15/2018, homologad"
+    },
+    {
+     "field": "curriculo:institui",
+     "file": "sources/br-bncc/resolucao-cne-cp-no-4-2018.pdf",
+     "page": 3,
+     "excerpt": "Art. 1º A presente Resolução e seu Anexo “O Ensino Médio no contexto da Educação Básica” instituem a Base Nacional Comum Curricular na Etapa do Ensino Médio (BNCC-EM)"
+    }
+   ]
+  },
+  {
+   "key": "ato/BR-PAR-CNE-CEB-2-2022",
+   "identifier": "BR-PAR-CNE-CEB-2-2022",
+   "type": "parecer",
+   "body": "CNE/CEB",
+   "number": 2,
+   "year": 2022,
+   "title": "Parecer CNE/CEB nº 2/2022",
+   "summary": "Normas sobre Computação na Educação Básica – Complemento à Base Nacional Comum Curricular (BNCC).",
+   "act_date": "2022-02-17",
+   "gazette_date": null,
+   "gazette_section": null,
+   "gazette_page": null,
+   "in_force_from": null,
+   "approval_instrument": "Despacho do Ministro",
+   "approval_date": null,
+   "approval_gazette_date": "2022-10-03",
+   "approval_gazette_section": 1,
+   "approval_gazette_page": "55",
+   "urn_lex": null,
+   "based_on": [],
+   "frameworks": [
+    {
+     "framework": "bncc-computacao-2022",
+     "relation": "anexo",
+     "stages": [
+      "EI",
+      "EF",
+      "EM"
+     ]
+    }
+   ],
+   "source": {
+    "file": "sources/br-bncc/parecer-cne-ceb-no-2-2022-aprovado-em-17-de-fevereiro-de-2022.pdf",
+    "sha256": "e73513f4cb43ccaa5b23da60244aa18f3ca15a3133d16e6ce5a775d3edac1d12",
+    "url": "https://www.gov.br/mec/pt-br/cne/pdf/base-nacional-comum-curricular-bncc/parecer-cne-ceb-no-2-2022-aprovado-em-17-de-fevereiro-de-2022"
+   },
+   "evidence": [
+    {
+     "field": "homologacao",
+     "file": "sources/br-bncc/parecer-cne-ceb-no-2-2022-aprovado-em-17-de-fevereiro-de-2022.pdf",
+     "page": 1,
+     "excerpt": "PARECER HOMOLOGADO Despacho do Ministro, publicado no D.O.U. de 3/10/2022, Seção 1, Pág. 55."
+    },
+    {
+     "field": "identificacao",
+     "file": "sources/br-bncc/parecer-cne-ceb-no-2-2022-aprovado-em-17-de-fevereiro-de-2022.pdf",
+     "page": 1,
+     "excerpt": "PARECER CNE/CEB Nº: 2/2022 COLEGIADO: CEB APROVADO EM: 17/2/2022"
+    },
+    {
+     "field": "assunto",
+     "file": "sources/br-bncc/parecer-cne-ceb-no-2-2022-aprovado-em-17-de-fevereiro-de-2022.pdf",
+     "page": 1,
+     "excerpt": "ASSUNTO: Normas sobre Computação na Educação Básica – Complemento à Base Nacional Comum Curricular (BNCC). COMISSÃO:"
+    },
+    {
+     "field": "curriculo:anexo",
+     "file": "sources/br-bncc/parecer-cne-ceb-no-2-2022-aprovado-em-17-de-fevereiro-de-2022.pdf",
+     "page": 30,
+     "excerpt": "na forma deste Parecer, do Projeto de Resolução e dos anexos (documento SEI 3247470), dos quais são parte integrante"
+    }
+   ]
+  },
+  {
+   "key": "ato/BR-RES-CNE-CEB-1-2022",
+   "identifier": "BR-RES-CNE-CEB-1-2022",
+   "type": "resolucao",
+   "body": "CNE/CEB",
+   "number": 1,
+   "year": 2022,
+   "title": "Resolução CNE/CEB nº 1, de 4 de outubro de 2022",
+   "summary": "Normas sobre Computação na Educação Básica – Complemento à BNCC.",
+   "act_date": "2022-10-04",
+   "gazette_date": "2022-10-06",
+   "gazette_section": 1,
+   "gazette_page": "33",
+   "in_force_from": "2022-11-01",
+   "approval_instrument": null,
+   "approval_date": null,
+   "approval_gazette_date": null,
+   "approval_gazette_section": null,
+   "approval_gazette_page": null,
+   "urn_lex": "urn:lex:br:conselho.nacional.educacao;camara.educacao.basica:resolucao:2022-10-04;1",
+   "based_on": [
+    "ato/BR-PAR-CNE-CEB-2-2022"
+   ],
+   "frameworks": [
+    {
+     "framework": "bncc-computacao-2022",
+     "relation": "define_normas",
+     "stages": [
+      "EI",
+      "EF",
+      "EM"
+     ]
+    }
+   ],
+   "source": {
+    "file": "sources/br-bncc/resolucao-cne-ceb-no-1-de-4-de-outubro-de-2022.pdf",
+    "sha256": "4a4312a44ce3248f73770d97bd884f4f6e38abd2a8f3974060cbedd90f2cb7ab",
+    "url": "https://www.gov.br/mec/pt-br/cne/pdf/base-nacional-comum-curricular-bncc/resolucao-cne-ceb-no-1-de-4-de-outubro-de-2022"
+   },
+   "evidence": [
+    {
+     "field": "cabecalho",
+     "file": "sources/br-bncc/resolucao-cne-ceb-no-1-de-4-de-outubro-de-2022.pdf",
+     "page": 1,
+     "excerpt": "RESOLUÇÃO Nº 1, DE 4 DE OUTUBRO DE 2022 (*)"
+    },
+    {
+     "field": "orgao",
+     "file": "sources/br-bncc/resolucao-cne-ceb-no-1-de-4-de-outubro-de-2022.pdf",
+     "page": 1,
+     "excerpt": "CONSELHO NACIONAL DE EDUCAÇÃO CÂMARA DE EDUCAÇÃO BÁSICA "
+    },
+    {
+     "field": "ementa",
+     "file": "sources/br-bncc/resolucao-cne-ceb-no-1-de-4-de-outubro-de-2022.pdf",
+     "page": 1,
+     "excerpt": "(*) Normas sobre Computação na Educação Básica – Complemento à BNCC. A Presidente"
+    },
+    {
+     "field": "dou",
+     "file": "sources/br-bncc/resolucao-cne-ceb-no-1-de-4-de-outubro-de-2022.pdf",
+     "page": 1,
+     "excerpt": "(*) Resolução CNE/CEB 1/2022. Diário Oficial da União, Brasília, 6 de outubro de 2022, Seção 1, p. 33."
+    },
+    {
+     "field": "vigencia",
+     "file": "sources/br-bncc/resolucao-cne-ceb-no-1-de-4-de-outubro-de-2022.pdf",
+     "page": 1,
+     "excerpt": "Esta Resolução entra em vigor em 1º de novembro de 2022"
+    },
+    {
+     "field": "fundamento",
+     "file": "sources/br-bncc/resolucao-cne-ceb-no-1-de-4-de-outubro-de-2022.pdf",
+     "page": 1,
+     "excerpt": "Parecer CNE/CEB nº 2/2022, homologad"
+    },
+    {
+     "field": "curriculo:define_normas",
+     "file": "sources/br-bncc/resolucao-cne-ceb-no-1-de-4-de-outubro-de-2022.pdf",
+     "page": 1,
+     "excerpt": "Art. 1º A presente Resolução define normas sobre Computação na Educação Básica, em complemento à Base Nacional Comum Curricular (BNCC)"
+    },
+    {
+     "field": "curriculo:define_normas",
+     "file": "sources/br-bncc/resolucao-cne-ceb-no-1-de-4-de-outubro-de-2022.pdf",
+     "page": 1,
+     "excerpt": "§ 2º O desenvolvimento e formulação dos currículos deve considerar as tabelas de competências e habilidades anexas."
+    }
+   ]
+  },
+  {
+   "key": "ato/BR-PAR-CNE-CEB-4-2024",
+   "identifier": "BR-PAR-CNE-CEB-4-2024",
+   "type": "parecer",
+   "body": "CNE/CEB",
+   "number": 4,
+   "year": 2024,
+   "title": "Parecer CNE/CEB nº 4/2024",
+   "summary": "Revisão das Diretrizes Curriculares Nacionais para o Ensino Médio (DCNEM), observadas as alterações introduzidas na Lei de Diretrizes e Bases da Educação Nacional (LDB) pela Lei nº 14.945, de 31 de julho de 2024.",
+   "act_date": "2024-11-07",
+   "gazette_date": null,
+   "gazette_section": null,
+   "gazette_page": null,
+   "in_force_from": null,
+   "approval_instrument": "Despacho do Ministro",
+   "approval_date": null,
+   "approval_gazette_date": "2024-11-13",
+   "approval_gazette_section": 1,
+   "approval_gazette_page": "67",
+   "urn_lex": null,
+   "based_on": [],
+   "frameworks": [],
+   "source": {
+    "file": "sources/br-bncc/parecer-cne-ceb-no-4-2024.pdf",
+    "sha256": "1f97f71457612967540d43ceeec37f703ad70280cb46041e9cd03f74264a2907",
+    "url": "https://www.gov.br/mec/pt-br/cne/pdf/bncc-ensino-medio/parecer-cne-ceb-no-4-2024-aprovado-em-7-de-novembro-de-2024"
+   },
+   "evidence": [
+    {
+     "field": "homologacao",
+     "file": "sources/br-bncc/parecer-cne-ceb-no-4-2024.pdf",
+     "page": 1,
+     "excerpt": "PARECER HOMOLOGADO Despacho do Ministro, publicado no D.O.U. de 13/11/2024, Seção 1, Pág. 67."
+    },
+    {
+     "field": "identificacao",
+     "file": "sources/br-bncc/parecer-cne-ceb-no-4-2024.pdf",
+     "page": 1,
+     "excerpt": "PARECER CNE/CEB Nº: 4/2024 COLEGIADO: CEB APROVADO EM: 7/11/2024"
+    },
+    {
+     "field": "assunto",
+     "file": "sources/br-bncc/parecer-cne-ceb-no-4-2024.pdf",
+     "page": 1,
+     "excerpt": "ASSUNTO: Revisão das Diretrizes Curriculares Nacionais para o Ensino Médio (DCNEM), observadas as alterações introduzidas na Lei de Diretrizes e Bases da Educação Nacional (LDB) pela Lei nº 14.945, de 31 de julho de 2024. COMISSÃO:"
+    }
+   ]
+  },
+  {
+   "key": "ato/BR-RES-CNE-CEB-2-2024",
+   "identifier": "BR-RES-CNE-CEB-2-2024",
+   "type": "resolucao",
+   "body": "CNE/CEB",
+   "number": 2,
+   "year": 2024,
+   "title": "Resolução CNE/CEB nº 2, de 13 de novembro de 2024",
+   "summary": "Institui as Diretrizes Curriculares Nacionais para o Ensino Médio – DCNEM.",
+   "act_date": "2024-11-13",
+   "gazette_date": "2024-11-14",
+   "gazette_section": 1,
+   "gazette_page": "48",
+   "in_force_from": "2024-12-02",
+   "approval_instrument": null,
+   "approval_date": null,
+   "approval_gazette_date": null,
+   "approval_gazette_section": null,
+   "approval_gazette_page": null,
+   "urn_lex": "urn:lex:br:conselho.nacional.educacao;camara.educacao.basica:resolucao:2024-11-13;2",
+   "based_on": [
+    "ato/BR-PAR-CNE-CEB-4-2024"
+   ],
+   "frameworks": [
+    {
+     "framework": "bncc-2018",
+     "relation": "relacionado",
+     "stages": [
+      "EM"
+     ]
+    }
+   ],
+   "source": {
+    "file": "sources/br-bncc/resolucao-cne-ceb-no-2-2024.pdf",
+    "sha256": "a37e65de78ffec63a9118c0c5d8d1653cf1e06dacdf8c6edc890463035500141",
+    "url": "https://www.gov.br/mec/pt-br/cne/pdf/bncc-ensino-medio/resolucao-cne-ceb-no-2-de-13-de-novembro-de-2024"
+   },
+   "evidence": [
+    {
+     "field": "cabecalho",
+     "file": "sources/br-bncc/resolucao-cne-ceb-no-2-2024.pdf",
+     "page": 1,
+     "excerpt": "RESOLUÇÃO CNE/CEB Nº 2, DE 13 DE NOVEMBRO DE 2024 (*)"
+    },
+    {
+     "field": "orgao",
+     "file": "sources/br-bncc/resolucao-cne-ceb-no-2-2024.pdf",
+     "page": 1,
+     "excerpt": "CONSELHO NACIONAL DE EDUCAÇÃO CÂMARA DE EDUCAÇÃO BÁSICA "
+    },
+    {
+     "field": "ementa",
+     "file": "sources/br-bncc/resolucao-cne-ceb-no-2-2024.pdf",
+     "page": 1,
+     "excerpt": "(*) Institui as Diretrizes Curriculares Nacionais para o Ensino Médio – DCNEM. A PRESIDENTA"
+    },
+    {
+     "field": "dou",
+     "file": "sources/br-bncc/resolucao-cne-ceb-no-2-2024.pdf",
+     "page": 1,
+     "excerpt": "(*) Resolução CNE/CEB 2/2024. Diário Oficial da União, Brasília, 14 de novembro de 2024, Seção 1, p. 48."
+    },
+    {
+     "field": "vigencia",
+     "file": "sources/br-bncc/resolucao-cne-ceb-no-2-2024.pdf",
+     "page": 24,
+     "excerpt": "Esta Resolução entrará em vigor em 2 de dezembro de 2024"
+    },
+    {
+     "field": "fundamento",
+     "file": "sources/br-bncc/resolucao-cne-ceb-no-2-2024.pdf",
+     "page": 1,
+     "excerpt": "Parecer CNE/CEB nº 4, de 7 de novembro de 2024, homologad"
+    },
+    {
+     "field": "curriculo:relacionado",
+     "file": "sources/br-bncc/resolucao-cne-ceb-no-2-2024.pdf",
+     "page": 5,
+     "excerpt": "XVII - Formação Geral Básica: oferta curricular que compõe a Formação Integral e Integrada, na qual um conjunto de direitos e objetivos de aprendizagem e desenvolvimento, expressos na BNCC do Ensino Médio na forma de competências e habilidades"
+    }
+   ]
+  }
+ ]
+}

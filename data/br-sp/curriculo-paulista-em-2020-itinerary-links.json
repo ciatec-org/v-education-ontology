@@ -1,0 +1,588 @@
+{
+ "from": "curriculo-paulista-em-2020",
+ "to": "referenciais-itinerarios-2018",
+ "rule": "target is the skill of the same code; texts compared after removing case, spacing and punctuation",
+ "counts": {
+  "identical": 69,
+  "reworded": 3
+ },
+ "skills_of_the_act_with_no_skill_pointing_to_them": [],
+ "links": [
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCG01",
+   "code": "EMIFCG01",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCG01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCG02",
+   "code": "EMIFCG02",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCG02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCG03",
+   "code": "EMIFCG03",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCG03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCG04",
+   "code": "EMIFCG04",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCG04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCG05",
+   "code": "EMIFCG05",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCG05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCG06",
+   "code": "EMIFCG06",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCG06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCG07",
+   "code": "EMIFCG07",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCG07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCG08",
+   "code": "EMIFCG08",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCG08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCG09",
+   "code": "EMIFCG09",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCG09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCG10",
+   "code": "EMIFCG10",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCG10",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCG11",
+   "code": "EMIFCG11",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCG11",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCG12",
+   "code": "EMIFCG12",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCG12",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFLGG01",
+   "code": "EMIFLGG01",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFLGG01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFLGG02",
+   "code": "EMIFLGG02",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFLGG02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFLGG03",
+   "code": "EMIFLGG03",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFLGG03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFLGG04",
+   "code": "EMIFLGG04",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFLGG04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFLGG05",
+   "code": "EMIFLGG05",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFLGG05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFLGG06",
+   "code": "EMIFLGG06",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFLGG06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFLGG07",
+   "code": "EMIFLGG07",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFLGG07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFLGG08",
+   "code": "EMIFLGG08",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFLGG08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFLGG09",
+   "code": "EMIFLGG09",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFLGG09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFLGG10",
+   "code": "EMIFLGG10",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFLGG10",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFLGG11",
+   "code": "EMIFLGG11",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFLGG11",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFLGG12",
+   "code": "EMIFLGG12",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFLGG12",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFMAT01",
+   "code": "EMIFMAT01",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFMAT01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFMAT02",
+   "code": "EMIFMAT02",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFMAT02",
+   "text": "reworded",
+   "similarity": 0.996
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFMAT03",
+   "code": "EMIFMAT03",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFMAT03",
+   "text": "reworded",
+   "similarity": 0.998
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFMAT04",
+   "code": "EMIFMAT04",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFMAT04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFMAT05",
+   "code": "EMIFMAT05",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFMAT05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFMAT06",
+   "code": "EMIFMAT06",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFMAT06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFMAT07",
+   "code": "EMIFMAT07",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFMAT07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFMAT08",
+   "code": "EMIFMAT08",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFMAT08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFMAT09",
+   "code": "EMIFMAT09",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFMAT09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFMAT10",
+   "code": "EMIFMAT10",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFMAT10",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFMAT11",
+   "code": "EMIFMAT11",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFMAT11",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFMAT12",
+   "code": "EMIFMAT12",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFMAT12",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCNT01",
+   "code": "EMIFCNT01",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCNT01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCNT02",
+   "code": "EMIFCNT02",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCNT02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCNT03",
+   "code": "EMIFCNT03",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCNT03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCNT04",
+   "code": "EMIFCNT04",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCNT04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCNT05",
+   "code": "EMIFCNT05",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCNT05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCNT06",
+   "code": "EMIFCNT06",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCNT06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCNT07",
+   "code": "EMIFCNT07",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCNT07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCNT08",
+   "code": "EMIFCNT08",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCNT08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCNT09",
+   "code": "EMIFCNT09",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCNT09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCNT10",
+   "code": "EMIFCNT10",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCNT10",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCNT11",
+   "code": "EMIFCNT11",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCNT11",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCNT12",
+   "code": "EMIFCNT12",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCNT12",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCHS01",
+   "code": "EMIFCHS01",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCHS01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCHS02",
+   "code": "EMIFCHS02",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCHS02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCHS03",
+   "code": "EMIFCHS03",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCHS03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCHS04",
+   "code": "EMIFCHS04",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCHS04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCHS05",
+   "code": "EMIFCHS05",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCHS05",
+   "text": "reworded",
+   "similarity": 0.998
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCHS06",
+   "code": "EMIFCHS06",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCHS06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCHS07",
+   "code": "EMIFCHS07",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCHS07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCHS08",
+   "code": "EMIFCHS08",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCHS08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCHS09",
+   "code": "EMIFCHS09",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCHS09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCHS10",
+   "code": "EMIFCHS10",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCHS10",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCHS11",
+   "code": "EMIFCHS11",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCHS11",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFCHS12",
+   "code": "EMIFCHS12",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFCHS12",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFFTP01",
+   "code": "EMIFFTP01",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFFTP01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFFTP02",
+   "code": "EMIFFTP02",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFFTP02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFFTP03",
+   "code": "EMIFFTP03",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFFTP03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFFTP04",
+   "code": "EMIFFTP04",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFFTP04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFFTP05",
+   "code": "EMIFFTP05",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFFTP05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFFTP06",
+   "code": "EMIFFTP06",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFFTP06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFFTP07",
+   "code": "EMIFFTP07",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFFTP07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFFTP08",
+   "code": "EMIFFTP08",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFFTP08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFFTP09",
+   "code": "EMIFFTP09",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFFTP09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFFTP10",
+   "code": "EMIFFTP10",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFFTP10",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFFTP11",
+   "code": "EMIFFTP11",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFFTP11",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-em-2020/EMIFFTP12",
+   "code": "EMIFFTP12",
+   "by_code": "same_code",
+   "target": "referenciais-itinerarios-2018/EMIFFTP12",
+   "text": "identical",
+   "similarity": 1.0
+  }
+ ]
+}

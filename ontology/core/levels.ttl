@@ -1,0 +1,75 @@
+@prefix v-edu: <https://w3id.org/v-edu/core/> .
+@prefix levels: <https://w3id.org/v-edu/core/levels/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+# International levels of education, to which the levels of every country layer are matched.
+# Codes and names follow ISCED 2011. Definitions are written here, not copied.
+# Only the levels that school curricula cover are listed; levels 4 to 8 are added when needed.
+
+<https://w3id.org/v-edu/core/levels> a skos:ConceptScheme ;
+    skos:prefLabel "International levels of education"@en ;
+    skos:definition "The levels of education of ISCED 2011 that school curricula cover, as anchors for the levels of each country."@en ;
+    dcterms:source <https://unesdoc.unesco.org/ark:/48223/pf0000219109> ;
+    v-edu:decidedIn "ADR-0003" .
+
+levels:early-childhood a v-edu:Level ;
+    skos:inScheme <https://w3id.org/v-edu/core/levels> ;
+    skos:topConceptOf <https://w3id.org/v-edu/core/levels> ;
+    skos:prefLabel "early childhood education"@en ;
+    skos:notation "0"^^v-edu:isced2011Level ;
+    skos:definition "Education before primary education."@en ;
+    v-edu:glossaryEntry "Early childhood education (ECE) (p. 27)" ;
+    v-edu:order 0 ;
+    v-edu:decidedIn "ADR-0003" .
+
+levels:early-childhood-development a v-edu:Level ;
+    skos:inScheme <https://w3id.org/v-edu/core/levels> ;
+    v-edu:subLevelOf levels:early-childhood ;
+    skos:prefLabel "early childhood educational development"@en ;
+    skos:notation "01"^^v-edu:isced2011Level ;
+    skos:definition "Early childhood education designed for the youngest children, typically from birth to two years of age."@en ;
+    v-edu:glossaryEntry "Early childhood development (ECD) (p. 27)" ;
+    v-edu:order 1 ;
+    v-edu:decidedIn "ADR-0003" .
+
+levels:pre-primary a v-edu:Level ;
+    skos:inScheme <https://w3id.org/v-edu/core/levels> ;
+    v-edu:subLevelOf levels:early-childhood ;
+    skos:prefLabel "pre-primary education"@en ;
+    skos:notation "02"^^v-edu:isced2011Level ;
+    skos:definition "Early childhood education designed for children from three years of age to the start of primary education."@en ;
+    v-edu:glossaryEntry "Pre-primary education or preschool education (p. 51)" ;
+    v-edu:order 2 ;
+    v-edu:decidedIn "ADR-0003" .
+
+levels:primary a v-edu:Level ;
+    skos:inScheme <https://w3id.org/v-edu/core/levels> ;
+    skos:topConceptOf <https://w3id.org/v-edu/core/levels> ;
+    skos:prefLabel "primary education"@en ;
+    skos:notation "1"^^v-edu:isced2011Level ;
+    skos:definition "The first level of compulsory schooling, which gives the foundations of reading, writing and mathematics."@en ;
+    v-edu:glossaryEntry "Primary education (p. 52)" ;
+    v-edu:order 3 ;
+    v-edu:decidedIn "ADR-0003" .
+
+levels:lower-secondary a v-edu:Level ;
+    skos:inScheme <https://w3id.org/v-edu/core/levels> ;
+    skos:topConceptOf <https://w3id.org/v-edu/core/levels> ;
+    skos:prefLabel "lower secondary education"@en ;
+    skos:notation "2"^^v-edu:isced2011Level ;
+    skos:definition "The level that builds on primary education, usually with a curriculum organised by subjects."@en ;
+    v-edu:glossaryEntry "Lower secondary education (p. 43)" ;
+    v-edu:order 4 ;
+    v-edu:decidedIn "ADR-0003" .
+
+levels:upper-secondary a v-edu:Level ;
+    skos:inScheme <https://w3id.org/v-edu/core/levels> ;
+    skos:topConceptOf <https://w3id.org/v-edu/core/levels> ;
+    skos:prefLabel "upper secondary education"@en ;
+    skos:notation "3"^^v-edu:isced2011Level ;
+    skos:definition "The level that completes secondary education and prepares for tertiary education or for work."@en ;
+    v-edu:glossaryEntry "Upper secondary education (p. 62)" ;
+    v-edu:order 5 ;
+    v-edu:decidedIn "ADR-0003" .

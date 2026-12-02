@@ -1,0 +1,5 @@
+# CQ05: Which objectives apply to more than one level? Counted per framework.
+SELECT ?framework (COUNT(?o) AS ?n) WHERE {
+  { SELECT ?o WHERE { ?o a v-edu:LearningObjective ; v-edu:appliesToLevel ?l } GROUP BY ?o HAVING (COUNT(?l) > 1) }
+  ?o skos:inScheme/v-edu:lookupKey ?framework .
+} GROUP BY ?framework ORDER BY ?framework

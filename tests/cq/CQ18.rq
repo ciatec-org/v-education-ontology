@@ -1,0 +1,7 @@
+# CQ18: Is the item with key $key in force? If not, what replaced it?
+SELECT ?inForce ?replacement WHERE {
+  ?o v-edu:lookupKey "$key" .
+  OPTIONAL { ?o owl:deprecated ?deprecated }
+  OPTIONAL { ?o dcterms:isReplacedBy ?new . ?new v-edu:lookupKey ?replacement }
+  BIND(COALESCE(!?deprecated, true) AS ?inForce)
+}

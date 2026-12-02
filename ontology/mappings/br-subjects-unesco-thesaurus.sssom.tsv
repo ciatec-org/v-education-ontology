@@ -1,0 +1,31 @@
+# curie_map:
+#   brs: "https://w3id.org/v-edu/br/subject/"
+#   unesco: "http://vocabularies.unesco.org/thesaurus/"
+# extension_definitions:
+#   - slot_name: "ext_review_stage"
+#     property: "https://w3id.org/v-edu/core/reviewStage"
+# mapping_set_id: "https://w3id.org/v-edu/mappings/br-subjects-unesco-thesaurus"
+# mapping_set_title: "Subjects of the BNCC to the UNESCO Thesaurus"
+# mapping_set_description: "Areas and curricular components of the Brazilian national curriculum, linked to the concepts of the UNESCO Thesaurus."
+# license: "https://creativecommons.org/licenses/by/4.0/"
+# mapping_date: "2026-12-01"
+# subject_source: "https://w3id.org/v-edu/br/subject"
+# object_source: "http://vocabularies.unesco.org/thesaurus"
+# object_source_version: "modified 2026-11-16"
+subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification	comment	ext_review_stage
+brs:area-MAT	Matemática (área)	skos:exactMatch	unesco:concept60	Mathematics education	semapv:UnspecifiedMatching		awaiting-review
+brs:MA	Matemática	skos:broadMatch	unesco:concept60	Mathematics education	semapv:UnspecifiedMatching	The component within the area of the same name.	awaiting-review
+brs:area-CNT	Ciências da Natureza	skos:exactMatch	unesco:concept63	Science education	semapv:UnspecifiedMatching		awaiting-review
+brs:CI	Ciências	skos:broadMatch	unesco:concept63	Science education	semapv:UnspecifiedMatching	The component within the area.	awaiting-review
+brs:area-CHS	Ciências Humanas	skos:relatedMatch	unesco:concept64	Social science education	semapv:UnspecifiedMatching	The area covers history and geography, and in Ensino Médio also philosophy and sociology.	awaiting-review
+brs:area-CHS	Ciências Humanas	skos:relatedMatch	unesco:concept10442	Humanities education	semapv:UnspecifiedMatching	See the other row for this area.	awaiting-review
+brs:GE	Geografia	skos:exactMatch	unesco:concept9859	Geography education	semapv:UnspecifiedMatching		awaiting-review
+brs:HI	História	skos:exactMatch	unesco:concept9854	History education	semapv:UnspecifiedMatching		awaiting-review
+brs:area-LGG	Linguagens	skos:relatedMatch	unesco:concept59	Language instruction	semapv:UnspecifiedMatching	The area also includes art and physical education.	awaiting-review
+brs:LP	Língua Portuguesa	skos:broadMatch	unesco:concept3608	Mother tongue instruction	semapv:UnspecifiedMatching	Portuguese is taught as the first language.	awaiting-review
+brs:LI	Língua Inglesa	skos:broadMatch	unesco:concept3932	Second language instruction	semapv:UnspecifiedMatching		awaiting-review
+brs:AR	Arte	skos:exactMatch	unesco:concept1587	Art education	semapv:UnspecifiedMatching		awaiting-review
+brs:EF	Educação Física	skos:exactMatch	unesco:concept61	Physical education	semapv:UnspecifiedMatching		awaiting-review
+brs:area-ER	Ensino Religioso (área)	skos:broadMatch	unesco:concept7628	Religious education	semapv:UnspecifiedMatching	In the BNCC it is non-confessional.	awaiting-review
+brs:ER	Ensino Religioso	skos:broadMatch	unesco:concept7628	Religious education	semapv:UnspecifiedMatching	In the BNCC it is non-confessional.	awaiting-review
+brs:CO	Computação	skos:exactMatch	unesco:concept6049	Computer science education	semapv:UnspecifiedMatching		awaiting-review

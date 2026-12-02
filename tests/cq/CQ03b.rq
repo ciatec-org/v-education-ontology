@@ -1,0 +1,5 @@
+# CQ03, second part: Which codes exist in more than one framework?
+SELECT ?code WHERE {
+  ?o a v-edu:LearningObjective ; skos:notation ?code ; skos:inScheme ?f .
+  FILTER(datatype(?code) = br:bnccCode)
+} GROUP BY ?code HAVING (COUNT(DISTINCT ?f) > 1)

@@ -1,0 +1,124 @@
+@prefix br: <https://w3id.org/v-edu/br/> .
+@prefix brl: <https://w3id.org/v-edu/br/level/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix v-edu: <https://w3id.org/v-edu/core/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+br:13da0ce8-4666-4fe6-93c4-8d1b4882ecb6 a v-edu:LegalAct ;
+    dcterms:date "2018-12-04"^^xsd:date ;
+    dcterms:description "Instituição da Base Nacional Comum Curricular do Ensino Médio (BNCC-EM) e orientação aos sistemas de ensino e às instituições e redes escolares para sua implementação, em regime de colaboração entre os sistemas de ensino, nos termos do Art. 211 da Constituição Federal e Art. 8 º da Lei nº 9.394/1996 (LDB)."@pt-BR ;
+    dcterms:identifier "BR-PAR-CNE-CP-15-2018" ;
+    dcterms:title "Parecer CNE/CP nº 15/2018"@pt-BR ;
+    v-edu:extractedFrom br:c62e9022-cebf-42b3-81d8-fae708729685 ;
+    v-edu:lookupKey "ato/BR-PAR-CNE-CP-15-2018" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/pdf/bncc-ensino-medio/parecer-cne-cp-no-15-2018-aprovado-em-4-de-dezembro-de-2018"^^xsd:anyURI .
+
+br:18dce74b-d83d-4b98-9f5d-f4597bef929a a v-edu:LegalAct ;
+    dcterms:date "2022-02-17"^^xsd:date ;
+    dcterms:description "Normas sobre Computação na Educação Básica – Complemento à Base Nacional Comum Curricular (BNCC)."@pt-BR ;
+    dcterms:identifier "BR-PAR-CNE-CEB-2-2022" ;
+    dcterms:title "Parecer CNE/CEB nº 2/2022"@pt-BR ;
+    v-edu:extractedFrom br:aff4a8be-b58d-4c82-8db7-ae2fa3cd51ce ;
+    v-edu:lookupKey "ato/BR-PAR-CNE-CEB-2-2022" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/pdf/base-nacional-comum-curricular-bncc/parecer-cne-ceb-no-2-2022-aprovado-em-17-de-fevereiro-de-2022"^^xsd:anyURI .
+
+br:2e8a211d-f0af-46dd-bae6-cfc6a7946525 a v-edu:LegalAct ;
+    dcterms:date "2024-11-07"^^xsd:date ;
+    dcterms:description "Revisão das Diretrizes Curriculares Nacionais para o Ensino Médio (DCNEM), observadas as alterações introduzidas na Lei de Diretrizes e Bases da Educação Nacional (LDB) pela Lei nº 14.945, de 31 de julho de 2024."@pt-BR ;
+    dcterms:identifier "BR-PAR-CNE-CEB-4-2024" ;
+    dcterms:title "Parecer CNE/CEB nº 4/2024"@pt-BR ;
+    v-edu:extractedFrom br:19db6274-0b01-4bf0-a292-0ad5ed61c09f ;
+    v-edu:lookupKey "ato/BR-PAR-CNE-CEB-4-2024" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/pdf/bncc-ensino-medio/parecer-cne-ceb-no-4-2024-aprovado-em-7-de-novembro-de-2024"^^xsd:anyURI .
+
+br:3be7a139-89a5-4a8b-b4d3-28e2ef2434b6 a v-edu:LegalAct ;
+    dcterms:date "2017-12-22"^^xsd:date ;
+    dcterms:description "Institui e orienta a implantação da Base Nacional Comum Curricular, a ser respeitada obrigatoriamente ao longo das etapas e respectivas modalidades no âmbito da Educação Básica."@pt-BR ;
+    dcterms:identifier "BR-RES-CNE-CP-2-2017" ;
+    dcterms:title "Resolução CNE/CP nº 2, de 22 de dezembro de 2017"@pt-BR ;
+    v-edu:coversLevel brl:EF,
+        brl:EI ;
+    v-edu:extractedFrom br:4271b70d-1798-4f40-93dc-04ea92193bba ;
+    v-edu:lookupKey "ato/BR-RES-CNE-CP-2-2017" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/pdf/base-nacional-comum-curricular-bncc/resolucao-cne-cp-no-2-de-22-de-dezembro-de-2017-institui-e-orienta-a-implantacao-da-base-nacional-comum-curricular-a-ser-respeitada-obrigatoriamente-ao-longo-das-etapas-e-respectivas-modalidades-no-ambito-da-educacao-basica"^^xsd:anyURI .
+
+br:460912e0-2185-4d3a-9849-c7858c9514bb a v-edu:LegalAct ;
+    dcterms:date "2017-12-15"^^xsd:date ;
+    dcterms:description "Base Nacional Comum Curricular (BNCC)"@pt-BR ;
+    dcterms:identifier "BR-PAR-CNE-CP-15-2017" ;
+    dcterms:title "Parecer CNE/CP nº 15/2017"@pt-BR ;
+    v-edu:extractedFrom br:7ed86827-a633-4cb6-a55e-e2cd780f36db ;
+    v-edu:lookupKey "ato/BR-PAR-CNE-CP-15-2017" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/pdf/base-nacional-comum-curricular-bncc/parecer-cne-cp-no-15-2017-aprovado-em-15-de-dezembro-de-2017-base-nacional-comum-curricular-bncc"^^xsd:anyURI .
+
+br:942f8e72-14bd-4033-8e43-1e41fbb8e72e a v-edu:LegalAct ;
+    dcterms:date "2024-11-13"^^xsd:date ;
+    dcterms:description "Institui as Diretrizes Curriculares Nacionais para o Ensino Médio – DCNEM."@pt-BR ;
+    dcterms:identifier "BR-RES-CNE-CEB-2-2024" ;
+    dcterms:title "Resolução CNE/CEB nº 2, de 13 de novembro de 2024"@pt-BR ;
+    v-edu:extractedFrom br:e58c43e4-ece8-4a17-a2e3-d67afaec8f8b ;
+    v-edu:lookupKey "ato/BR-RES-CNE-CEB-2-2024" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/pdf/bncc-ensino-medio/resolucao-cne-ceb-no-2-de-13-de-novembro-de-2024"^^xsd:anyURI .
+
+br:efa4db33-ab49-4d25-9c7e-bccd980daa57 a v-edu:LegalAct ;
+    dcterms:date "2022-10-04"^^xsd:date ;
+    dcterms:description "Normas sobre Computação na Educação Básica – Complemento à BNCC."@pt-BR ;
+    dcterms:identifier "BR-RES-CNE-CEB-1-2022" ;
+    dcterms:title "Resolução CNE/CEB nº 1, de 4 de outubro de 2022"@pt-BR ;
+    v-edu:coversLevel brl:EF,
+        brl:EI,
+        brl:EM ;
+    v-edu:extractedFrom br:c17f09d8-0cca-4234-bda7-3151e70fd982 ;
+    v-edu:lookupKey "ato/BR-RES-CNE-CEB-1-2022" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/pdf/base-nacional-comum-curricular-bncc/resolucao-cne-ceb-no-1-de-4-de-outubro-de-2022"^^xsd:anyURI .
+
+br:fbf95d41-a2f2-4e7b-88e6-921ad4206304 a v-edu:LegalAct ;
+    dcterms:date "2018-12-17"^^xsd:date ;
+    dcterms:description "Institui a Base Nacional Comum Curricular na Etapa do Ensino Médio (BNCC-EM), como etapa final da Educação Básica, nos termos do artigo 35 da LDB, completando o conjunto constituído pela BNCC da Educação Infantil e do Ensino Fundamental, com base na Resolução CNE/CP nº 2/2017, fundamentada no Parecer CNE/CP nº 15/2017."@pt-BR ;
+    dcterms:identifier "BR-RES-CNE-CP-4-2018" ;
+    dcterms:title "Resolução CNE/CP nº 4, de 17 de dezembro de 2018"@pt-BR ;
+    v-edu:coversLevel brl:EM ;
+    v-edu:extractedFrom br:8388c4ca-e21d-4f86-a7f4-c95197549d10 ;
+    v-edu:lookupKey "ato/BR-RES-CNE-CP-4-2018" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/pdf/bncc-ensino-medio/resolucao-cne-cp-no-4-de-17-de-dezembro-de-2018"^^xsd:anyURI .
+
+br:19db6274-0b01-4bf0-a292-0ad5ed61c09f a v-edu:SourceDocument ;
+    dcterms:title "parecer-cne-ceb-no-4-2024.pdf" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/pdf/bncc-ensino-medio/parecer-cne-ceb-no-4-2024-aprovado-em-7-de-novembro-de-2024"^^xsd:anyURI ;
+    v-edu:sha256 "1f97f71457612967540d43ceeec37f703ad70280cb46041e9cd03f74264a2907" .
+
+br:4271b70d-1798-4f40-93dc-04ea92193bba a v-edu:SourceDocument ;
+    dcterms:title "resolucao-cne-cp-no-2-2017.pdf" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/pdf/base-nacional-comum-curricular-bncc/resolucao-cne-cp-no-2-de-22-de-dezembro-de-2017-institui-e-orienta-a-implantacao-da-base-nacional-comum-curricular-a-ser-respeitada-obrigatoriamente-ao-longo-das-etapas-e-respectivas-modalidades-no-ambito-da-educacao-basica"^^xsd:anyURI ;
+    v-edu:sha256 "c8efab8f95341275027112d9244ceec8d49976682fb9d6f667842daa7faecae3" .
+
+br:7ed86827-a633-4cb6-a55e-e2cd780f36db a v-edu:SourceDocument ;
+    dcterms:title "parecer-cne-cp-no-15-2017.pdf" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/pdf/base-nacional-comum-curricular-bncc/parecer-cne-cp-no-15-2017-aprovado-em-15-de-dezembro-de-2017-base-nacional-comum-curricular-bncc"^^xsd:anyURI ;
+    v-edu:sha256 "9f704ec4c199b283727e6b335ed845d6240c6678f3c871226ebea506e1b3a87f" .
+
+br:8388c4ca-e21d-4f86-a7f4-c95197549d10 a v-edu:SourceDocument ;
+    dcterms:title "resolucao-cne-cp-no-4-2018.pdf" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/pdf/bncc-ensino-medio/resolucao-cne-cp-no-4-de-17-de-dezembro-de-2018"^^xsd:anyURI ;
+    v-edu:sha256 "c63e3f5a7ebc481a5e8e5eb64e603674c781bbdb05b29e5f56c228399769e27f" .
+
+br:aff4a8be-b58d-4c82-8db7-ae2fa3cd51ce a v-edu:SourceDocument ;
+    dcterms:title "parecer-cne-ceb-no-2-2022-aprovado-em-17-de-fevereiro-de-2022.pdf" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/pdf/base-nacional-comum-curricular-bncc/parecer-cne-ceb-no-2-2022-aprovado-em-17-de-fevereiro-de-2022"^^xsd:anyURI ;
+    v-edu:sha256 "e73513f4cb43ccaa5b23da60244aa18f3ca15a3133d16e6ce5a775d3edac1d12" .
+
+br:c17f09d8-0cca-4234-bda7-3151e70fd982 a v-edu:SourceDocument ;
+    dcterms:title "resolucao-cne-ceb-no-1-de-4-de-outubro-de-2022.pdf" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/pdf/base-nacional-comum-curricular-bncc/resolucao-cne-ceb-no-1-de-4-de-outubro-de-2022"^^xsd:anyURI ;
+    v-edu:sha256 "4a4312a44ce3248f73770d97bd884f4f6e38abd2a8f3974060cbedd90f2cb7ab" .
+
+br:c62e9022-cebf-42b3-81d8-fae708729685 a v-edu:SourceDocument ;
+    dcterms:title "parecer-cne-cp-no-15-2018.pdf" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/pdf/bncc-ensino-medio/parecer-cne-cp-no-15-2018-aprovado-em-4-de-dezembro-de-2018"^^xsd:anyURI ;
+    v-edu:sha256 "99c8d8468a8eeee3e53b51fef311e2f842b9938a704949abf2f8a18f533fb9a7" .
+
+br:e58c43e4-ece8-4a17-a2e3-d67afaec8f8b a v-edu:SourceDocument ;
+    dcterms:title "resolucao-cne-ceb-no-2-2024.pdf" ;
+    v-edu:originalUrl "https://www.gov.br/mec/pt-br/cne/pdf/bncc-ensino-medio/resolucao-cne-ceb-no-2-de-13-de-novembro-de-2024"^^xsd:anyURI ;
+    v-edu:sha256 "a37e65de78ffec63a9118c0c5d8d1653cf1e06dacdf8c6edc890463035500141" .
+

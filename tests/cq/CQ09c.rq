@@ -1,0 +1,5 @@
+# CQ09c: How many competences of each denomination does framework $framework state, and how many objectives develop them?
+SELECT ?denomination (COUNT(DISTINCT ?c) AS ?competences) (COUNT(DISTINCT ?o) AS ?objectives) WHERE {
+  ?c a v-edu:Competence ; skos:inScheme/v-edu:lookupKey "$framework" ; v-edu:hasDenomination/skos:notation ?denomination .
+  OPTIONAL { ?o v-edu:develops ?c }
+} GROUP BY ?denomination ORDER BY ?denomination

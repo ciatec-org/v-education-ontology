@@ -1,0 +1,5 @@
+# CQ27: Which objectives does the framework suggest working together with the objective of code $code of framework $framework?
+SELECT ?code ?otherFramework WHERE {
+  ?o skos:inScheme/v-edu:lookupKey "$framework" ; skos:notation "$code"^^$codeType ; skos:related ?other .
+  ?other a v-edu:LearningObjective ; skos:notation ?code ; skos:inScheme/v-edu:lookupKey ?otherFramework .
+} ORDER BY ?code

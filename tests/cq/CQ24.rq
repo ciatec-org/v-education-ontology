@@ -1,0 +1,8 @@
+# CQ24: Which objectives of the original framework, at the levels under $stages, are reached by no objective of framework $framework?
+SELECT DISTINCT ?code WHERE {
+  ?f v-edu:lookupKey "$framework" ; v-edu:derivedFrom ?original .
+  ?t a v-edu:LearningObjective ; skos:inScheme ?original ; skos:notation ?code ; v-edu:appliesToLevel/v-edu:subLevelOf* ?stage .
+  VALUES ?stage { $stages }
+  FILTER NOT EXISTS { ?o v-edu:basedOn ?t ; skos:inScheme ?f }
+  FILTER(datatype(?code) = br:bnccCode)
+} ORDER BY ?code

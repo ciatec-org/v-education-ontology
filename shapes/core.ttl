@@ -1,0 +1,205 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix v-edu: <https://w3id.org/v-edu/core/> .
+@prefix shape: <https://w3id.org/v-edu/shapes/core/> .
+
+# Rules every layer must meet (ADR-0015). Written by hand. A violation breaks the model; a warning
+# marks what official documents do leave out. Nothing here forbids extra properties.
+
+<https://w3id.org/v-edu/shapes/core> a owl:Ontology ;
+    sh:declare [ sh:prefix "v-edu" ; sh:namespace "https://w3id.org/v-edu/core/"^^xsd:anyURI ] ,
+               [ sh:prefix "skos" ; sh:namespace "http://www.w3.org/2004/02/skos/core#"^^xsd:anyURI ] ,
+               [ sh:prefix "rdf" ; sh:namespace "http://www.w3.org/1999/02/22-rdf-syntax-ns#"^^xsd:anyURI ] ,
+               [ sh:prefix "rdfs" ; sh:namespace "http://www.w3.org/2000/01/rdf-schema#"^^xsd:anyURI ] .
+
+# ---------- Frameworks, sources, acts ----------
+
+shape:Framework a sh:NodeShape ;
+    sh:targetClass v-edu:Framework ;
+    rdfs:comment "ADR-0003, ADR-0006"@en ;
+    sh:property [ sh:path v-edu:lookupKey ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+                  sh:message "A framework has exactly one lookup key."@en ] ;
+    sh:property [ sh:path dcterms:title ; sh:minCount 1 ; sh:message "A framework has a title."@en ] ;
+    sh:property [ sh:path v-edu:inJurisdiction ; sh:minCount 1 ; sh:maxCount 1 ; sh:class v-edu:Jurisdiction ;
+                  sh:message "A framework is in force in exactly one jurisdiction."@en ] ;
+    sh:property [ sh:path v-edu:extractedFrom ; sh:minCount 1 ; sh:class v-edu:SourceDocument ;
+                  sh:message "A framework names the source document it was extracted from."@en ] ;
+    sh:property [ sh:path v-edu:derivedFrom ; sh:class v-edu:Framework ] ;
+    sh:property [ sh:path v-edu:complements ; sh:class v-edu:Framework ] ;
+    sh:property [ sh:path v-edu:establishedBy ; sh:class v-edu:LegalAct ] ;
+    sh:property [ sh:path v-edu:establishedBy ; sh:minCount 1 ; sh:severity sh:Warning ;
+                  sh:message "No act that established this framework is recorded."@en ] .
+
+shape:SourceDocument a sh:NodeShape ;
+    sh:targetClass v-edu:SourceDocument ;
+    rdfs:comment "ADR-0002"@en ;
+    sh:property [ sh:path v-edu:sha256 ; sh:minCount 1 ; sh:maxCount 1 ; sh:pattern "^[0-9a-f]{64}$" ;
+                  sh:message "A source document has exactly one SHA-256 hash."@en ] ;
+    sh:property [ sh:path v-edu:originalUrl ; sh:minCount 1 ; sh:datatype xsd:anyURI ;
+                  sh:message "A source document has the link to its original."@en ] ;
+    sh:property [ sh:path dcterms:title ; sh:minCount 1 ] .
+
+shape:LegalAct a sh:NodeShape ;
+    sh:targetClass v-edu:LegalAct ;
+    rdfs:comment "ADR-0001"@en ;
+    sh:property [ sh:path dcterms:identifier ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:message "A legal act has exactly one identifier."@en ] ;
+    sh:property [ sh:path dcterms:title ; sh:minCount 1 ] ;
+    sh:property [ sh:path dcterms:date ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:date ;
+                  sh:message "A legal act has exactly one date."@en ] ;
+    sh:property [ sh:path v-edu:extractedFrom ; sh:minCount 1 ; sh:class v-edu:SourceDocument ;
+                  sh:message "A legal act names its source document."@en ] ;
+    sh:property [ sh:path v-edu:coversLevel ; sh:class v-edu:Level ] .
+
+# ---------- Items of a framework ----------
+
+shape:Item a sh:NodeShape ;
+    sh:targetClass v-edu:LearningObjective, v-edu:Competence, v-edu:Grouping, v-edu:ContentTopic ;
+    rdfs:comment "ADR-0002, ADR-0004"@en ;
+    sh:property [ sh:path v-edu:lookupKey ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+                  sh:message "An item has exactly one lookup key."@en ] ;
+    sh:property [ sh:path skos:inScheme ; sh:minCount 1 ; sh:maxCount 1 ; sh:class v-edu:Framework ;
+                  sh:message "An item belongs to exactly one framework."@en ] ;
+    sh:property [ sh:path v-edu:extractedFrom ; sh:minCount 1 ; sh:class v-edu:SourceDocument ;
+                  sh:message "An item names the source document it was extracted from."@en ] ;
+    sh:property [ sh:path v-edu:appliesToLevel ; sh:class v-edu:Level ;
+                  sh:message "A level must be one of a level vocabulary."@en ] ;
+    sh:property [ sh:path v-edu:inSubject ; sh:class v-edu:Subject ;
+                  sh:message "A subject must be one of a subject vocabulary."@en ] ;
+    sh:property [ sh:path v-edu:hasDenomination ; sh:maxCount 1 ; sh:class v-edu:Denomination ;
+                  sh:message "An item has at most one denomination, from a vocabulary."@en ] ;
+    sh:property [ sh:path v-edu:inGrouping ; sh:class v-edu:Grouping ] .
+
+shape:Text a sh:NodeShape ;
+    sh:targetClass v-edu:LearningObjective, v-edu:Competence ;
+    rdfs:comment "ADR-0003"@en ;
+    sh:property [ sh:path v-edu:statement ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ; sh:minLength 10 ;
+                  sh:message "An objective or competence has exactly one statement, with its language."@en ] ;
+    sh:property [ sh:path v-edu:order ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ;
+                  sh:message "An objective or competence has exactly one order number."@en ] ;
+    sh:property [ sh:path v-edu:hasDenomination ; sh:minCount 1 ;
+                  sh:message "An objective or competence has its official denomination."@en ] ;
+    sh:property [ sh:path v-edu:appliesToLevel ; sh:minCount 1 ; sh:severity sh:Warning ;
+                  sh:message "No level is stated for this objective or competence."@en ] ;
+    sh:property [ sh:path v-edu:sourcePage ; sh:minCount 1 ; sh:severity sh:Warning ;
+                  sh:message "No source page is recorded for this objective or competence."@en ] ;
+    sh:property [ sh:path v-edu:sourcePage ; sh:datatype xsd:integer ; sh:minInclusive 1 ] .
+
+shape:LearningObjective a sh:NodeShape ;
+    sh:targetClass v-edu:LearningObjective ;
+    rdfs:comment "ADR-0003, ADR-0005"@en ;
+    sh:property [ sh:path v-edu:appliesToLevel ; sh:minCount 1 ;
+                  sh:message "A learning objective applies to at least one level."@en ] ;
+    sh:property [ sh:path v-edu:sourcePage ; sh:minCount 1 ;
+                  sh:message "A learning objective has the page it was read from."@en ] ;
+    sh:property [ sh:path v-edu:addresses ; sh:class v-edu:ContentTopic ;
+                  sh:message "An objective addresses content topics only."@en ] ;
+    sh:property [ sh:path v-edu:develops ; sh:class v-edu:Competence ;
+                  sh:message "An objective develops competences only."@en ] ;
+    sh:property [ sh:path v-edu:hasGuidance ; sh:class v-edu:GuidanceNote ] ;
+    sh:property [ sh:path skos:related ; sh:class v-edu:LearningObjective ;
+                  sh:message "An objective is related to other objectives only."@en ] ;
+    sh:sparql [
+        sh:severity sh:Warning ;
+        sh:message "This objective is in no grouping and develops no competence: nothing organises it."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/core> ;
+        sh:select """SELECT $this WHERE {
+            FILTER NOT EXISTS { $this v-edu:inGrouping ?g }
+            FILTER NOT EXISTS { $this v-edu:develops ?c }
+        }""" ] .
+
+shape:Grouping a sh:NodeShape ;
+    sh:targetClass v-edu:Grouping ;
+    rdfs:comment "ADR-0005"@en ;
+    sh:property [ sh:path skos:prefLabel ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ;
+                  sh:message "A grouping has exactly one name."@en ] ;
+    sh:property [ sh:path v-edu:hasGroupingType ; sh:minCount 1 ; sh:maxCount 1 ; sh:class v-edu:GroupingType ;
+                  sh:message "A grouping has exactly one type, from a vocabulary."@en ] ;
+    sh:property [ sh:path v-edu:appliesToLevel ; sh:minCount 1 ;
+                  sh:message "A grouping applies to at least one level."@en ] ;
+    sh:property [ sh:path v-edu:subGroupingOf ; sh:class v-edu:Grouping ] ;
+    sh:sparql [
+        sh:severity sh:Warning ;
+        sh:message "Nothing is in this grouping."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/core> ;
+        sh:select """SELECT $this WHERE {
+            FILTER NOT EXISTS { ?x v-edu:inGrouping $this }
+            FILTER NOT EXISTS { ?x v-edu:subGroupingOf $this }
+        }""" ] .
+
+shape:ContentTopic a sh:NodeShape ;
+    sh:targetClass v-edu:ContentTopic ;
+    rdfs:comment "ADR-0005"@en ;
+    sh:property [ sh:path skos:prefLabel ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype rdf:langString ;
+                  sh:message "A content topic has exactly one name."@en ] ;
+    sh:property [ sh:path v-edu:inSubject ; sh:minCount 1 ;
+                  sh:message "A content topic is within at least one subject."@en ] ;
+    sh:property [ sh:path v-edu:subTopicOf ; sh:class v-edu:ContentTopic ] ;
+    sh:sparql [
+        sh:severity sh:Warning ;
+        sh:message "No objective addresses this content topic, nor any of its sub-topics."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/core> ;
+        sh:select """SELECT $this WHERE {
+            FILTER NOT EXISTS { ?o v-edu:addresses $this }
+            FILTER NOT EXISTS { ?sub v-edu:subTopicOf $this }
+        }""" ] .
+
+shape:GuidanceNote a sh:NodeShape ;
+    sh:targetClass v-edu:GuidanceNote ;
+    rdfs:comment "ADR-0005"@en ;
+    sh:property [ sh:path v-edu:extractedFrom ; sh:minCount 1 ; sh:class v-edu:SourceDocument ] ;
+    sh:property [ sh:path v-edu:sourcePage ; sh:minCount 1 ; sh:datatype xsd:integer ] ;
+    sh:or ( [ sh:path v-edu:explanation ; sh:minCount 1 ] [ sh:path v-edu:examples ; sh:minCount 1 ] ) ;
+    sh:property [ sh:path [ sh:inversePath v-edu:hasGuidance ] ; sh:minCount 1 ; sh:maxCount 1 ;
+                  sh:message "A guidance note belongs to exactly one objective."@en ] .
+
+# ---------- Items of a derived framework (ADR-0009, ADR-0010) ----------
+
+shape:BasedOn a sh:NodeShape ;
+    sh:targetSubjectsOf v-edu:basedOn ;
+    rdfs:comment "ADR-0009, ADR-0010"@en ;
+    sh:sparql [
+        sh:message "An item is based on an item of a framework its own framework derives from."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/core> ;
+        sh:select """SELECT $this ?value WHERE {
+            $this v-edu:basedOn ?value .
+            FILTER NOT EXISTS { $this skos:inScheme/v-edu:derivedFrom ?original . ?value skos:inScheme ?original }
+        }""" ] ;
+    sh:sparql [
+        sh:message "An item is based on an item of its own kind."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/core> ;
+        sh:select """SELECT $this ?value WHERE {
+            $this v-edu:basedOn ?value ; a ?kind .
+            FILTER(?kind IN (v-edu:LearningObjective, v-edu:Competence, v-edu:Grouping, v-edu:ContentTopic))
+            FILTER NOT EXISTS { ?value a ?kind }
+        }""" ] .
+
+shape:KindOfDerivation a sh:NodeShape ;
+    sh:targetSubjectsOf v-edu:restates, v-edu:adapts, v-edu:unfolds, v-edu:specifiesForLevel ;
+    rdfs:comment "ADR-0009"@en ;
+    sh:sparql [
+        sh:message "A kind of derivation is stated together with the general link, based on."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/core> ;
+        sh:select """SELECT $this ?value WHERE {
+            $this (v-edu:restates|v-edu:adapts|v-edu:unfolds|v-edu:specifiesForLevel) ?value .
+            FILTER NOT EXISTS { $this v-edu:basedOn ?value }
+        }""" ] ;
+    sh:sparql [
+        sh:message "An item cannot both restate and adapt the same item."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/core> ;
+        sh:select """SELECT $this ?value WHERE { $this v-edu:restates ?value ; v-edu:adapts ?value }""" ] .
+
+shape:LookupKey a sh:NodeShape ;
+    sh:targetSubjectsOf v-edu:lookupKey ;
+    rdfs:comment "ADR-0004"@en ;
+    sh:sparql [
+        sh:message "Two things share this lookup key."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/core> ;
+        sh:select """SELECT $this ?value WHERE {
+            $this v-edu:lookupKey ?value . ?other v-edu:lookupKey ?value . FILTER(?other != $this)
+        }""" ] .

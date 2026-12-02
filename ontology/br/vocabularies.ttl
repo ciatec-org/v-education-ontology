@@ -1,0 +1,168 @@
+@prefix v-edu: <https://w3id.org/v-edu/core/> .
+@prefix levels: <https://w3id.org/v-edu/core/levels/> .
+@prefix br: <https://w3id.org/v-edu/br/> .
+@prefix brl: <https://w3id.org/v-edu/br/level/> .
+@prefix brs: <https://w3id.org/v-edu/br/subject/> .
+@prefix brg: <https://w3id.org/v-edu/br/grouping-type/> .
+@prefix brd: <https://w3id.org/v-edu/br/denomination/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# Vocabularies of the Brazil layer (ADR-0005). Written by hand; the data files refer to them.
+# Names of levels and subjects are the official ones, in pt-BR.
+# Grouping types and denominations are named in English, with the official word in pt-BR.
+
+# ---------- Jurisdiction ----------
+
+br:jurisdiction a v-edu:Jurisdiction ;
+    skos:prefLabel "Brasil"@pt-BR, "Brazil"@en ;
+    skos:notation "BR" .
+
+# ---------- Datatypes for notations ----------
+
+br:bnccCode a rdfs:Datatype ;
+    rdfs:label "BNCC code"@en ;
+    skos:definition "The datatype of a notation holding the official alphanumeric code of a BNCC skill or learning objective."@en .
+
+br:itineraryCode a rdfs:Datatype ;
+    rdfs:label "formative itinerary skill code"@en ;
+    skos:definition "The datatype of a notation holding the code of a skill of the formative itineraries of Ensino Médio, as Portaria MEC nº 1.432/2018 prints it."@en .
+
+br:bnccPrintedCode a rdfs:Datatype ;
+    rdfs:label "BNCC code as printed"@en ;
+    skos:definition "The datatype of a notation holding a code exactly as the document prints it, when the print differs from the recognised code."@en .
+
+# ---------- Levels ----------
+
+<https://w3id.org/v-edu/br/level> a skos:ConceptScheme ;
+    skos:prefLabel "Levels of Brazilian basic education"@en .
+
+brl:EI a v-edu:Level ;
+    skos:inScheme <https://w3id.org/v-edu/br/level> ; skos:topConceptOf <https://w3id.org/v-edu/br/level> ;
+    skos:prefLabel "Educação Infantil"@pt-BR ; skos:notation "EI" ; v-edu:order 1 ;
+    skos:exactMatch levels:early-childhood .
+
+brl:EI-01 a v-edu:Level ;
+    skos:inScheme <https://w3id.org/v-edu/br/level> ; v-edu:subLevelOf brl:EI ;
+    skos:prefLabel "Bebês (zero a 1 ano e 6 meses)"@pt-BR ; skos:notation "01" ; v-edu:order 1 ;
+    skos:notation "010"^^v-edu:isced2011Programme ;
+    skos:closeMatch levels:early-childhood-development .
+
+brl:EI-02 a v-edu:Level ;
+    skos:inScheme <https://w3id.org/v-edu/br/level> ; v-edu:subLevelOf brl:EI ;
+    skos:prefLabel "Crianças bem pequenas (1 ano e 7 meses a 3 anos e 11 meses)"@pt-BR ; skos:notation "02" ; v-edu:order 2 ;
+    skos:notation "010"^^v-edu:isced2011Programme ;
+    skos:closeMatch levels:early-childhood-development .
+
+brl:EI-03 a v-edu:Level ;
+    skos:inScheme <https://w3id.org/v-edu/br/level> ; v-edu:subLevelOf brl:EI ;
+    skos:prefLabel "Crianças pequenas (4 anos a 5 anos e 11 meses)"@pt-BR ; skos:notation "03" ; v-edu:order 3 ;
+    skos:notation "020"^^v-edu:isced2011Programme ;
+    skos:closeMatch levels:pre-primary .
+
+brl:EF a v-edu:Level ;
+    skos:inScheme <https://w3id.org/v-edu/br/level> ; skos:topConceptOf <https://w3id.org/v-edu/br/level> ;
+    skos:prefLabel "Ensino Fundamental"@pt-BR ; skos:notation "EF" ; v-edu:order 2 .
+
+brl:EF-initial a v-edu:Level ;
+    skos:inScheme <https://w3id.org/v-edu/br/level> ; v-edu:subLevelOf brl:EF ;
+    skos:prefLabel "Ensino Fundamental – Anos Iniciais"@pt-BR ; v-edu:order 1 ;
+    skos:notation "100"^^v-edu:isced2011Programme ;
+    skos:exactMatch levels:primary .
+
+brl:EF-final a v-edu:Level ;
+    skos:inScheme <https://w3id.org/v-edu/br/level> ; v-edu:subLevelOf brl:EF ;
+    skos:prefLabel "Ensino Fundamental – Anos Finais"@pt-BR ; v-edu:order 2 ;
+    skos:notation "244"^^v-edu:isced2011Programme ;
+    skos:exactMatch levels:lower-secondary .
+
+brl:EF-1 a v-edu:Level ; skos:inScheme <https://w3id.org/v-edu/br/level> ; v-edu:subLevelOf brl:EF-initial ; skos:prefLabel "1º ano"@pt-BR ; v-edu:order 1 .
+brl:EF-2 a v-edu:Level ; skos:inScheme <https://w3id.org/v-edu/br/level> ; v-edu:subLevelOf brl:EF-initial ; skos:prefLabel "2º ano"@pt-BR ; v-edu:order 2 .
+brl:EF-3 a v-edu:Level ; skos:inScheme <https://w3id.org/v-edu/br/level> ; v-edu:subLevelOf brl:EF-initial ; skos:prefLabel "3º ano"@pt-BR ; v-edu:order 3 .
+brl:EF-4 a v-edu:Level ; skos:inScheme <https://w3id.org/v-edu/br/level> ; v-edu:subLevelOf brl:EF-initial ; skos:prefLabel "4º ano"@pt-BR ; v-edu:order 4 .
+brl:EF-5 a v-edu:Level ; skos:inScheme <https://w3id.org/v-edu/br/level> ; v-edu:subLevelOf brl:EF-initial ; skos:prefLabel "5º ano"@pt-BR ; v-edu:order 5 .
+brl:EF-6 a v-edu:Level ; skos:inScheme <https://w3id.org/v-edu/br/level> ; v-edu:subLevelOf brl:EF-final ; skos:prefLabel "6º ano"@pt-BR ; v-edu:order 6 .
+brl:EF-7 a v-edu:Level ; skos:inScheme <https://w3id.org/v-edu/br/level> ; v-edu:subLevelOf brl:EF-final ; skos:prefLabel "7º ano"@pt-BR ; v-edu:order 7 .
+brl:EF-8 a v-edu:Level ; skos:inScheme <https://w3id.org/v-edu/br/level> ; v-edu:subLevelOf brl:EF-final ; skos:prefLabel "8º ano"@pt-BR ; v-edu:order 8 .
+brl:EF-9 a v-edu:Level ; skos:inScheme <https://w3id.org/v-edu/br/level> ; v-edu:subLevelOf brl:EF-final ; skos:prefLabel "9º ano"@pt-BR ; v-edu:order 9 .
+
+brl:EM a v-edu:Level ;
+    skos:inScheme <https://w3id.org/v-edu/br/level> ; skos:topConceptOf <https://w3id.org/v-edu/br/level> ;
+    skos:prefLabel "Ensino Médio"@pt-BR ; skos:notation "EM" ; v-edu:order 3 ;
+    skos:notation "344"^^v-edu:isced2011Programme ;
+    skos:exactMatch levels:upper-secondary .
+
+# ---------- Subjects: areas and components ----------
+# An area keeps one concept across stages. Its name in Ensino Médio is an alternative label.
+
+<https://w3id.org/v-edu/br/subject> a skos:ConceptScheme ;
+    skos:prefLabel "Areas and curricular components of the BNCC"@en .
+
+brs:area-LGG a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br/subject> ; skos:topConceptOf <https://w3id.org/v-edu/br/subject> ;
+    skos:prefLabel "Linguagens"@pt-BR ; skos:altLabel "Linguagens e suas Tecnologias"@pt-BR ; skos:notation "LGG" .
+brs:area-MAT a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br/subject> ; skos:topConceptOf <https://w3id.org/v-edu/br/subject> ;
+    skos:prefLabel "Matemática"@pt-BR ; skos:altLabel "Matemática e suas Tecnologias"@pt-BR ; skos:notation "MAT" .
+brs:area-CNT a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br/subject> ; skos:topConceptOf <https://w3id.org/v-edu/br/subject> ;
+    skos:prefLabel "Ciências da Natureza"@pt-BR ; skos:altLabel "Ciências da Natureza e suas Tecnologias"@pt-BR ; skos:notation "CNT" .
+brs:area-CHS a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br/subject> ; skos:topConceptOf <https://w3id.org/v-edu/br/subject> ;
+    skos:prefLabel "Ciências Humanas"@pt-BR ; skos:altLabel "Ciências Humanas e Sociais Aplicadas"@pt-BR ; skos:notation "CHS" .
+brs:area-ER a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br/subject> ; skos:topConceptOf <https://w3id.org/v-edu/br/subject> ;
+    skos:prefLabel "Ensino Religioso"@pt-BR ; skos:notation "ER" .
+
+brs:LP a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br/subject> ; v-edu:subSubjectOf brs:area-LGG ; skos:prefLabel "Língua Portuguesa"@pt-BR ; skos:notation "LP" .
+brs:AR a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br/subject> ; v-edu:subSubjectOf brs:area-LGG ; skos:prefLabel "Arte"@pt-BR ; skos:notation "AR" .
+brs:EF a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br/subject> ; v-edu:subSubjectOf brs:area-LGG ; skos:prefLabel "Educação Física"@pt-BR ; skos:notation "EF" .
+brs:LI a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br/subject> ; v-edu:subSubjectOf brs:area-LGG ; skos:prefLabel "Língua Inglesa"@pt-BR ; skos:notation "LI" .
+brs:MA a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br/subject> ; v-edu:subSubjectOf brs:area-MAT ; skos:prefLabel "Matemática"@pt-BR ; skos:notation "MA" .
+brs:CI a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br/subject> ; v-edu:subSubjectOf brs:area-CNT ; skos:prefLabel "Ciências"@pt-BR ; skos:notation "CI" .
+brs:GE a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br/subject> ; v-edu:subSubjectOf brs:area-CHS ; skos:prefLabel "Geografia"@pt-BR ; skos:notation "GE" .
+brs:HI a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br/subject> ; v-edu:subSubjectOf brs:area-CHS ; skos:prefLabel "História"@pt-BR ; skos:notation "HI" .
+brs:ER a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br/subject> ; v-edu:subSubjectOf brs:area-ER ; skos:prefLabel "Ensino Religioso"@pt-BR ; skos:notation "ER-C" .
+brs:CO a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br/subject> ; skos:topConceptOf <https://w3id.org/v-edu/br/subject> ;
+    skos:prefLabel "Computação"@pt-BR ; skos:notation "CO" .
+
+# ---------- Grouping types ----------
+
+<https://w3id.org/v-edu/br/grouping-type> a skos:ConceptScheme ;
+    skos:prefLabel "Kinds of grouping used by the national curriculum documents"@en .
+
+brg:thematic-unit a v-edu:GroupingType ; skos:inScheme <https://w3id.org/v-edu/br/grouping-type> ;
+    skos:prefLabel "thematic unit"@en, "unidade temática"@pt-BR ; skos:notation "unidade_tematica" .
+brg:axis a v-edu:GroupingType ; skos:inScheme <https://w3id.org/v-edu/br/grouping-type> ;
+    skos:prefLabel "axis"@en, "eixo"@pt-BR ; skos:notation "eixo" .
+brg:field-of-activity a v-edu:GroupingType ; skos:inScheme <https://w3id.org/v-edu/br/grouping-type> ;
+    skos:prefLabel "field of activity"@en, "campo de atuação"@pt-BR ; skos:notation "campo_de_atuacao" .
+brg:language-practice a v-edu:GroupingType ; skos:inScheme <https://w3id.org/v-edu/br/grouping-type> ;
+    skos:prefLabel "language practice"@en, "prática de linguagem"@pt-BR ; skos:notation "pratica_de_linguagem" .
+brg:field-of-experience a v-edu:GroupingType ; skos:inScheme <https://w3id.org/v-edu/br/grouping-type> ;
+    skos:prefLabel "field of experience"@en, "campo de experiências"@pt-BR ; skos:notation "campo_de_experiencias" .
+brg:practices a v-edu:GroupingType ; skos:inScheme <https://w3id.org/v-edu/br/grouping-type> ;
+    skos:prefLabel "practices"@en, "práticas"@pt-BR ; skos:notation "praticas" .
+brg:structuring-axis a v-edu:GroupingType ; skos:inScheme <https://w3id.org/v-edu/br/grouping-type> ;
+    skos:prefLabel "structuring axis"@en, "eixo estruturante"@pt-BR ; skos:notation "eixo_estruturante" .
+brg:formative-itinerary a v-edu:GroupingType ; skos:inScheme <https://w3id.org/v-edu/br/grouping-type> ;
+    skos:prefLabel "formative itinerary"@en, "itinerário formativo"@pt-BR ; skos:notation "itinerario_formativo" .
+brg:general-statement a v-edu:GroupingType ; skos:inScheme <https://w3id.org/v-edu/br/grouping-type> ;
+    skos:prefLabel "general statement"@en, "enunciado geral"@pt-BR ; skos:notation "enunciado_geral" .
+
+# ---------- Denominations ----------
+
+<https://w3id.org/v-edu/br/denomination> a skos:ConceptScheme ;
+    skos:prefLabel "Official names the BNCC gives to kinds of item"@en .
+
+brd:skill a v-edu:Denomination ; skos:inScheme <https://w3id.org/v-edu/br/denomination> ;
+    skos:prefLabel "skill"@en, "habilidade"@pt-BR ; skos:notation "habilidade" .
+brd:learning-and-development-objective a v-edu:Denomination ; skos:inScheme <https://w3id.org/v-edu/br/denomination> ;
+    skos:prefLabel "learning and development objective"@en, "objetivo de aprendizagem e desenvolvimento"@pt-BR ; skos:notation "objetivo_de_aprendizagem" .
+brd:general-competence a v-edu:Denomination ; skos:inScheme <https://w3id.org/v-edu/br/denomination> ;
+    skos:prefLabel "general competence"@en, "competência geral"@pt-BR ; skos:notation "competencia_geral" .
+brd:specific-competence a v-edu:Denomination ; skos:inScheme <https://w3id.org/v-edu/br/denomination> ;
+    skos:prefLabel "specific competence"@en, "competência específica"@pt-BR ; skos:notation "competencia" .
+brd:common-competence a v-edu:Denomination ; skos:inScheme <https://w3id.org/v-edu/br/denomination> ;
+    skos:prefLabel "common competence"@en, "competência comum"@pt-BR ; skos:notation "competencia_comum" .
+brd:specific-learning-objective a v-edu:Denomination ; skos:inScheme <https://w3id.org/v-edu/br/denomination> ;
+    skos:prefLabel "specific learning objective"@en, "objetivo de aprendizagem específico"@pt-BR ; skos:notation "objetivo_de_aprendizagem_especifico" .
+brd:knowledge-object a v-edu:Denomination ; skos:inScheme <https://w3id.org/v-edu/br/denomination> ;
+    skos:prefLabel "knowledge object"@en, "objeto de conhecimento"@pt-BR ; skos:notation "objeto_de_conhecimento" .
+brd:premise a v-edu:Denomination ; skos:inScheme <https://w3id.org/v-edu/br/denomination> ;
+    skos:prefLabel "premise"@en, "premissa"@pt-BR ; skos:notation "premissa" .

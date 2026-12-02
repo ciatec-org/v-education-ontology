@@ -1,0 +1,6 @@
+# CQ23: Which objectives of framework $framework are based on no item of the framework it derives from?
+SELECT ?code WHERE {
+  ?o a v-edu:LearningObjective ; skos:inScheme/v-edu:lookupKey "$framework" ; skos:notation ?code .
+  FILTER NOT EXISTS { ?o v-edu:basedOn ?t }
+  FILTER(datatype(?code) = $codeType)
+} ORDER BY ?code

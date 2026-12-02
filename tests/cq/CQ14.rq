@@ -1,0 +1,8 @@
+# CQ14: Which official guidance accompanies the objective with code $code?
+SELECT ?order ?explanation ?examples WHERE {
+  ?o skos:notation ?c ; v-edu:hasGuidance ?g .
+  ?g v-edu:order ?order .
+  OPTIONAL { ?g v-edu:explanation ?explanation }
+  OPTIONAL { ?g v-edu:examples ?examples }
+  FILTER(str(?c) = "$code" && datatype(?c) = br:bnccCode)
+} ORDER BY ?order

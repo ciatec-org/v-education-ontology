@@ -1,0 +1,9 @@
+# CQ21: Which item of the original framework is the objective with code $code of framework $framework based on, and how?
+SELECT ?relation ?original ?originalFramework WHERE {
+  ?f v-edu:lookupKey "$framework" .
+  ?o skos:inScheme ?f ; skos:notation "$code"^^$codeType .
+  ?r rdfs:subPropertyOf v-edu:basedOn .
+  ?o ?r ?t .
+  ?t skos:notation ?original ; skos:inScheme/v-edu:lookupKey ?originalFramework .
+  BIND(REPLACE(STR(?r), "^.*/", "") AS ?relation)
+} ORDER BY ?relation

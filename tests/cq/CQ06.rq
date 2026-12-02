@@ -1,0 +1,7 @@
+# CQ06: Which groupings organise subject $subject at level $level, and how do they nest? Per framework.
+SELECT ?framework ?name ?type ?parent WHERE {
+  ?g a v-edu:Grouping ; v-edu:inSubject $subject ; v-edu:appliesToLevel $level ; skos:prefLabel ?name ;
+     skos:inScheme/v-edu:lookupKey ?framework ;
+     v-edu:hasGroupingType/skos:notation ?type .
+  OPTIONAL { ?g v-edu:subGroupingOf/skos:prefLabel ?parent }
+} ORDER BY ?framework ?name

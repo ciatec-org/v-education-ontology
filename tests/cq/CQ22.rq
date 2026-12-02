@@ -1,0 +1,7 @@
+# CQ22: How many objectives of framework $framework hold each kind of relation to the framework it derives from?
+SELECT ?relation (COUNT(DISTINCT ?o) AS ?n) WHERE {
+  ?f v-edu:lookupKey "$framework" .
+  ?r rdfs:subPropertyOf v-edu:basedOn .
+  ?o a v-edu:LearningObjective ; ?r ?t ; skos:inScheme ?f .
+  BIND(REPLACE(STR(?r), "^.*/", "") AS ?relation)
+} GROUP BY ?relation ORDER BY ?relation

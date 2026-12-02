@@ -1,0 +1,43 @@
+@prefix v-edu: <https://w3id.org/v-edu/core/> .
+@prefix ctype: <https://w3id.org/v-edu/core/component-types/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# The kinds of part that can be identified in the statement of a competence.
+# Used by curation only: no framework is loaded with these.
+
+<https://w3id.org/v-edu/core/component-types> a skos:ConceptScheme ;
+    skos:prefLabel "Competence component types"@en ;
+    skos:definition "The kinds of part that can be identified in the statement of a competence."@en ;
+    v-edu:decidedIn "ADR-0003" .
+
+ctype:knowledge a v-edu:ComponentType ;
+    skos:inScheme <https://w3id.org/v-edu/core/component-types> ;
+    skos:topConceptOf <https://w3id.org/v-edu/core/component-types> ;
+    skos:prefLabel "knowledge"@en ;
+    skos:definition "Concepts, facts and procedures that the competence draws on."@en ;
+    v-edu:glossaryEntry "Knowledge (p. 37)" ;
+    v-edu:decidedIn "ADR-0003" .
+
+ctype:skill a v-edu:ComponentType ;
+    skos:inScheme <https://w3id.org/v-edu/core/component-types> ;
+    skos:topConceptOf <https://w3id.org/v-edu/core/component-types> ;
+    skos:prefLabel "skill"@en ;
+    skos:definition "The ability to perform tasks and solve problems that the competence draws on."@en ;
+    v-edu:glossaryEntry "Skill (p. 56)" ;
+    v-edu:decidedIn "ADR-0003" .
+
+ctype:attitude a v-edu:ComponentType ;
+    skos:inScheme <https://w3id.org/v-edu/core/component-types> ;
+    skos:topConceptOf <https://w3id.org/v-edu/core/component-types> ;
+    skos:prefLabel "attitude"@en ;
+    skos:definition "A learned readiness to respond to ideas, people or situations in a certain way, which the competence draws on."@en ;
+    v-edu:glossaryEntry "Attitude (p. 9)" ;
+    v-edu:decidedIn "ADR-0003" .
+
+ctype:value a v-edu:ComponentType ;
+    skos:inScheme <https://w3id.org/v-edu/core/component-types> ;
+    skos:topConceptOf <https://w3id.org/v-edu/core/component-types> ;
+    skos:prefLabel "value"@en ;
+    skos:definition "A principle or core belief that guides choices and behaviour, which the competence draws on."@en ;
+    v-edu:glossaryEntry "Values (p. 63)" ;
+    v-edu:decidedIn "ADR-0003" .

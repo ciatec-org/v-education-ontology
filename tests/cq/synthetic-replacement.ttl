@@ -1,0 +1,17 @@
+@prefix v-edu: <https://w3id.org/v-edu/core/> .
+@prefix ex: <https://w3id.org/v-edu/example/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+# Fabricated data for CQ18. No real framework has a second edition yet.
+
+ex:old-objective a v-edu:LearningObjective ;
+    v-edu:lookupKey "example-2000/OBJ01" ;
+    v-edu:statement "An objective of a fabricated first edition."@en ;
+    owl:deprecated true ;
+    dcterms:isReplacedBy ex:new-objective .
+
+ex:new-objective a v-edu:LearningObjective ;
+    v-edu:lookupKey "example-2010/OBJ01" ;
+    v-edu:statement "The objective that replaced it in a fabricated second edition."@en ;
+    dcterms:replaces ex:old-objective .

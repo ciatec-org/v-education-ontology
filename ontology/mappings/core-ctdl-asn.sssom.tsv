@@ -1,0 +1,84 @@
+# curie_map:
+#   v-edu: "https://w3id.org/v-edu/core/"
+#   ceasn: "https://purl.org/ctdlasn/terms/"
+#   dcterms: "http://purl.org/dc/terms/"
+# extension_definitions:
+#   - slot_name: "ext_review_stage"
+#     property: "https://w3id.org/v-edu/core/reviewStage"
+# mapping_set_id: "https://w3id.org/v-edu/mappings/core-ctdl-asn"
+# mapping_set_title: "v-edu core to CTDL-ASN"
+# mapping_set_description: "Every term of the curriculum core, with its CTDL-ASN counterpart or the reason for having none."
+# license: "https://creativecommons.org/licenses/by/4.0/"
+# mapping_date: "2026-12-01"
+# subject_source: "https://w3id.org/v-edu/core"
+# object_source: "https://purl.org/ctdlasn/terms/"
+# object_source_version: "schema retrieved 2026-12-01; the schema carries no version number"
+subject_id	subject_label	predicate_id	object_id	object_label	mapping_justification	comment	ext_review_stage
+v-edu:Framework	framework	skos:broadMatch	ceasn:CompetencyFramework	Competency Framework	semapv:UnspecifiedMatching	Ours is restricted to official curriculum documents of a jurisdiction.	awaiting-review
+v-edu:LearningObjective	learning objective	skos:broadMatch	ceasn:Competency	Competency	semapv:UnspecifiedMatching	CTDL-ASN defines Competency broadly, to include outcomes and standards however labelled.	awaiting-review
+v-edu:Competence	competence	skos:broadMatch	ceasn:Competency	Competency	semapv:UnspecifiedMatching	Same broad class as learning objective; CTDL-ASN does not separate the two.	awaiting-review
+v-edu:Grouping	grouping	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No class for a structural node. Exported as a ceasn:Competency node carrying ceasn:competencyCategory.	awaiting-review
+v-edu:ContentTopic	content topic	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No class for a topic of knowledge. Exported as a ceasn:Competency node carrying ceasn:competencyCategory.	awaiting-review
+v-edu:GuidanceNote	guidance note	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No class. Its text is exported in ceasn:comment of the objective.	awaiting-review
+v-edu:Jurisdiction	jurisdiction	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No term for jurisdiction in the schema.	awaiting-review
+v-edu:LegalAct	legal act	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No term for an establishing act.	awaiting-review
+v-edu:SourceDocument	source document	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No term for the file an item was extracted from.	awaiting-review
+v-edu:Level	level	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No class: levels are skos:Concept values of ceasn:educationLevelType.	awaiting-review
+v-edu:Subject	subject	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No class: subjects are skos:Concept values of ceasn:conceptTerm.	awaiting-review
+v-edu:GroupingType	grouping type	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No class: the kind of node is the text of ceasn:competencyCategory.	awaiting-review
+v-edu:Denomination	denomination	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No class: the kind of node is the text of ceasn:competencyCategory.	awaiting-review
+v-edu:GeneralContentTopic	general content topic	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Curation entity with no counterpart.	awaiting-review
+v-edu:CognitiveProcess	cognitive process	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Curation entity with no counterpart.	awaiting-review
+v-edu:Condition	condition	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Curation entity with no counterpart.	awaiting-review
+v-edu:CompetenceComponent	competence component	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Curation entity. CTDL-ASN has properties for embodied knowledge, skill and ability, not a class for a part of a statement.	awaiting-review
+v-edu:ComponentType	component type	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Curation vocabulary with no counterpart.	awaiting-review
+v-edu:statement	statement	skos:exactMatch	ceasn:competencyText	competency text	semapv:UnspecifiedMatching		awaiting-review
+v-edu:order	order	skos:exactMatch	ceasn:listID	list ID	semapv:UnspecifiedMatching	Theirs is an alphanumeric string, ours an integer.	awaiting-review
+v-edu:appliesToLevel	applies to level	skos:exactMatch	ceasn:educationLevelType	education level type	semapv:UnspecifiedMatching		awaiting-review
+v-edu:inSubject	in subject	skos:broadMatch	ceasn:conceptTerm	concept term	semapv:UnspecifiedMatching	Theirs accepts any term of a controlled vocabulary.	awaiting-review
+v-edu:inGrouping	in grouping	skos:broadMatch	ceasn:isChildOf	is child of	semapv:UnspecifiedMatching	Theirs is any hierarchy.	awaiting-review
+v-edu:subGroupingOf	sub-grouping of	skos:broadMatch	ceasn:isChildOf	is child of	semapv:UnspecifiedMatching	Theirs is any hierarchy.	awaiting-review
+v-edu:subTopicOf	sub-topic of	skos:broadMatch	ceasn:isChildOf	is child of	semapv:UnspecifiedMatching	Theirs is any hierarchy.	awaiting-review
+v-edu:hasGroupingType	has grouping type	skos:closeMatch	ceasn:competencyCategory	competency category	semapv:UnspecifiedMatching	Same purpose; theirs is a text label, ours points to a concept.	awaiting-review
+v-edu:hasDenomination	has denomination	skos:closeMatch	ceasn:competencyCategory	competency category	semapv:UnspecifiedMatching	Same purpose; theirs is a text label, ours points to a concept.	awaiting-review
+v-edu:buildsOn	builds on	skos:exactMatch	ceasn:prerequisiteAlignment	prerequisite alignment	semapv:UnspecifiedMatching		awaiting-review
+v-edu:derivedFrom	derived from	skos:broadMatch	ceasn:derivedFrom	derived from	semapv:UnspecifiedMatching	Ours adds that the derived framework must comply with the original.	awaiting-review
+v-edu:explanation	explanation	skos:broadMatch	ceasn:comment	comment	semapv:UnspecifiedMatching	Theirs is any supplemental text of the promulgating body.	awaiting-review
+v-edu:examples	examples	skos:broadMatch	ceasn:comment	comment	semapv:UnspecifiedMatching	Theirs is any supplemental text of the promulgating body.	awaiting-review
+v-edu:hasGuidance	has guidance	skos:relatedMatch	ceasn:comment	comment	semapv:UnspecifiedMatching	Ours links to a note; theirs holds the text directly.	awaiting-review
+v-edu:inJurisdiction	in jurisdiction	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No term for jurisdiction.	awaiting-review
+v-edu:withinJurisdiction	within jurisdiction	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No term for jurisdiction.	awaiting-review
+v-edu:complements	complements	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No relation for a framework that adds to another.	awaiting-review
+v-edu:establishedBy	established by	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No term for an establishing act.	awaiting-review
+v-edu:coversLevel	covers level	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No term for an establishing act.	awaiting-review
+v-edu:extractedFrom	extracted from	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	ceasn:source names the framework a resource is based on, not the file it was read from.	awaiting-review
+v-edu:subLevelOf	sub-level of	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No hierarchy of levels in the schema.	awaiting-review
+v-edu:subSubjectOf	sub-subject of	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No hierarchy of subjects in the schema.	awaiting-review
+v-edu:addresses	addresses	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No relation from a competency to a topic node.	awaiting-review
+v-edu:develops	develops	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No relation from one competency to a broader one other than hierarchy and alignment.	awaiting-review
+v-edu:requiresProcess	requires process	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Curation relation with no counterpart.	awaiting-review
+v-edu:underCondition	under condition	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Curation relation with no counterpart.	awaiting-review
+v-edu:hasGeneralTopic	has general topic	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Curation relation with no counterpart.	awaiting-review
+v-edu:hasComponent	has component	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Curation relation with no counterpart.	awaiting-review
+v-edu:hasComponentType	has component type	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Curation relation with no counterpart.	awaiting-review
+v-edu:lookupKey	lookup key	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	ceasn:identifier is an alternative URI, not a readable key.	awaiting-review
+v-edu:sourcePage	source page	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No term for the page of the source.	awaiting-review
+v-edu:sha256	SHA-256	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No term for a file hash.	awaiting-review
+v-edu:originalUrl	original URL	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	No term for the address of the source file.	awaiting-review
+v-edu:decidedIn	decided in	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Internal annotation of this vocabulary.	awaiting-review
+v-edu:kind	kind	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Internal annotation of this vocabulary.	awaiting-review
+v-edu:origin	origin	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Internal annotation of this vocabulary.	awaiting-review
+v-edu:glossaryEntry	glossary entry	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Internal annotation of this vocabulary.	awaiting-review
+v-edu:isced2011Level	ISCED 2011 level code	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Datatype of this vocabulary.	awaiting-review
+v-edu:isced2011Programme	ISCED-P 2011 programme code	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Datatype of this vocabulary.	awaiting-review
+skos:notation	notation	skos:exactMatch	ceasn:codedNotation	coded notation	semapv:UnspecifiedMatching	Reused term carrying the official code.	awaiting-review
+skos:inScheme	is in scheme	skos:broadMatch	ceasn:isPartOf	is part of	semapv:UnspecifiedMatching	Reused term linking an item to its framework.	awaiting-review
+dcterms:title	title	skos:exactMatch	ceasn:name	name	semapv:UnspecifiedMatching	Reused term carrying the title of a framework.	awaiting-review
+skos:prefLabel	preferred label	skos:relatedMatch	ceasn:competencyLabel	competency label	semapv:UnspecifiedMatching	Reused term naming groupings and topics.	awaiting-review
+v-edu:ReviewStage	review stage	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Vocabulary of this project with no counterpart.	awaiting-review
+v-edu:reviewStage	review stage	skos:exactMatch	sssom:NoTermFound		semapv:UnspecifiedMatching	Relation of this project with no counterpart.	awaiting-review
+v-edu:basedOn	based on	skos:broadMatch	ceasn:derivedFrom	derived from	semapv:UnspecifiedMatching	Theirs covers any modification, extension or refinement.	awaiting-review
+v-edu:restates	restates	skos:broadMatch	ceasn:derivedFrom	derived from	semapv:UnspecifiedMatching	No term for an item repeated unchanged.	awaiting-review
+v-edu:adapts	adapts	skos:broadMatch	ceasn:derivedFrom	derived from	semapv:UnspecifiedMatching	Theirs covers any modification, extension or refinement.	awaiting-review
+v-edu:unfolds	unfolds	skos:broadMatch	ceasn:derivedFrom	derived from	semapv:UnspecifiedMatching	No term for one part of a divided item.	awaiting-review
+v-edu:specifiesForLevel	specifies for level	skos:broadMatch	ceasn:derivedFrom	derived from	semapv:UnspecifiedMatching	No term for the version of an item for one level.	awaiting-review

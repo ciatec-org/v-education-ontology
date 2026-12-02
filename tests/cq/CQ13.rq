@@ -1,0 +1,6 @@
+# CQ13: Which act established each framework, and for which levels?
+SELECT ?framework ?act ?level WHERE {
+  ?f a v-edu:Framework ; v-edu:lookupKey ?framework ; v-edu:establishedBy ?a .
+  ?a dcterms:identifier ?act ; v-edu:coversLevel/skos:notation ?level .
+  FILTER(datatype(?level) = xsd:string)
+} ORDER BY ?framework ?act ?level

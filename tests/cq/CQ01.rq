@@ -1,0 +1,5 @@
+# CQ01: What is the text of the learning objective with code $code, and which framework does it belong to?
+SELECT ?text ?framework WHERE {
+  ?o a v-edu:LearningObjective ; skos:notation ?c ; v-edu:statement ?text ; skos:inScheme/v-edu:lookupKey ?framework .
+  FILTER(str(?c) = "$code")
+}

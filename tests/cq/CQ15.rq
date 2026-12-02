@@ -1,0 +1,8 @@
+# CQ15: Which ISCED 2011 level corresponds to each level of the scheme $scheme?
+SELECT ?level ?match ?isced WHERE {
+  ?l skos:inScheme $scheme ; skos:prefLabel ?level ; ?m ?core .
+  ?core skos:notation ?isced .
+  VALUES ?m { skos:exactMatch skos:closeMatch }
+  BIND(IF(?m = skos:exactMatch, "exact", "close") AS ?match)
+  FILTER(datatype(?isced) = v-edu:isced2011Level)
+} ORDER BY ?isced ?level

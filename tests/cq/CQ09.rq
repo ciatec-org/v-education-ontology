@@ -1,0 +1,4 @@
+# CQ09: Which competences are scoped to subject $subject at level $level?
+SELECT ?order ?text WHERE {
+  ?c a v-edu:Competence ; v-edu:inSubject $subject ; v-edu:appliesToLevel $level ; v-edu:order ?order ; v-edu:statement ?text .
+} ORDER BY ?order

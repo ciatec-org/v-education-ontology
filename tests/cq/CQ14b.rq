@@ -1,0 +1,5 @@
+# CQ14, second part: Which objectives have more than one guidance note?
+SELECT ?code WHERE {
+  ?o v-edu:hasGuidance ?g ; skos:notation ?code .
+  FILTER(datatype(?code) = br:bnccCode)
+} GROUP BY ?code HAVING (COUNT(?g) > 1) ORDER BY ?code

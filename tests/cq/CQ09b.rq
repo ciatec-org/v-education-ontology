@@ -1,0 +1,6 @@
+# CQ09, second part: Which competences apply to the whole framework $framework?
+SELECT ?order ?text WHERE {
+  ?c a v-edu:Competence ; skos:inScheme/v-edu:lookupKey "$framework" ; v-edu:order ?order ; v-edu:statement ?text .
+  FILTER NOT EXISTS { ?c v-edu:inSubject ?s }
+  FILTER NOT EXISTS { ?c v-edu:appliesToLevel ?l }
+} ORDER BY ?order

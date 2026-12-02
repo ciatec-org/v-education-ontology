@@ -1,0 +1,37 @@
+@prefix v-edu: <https://w3id.org/v-edu/core/> .
+@prefix stage: <https://w3id.org/v-edu/core/review-stages/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# The stages of review of anything that depends on a specialist's judgement: mappings and curation.
+
+<https://w3id.org/v-edu/core/review-stages> a skos:ConceptScheme ;
+    skos:prefLabel "Review stages"@en ;
+    skos:definition "The stages a mapping or a curation statement goes through until a specialist validates it."@en ;
+    v-edu:decidedIn "ADR-0008" .
+
+stage:awaiting-review a v-edu:ReviewStage ;
+    skos:inScheme <https://w3id.org/v-edu/core/review-stages> ;
+    skos:topConceptOf <https://w3id.org/v-edu/core/review-stages> ;
+    skos:prefLabel "awaiting review"@en ;
+    skos:notation "awaiting-review" ;
+    skos:definition "Written and checked against the sources. A specialist has yet to review it."@en ;
+    v-edu:order 1 ;
+    v-edu:decidedIn "ADR-0008" .
+
+stage:in-review a v-edu:ReviewStage ;
+    skos:inScheme <https://w3id.org/v-edu/core/review-stages> ;
+    skos:topConceptOf <https://w3id.org/v-edu/core/review-stages> ;
+    skos:prefLabel "in review"@en ;
+    skos:notation "in-review" ;
+    skos:definition "A specialist is reviewing it."@en ;
+    v-edu:order 2 ;
+    v-edu:decidedIn "ADR-0008" .
+
+stage:validated a v-edu:ReviewStage ;
+    skos:inScheme <https://w3id.org/v-edu/core/review-stages> ;
+    skos:topConceptOf <https://w3id.org/v-edu/core/review-stages> ;
+    skos:prefLabel "validated"@en ;
+    skos:notation "validated" ;
+    skos:definition "Reviewed and accepted by a named specialist."@en ;
+    v-edu:order 3 ;
+    v-edu:decidedIn "ADR-0008" .

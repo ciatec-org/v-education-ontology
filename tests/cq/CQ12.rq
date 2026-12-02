@@ -1,0 +1,5 @@
+# CQ12: Which frameworks are in force in jurisdiction $jurisdiction, and which complements which?
+SELECT ?framework ?complements WHERE {
+  ?f a v-edu:Framework ; v-edu:inJurisdiction $jurisdiction ; v-edu:lookupKey ?framework .
+  OPTIONAL { ?f v-edu:complements/v-edu:lookupKey ?complements }
+} ORDER BY ?framework

@@ -1,0 +1,45 @@
+@prefix v-edu: <https://w3id.org/v-edu/core/> .
+@prefix br: <https://w3id.org/v-edu/br/> .
+@prefix br-sp: <https://w3id.org/v-edu/br-sp/> .
+@prefix brs: <https://w3id.org/v-edu/br/subject/> .
+@prefix br-sps: <https://w3id.org/v-edu/br-sp/subject/> .
+@prefix br-spg: <https://w3id.org/v-edu/br-sp/grouping-type/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# Vocabulary of the layer of the State of São Paulo (ADR-0009). Written by hand.
+# Levels, subjects, grouping types and denominations are those of the Brazil layer, plus the few
+# below that the Currículo Paulista names and the BNCC does not.
+
+br-sp:jurisdiction a v-edu:Jurisdiction ;
+    skos:prefLabel "São Paulo"@pt-BR ;
+    skos:notation "BR-SP" ;
+    v-edu:withinJurisdiction br:jurisdiction .
+
+br-sp:curriculoPaulistaCode a rdfs:Datatype ;
+    rdfs:label "Currículo Paulista code"@en ;
+    skos:definition "The datatype of a notation holding the code of an objective of the Currículo Paulista. It follows the structure of the BNCC codes; a final letter marks an objective unfolded from a BNCC skill, and a final asterisk one created for the state."@en .
+
+br-sp:curriculoPaulistaPrintedCode a rdfs:Datatype ;
+    rdfs:label "Currículo Paulista code as printed"@en ;
+    skos:definition "The datatype of a notation holding a code exactly as the document prints it, when the print differs from the regular form."@en .
+
+# ---------- Subjects ----------
+# Curriculum components the Ensino Médio volume names inside the areas of the BNCC.
+
+<https://w3id.org/v-edu/br-sp/subject> a skos:ConceptScheme ;
+    skos:prefLabel "Curriculum components named by the Currículo Paulista and not by the BNCC"@en .
+
+br-sps:BIO a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br-sp/subject> ; v-edu:subSubjectOf brs:area-CNT ; skos:prefLabel "Biologia"@pt-BR ; skos:notation "BIO" .
+br-sps:FIS a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br-sp/subject> ; v-edu:subSubjectOf brs:area-CNT ; skos:prefLabel "Física"@pt-BR ; skos:notation "FIS" .
+br-sps:QUI a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br-sp/subject> ; v-edu:subSubjectOf brs:area-CNT ; skos:prefLabel "Química"@pt-BR ; skos:notation "QUI" .
+br-sps:FIL a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br-sp/subject> ; v-edu:subSubjectOf brs:area-CHS ; skos:prefLabel "Filosofia"@pt-BR ; skos:notation "FIL" .
+br-sps:SOC a v-edu:Subject ; skos:inScheme <https://w3id.org/v-edu/br-sp/subject> ; v-edu:subSubjectOf brs:area-CHS ; skos:prefLabel "Sociologia"@pt-BR ; skos:notation "SOC" .
+
+# ---------- Grouping types ----------
+
+<https://w3id.org/v-edu/br-sp/grouping-type> a skos:ConceptScheme ;
+    skos:prefLabel "Kinds of grouping used by the Currículo Paulista and not by the BNCC"@en .
+
+br-spg:category a v-edu:GroupingType ; skos:inScheme <https://w3id.org/v-edu/br-sp/grouping-type> ;
+    skos:prefLabel "category"@en, "categoria"@pt-BR ; skos:notation "categoria" .

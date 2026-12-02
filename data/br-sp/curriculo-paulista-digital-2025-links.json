@@ -1,0 +1,1281 @@
+{
+ "from": "curriculo-paulista-digital-2025",
+ "to": "bncc-computacao-2022",
+ "rule": "target derived from the code, as the Currículo Paulista states; texts compared after removing case, spacing and punctuation",
+ "counts": {
+  "same_code / identical": 136,
+  "same_code / reworded": 5
+ },
+ "bncc_skills_with_no_objective_pointing_to_them": [],
+ "links": [
+  {
+   "objective": "curriculo-paulista-digital-2025/EI03CO01",
+   "code": "EI03CO01",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EI03CO01",
+   "bncc_code": "EI03CO01",
+   "text": "reworded",
+   "similarity": 0.992
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EI03CO02",
+   "code": "EI03CO02",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EI03CO02",
+   "bncc_code": "EI03CO02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EI03CO03",
+   "code": "EI03CO03",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EI03CO03",
+   "bncc_code": "EI03CO03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EI03CO04",
+   "code": "EI03CO04",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EI03CO04",
+   "bncc_code": "EI03CO04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EI03CO05",
+   "code": "EI03CO05",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EI03CO05",
+   "bncc_code": "EI03CO05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EI03CO06",
+   "code": "EI03CO06",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EI03CO06",
+   "bncc_code": "EI03CO06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EI03CO07",
+   "code": "EI03CO07",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EI03CO07",
+   "bncc_code": "EI03CO07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EI03CO08",
+   "code": "EI03CO08",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EI03CO08",
+   "bncc_code": "EI03CO08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EI03CO09",
+   "code": "EI03CO09",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EI03CO09",
+   "bncc_code": "EI03CO09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EI03CO10",
+   "code": "EI03CO10",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EI03CO10",
+   "bncc_code": "EI03CO10",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EI03CO11",
+   "code": "EI03CO11",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EI03CO11",
+   "bncc_code": "EI03CO11",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF01CO01",
+   "code": "EF01CO01",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF01CO01",
+   "bncc_code": "EF01CO01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF01CO02",
+   "code": "EF01CO02",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF01CO02",
+   "bncc_code": "EF01CO02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF01CO03",
+   "code": "EF01CO03",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF01CO03",
+   "bncc_code": "EF01CO03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF01CO04",
+   "code": "EF01CO04",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF01CO04",
+   "bncc_code": "EF01CO04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF01CO05",
+   "code": "EF01CO05",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF01CO05",
+   "bncc_code": "EF01CO05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF01CO06",
+   "code": "EF01CO06",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF01CO06",
+   "bncc_code": "EF01CO06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF01CO07",
+   "code": "EF01CO07",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF01CO07",
+   "bncc_code": "EF01CO07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF02CO01",
+   "code": "EF02CO01",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF02CO01",
+   "bncc_code": "EF02CO01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF02CO02",
+   "code": "EF02CO02",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF02CO02",
+   "bncc_code": "EF02CO02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF02CO03",
+   "code": "EF02CO03",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF02CO03",
+   "bncc_code": "EF02CO03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF02CO04",
+   "code": "EF02CO04",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF02CO04",
+   "bncc_code": "EF02CO04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF02CO05",
+   "code": "EF02CO05",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF02CO05",
+   "bncc_code": "EF02CO05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF02CO06",
+   "code": "EF02CO06",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF02CO06",
+   "bncc_code": "EF02CO06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF03CO01",
+   "code": "EF03CO01",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF03CO01",
+   "bncc_code": "EF03CO01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF03CO02",
+   "code": "EF03CO02",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF03CO02",
+   "bncc_code": "EF03CO02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF03CO03",
+   "code": "EF03CO03",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF03CO03",
+   "bncc_code": "EF03CO03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF03CO04",
+   "code": "EF03CO04",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF03CO04",
+   "bncc_code": "EF03CO04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF03CO05",
+   "code": "EF03CO05",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF03CO05",
+   "bncc_code": "EF03CO05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF03CO06",
+   "code": "EF03CO06",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF03CO06",
+   "bncc_code": "EF03CO06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF03CO07",
+   "code": "EF03CO07",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF03CO07",
+   "bncc_code": "EF03CO07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF03CO08",
+   "code": "EF03CO08",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF03CO08",
+   "bncc_code": "EF03CO08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF03CO09",
+   "code": "EF03CO09",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF03CO09",
+   "bncc_code": "EF03CO09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF04CO01",
+   "code": "EF04CO01",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF04CO01",
+   "bncc_code": "EF04CO01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF04CO02",
+   "code": "EF04CO02",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF04CO02",
+   "bncc_code": "EF04CO02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF04CO03",
+   "code": "EF04CO03",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF04CO03",
+   "bncc_code": "EF04CO03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF04CO04",
+   "code": "EF04CO04",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF04CO04",
+   "bncc_code": "EF04CO04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF04CO05",
+   "code": "EF04CO05",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF04CO05",
+   "bncc_code": "EF04CO05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF04CO06",
+   "code": "EF04CO06",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF04CO06",
+   "bncc_code": "EF04CO06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF04CO07",
+   "code": "EF04CO07",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF04CO07",
+   "bncc_code": "EF04CO07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF04CO08",
+   "code": "EF04CO08",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF04CO08",
+   "bncc_code": "EF04CO08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF05CO01",
+   "code": "EF05CO01",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF05CO01",
+   "bncc_code": "EF05CO01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF05CO02",
+   "code": "EF05CO02",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF05CO02",
+   "bncc_code": "EF05CO02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF05CO03",
+   "code": "EF05CO03",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF05CO03",
+   "bncc_code": "EF05CO03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF05CO04",
+   "code": "EF05CO04",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF05CO04",
+   "bncc_code": "EF05CO04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF05CO05",
+   "code": "EF05CO05",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF05CO05",
+   "bncc_code": "EF05CO05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF05CO06",
+   "code": "EF05CO06",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF05CO06",
+   "bncc_code": "EF05CO06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF05CO07",
+   "code": "EF05CO07",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF05CO07",
+   "bncc_code": "EF05CO07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF05CO08",
+   "code": "EF05CO08",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF05CO08",
+   "bncc_code": "EF05CO08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF05CO09",
+   "code": "EF05CO09",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF05CO09",
+   "bncc_code": "EF05CO09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF05CO10",
+   "code": "EF05CO10",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF05CO10",
+   "bncc_code": "EF05CO10",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF05CO11",
+   "code": "EF05CO11",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF05CO11",
+   "bncc_code": "EF05CO11",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF15CO01",
+   "code": "EF15CO01",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF15CO01",
+   "bncc_code": "EF15CO01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF15CO02",
+   "code": "EF15CO02",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF15CO02",
+   "bncc_code": "EF15CO02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF15CO03",
+   "code": "EF15CO03",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF15CO03",
+   "bncc_code": "EF15CO03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF15CO04",
+   "code": "EF15CO04",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF15CO04",
+   "bncc_code": "EF15CO04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF15CO05",
+   "code": "EF15CO05",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF15CO05",
+   "bncc_code": "EF15CO05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF15CO06",
+   "code": "EF15CO06",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF15CO06",
+   "bncc_code": "EF15CO06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF15CO07",
+   "code": "EF15CO07",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF15CO07",
+   "bncc_code": "EF15CO07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF15CO08",
+   "code": "EF15CO08",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF15CO08",
+   "bncc_code": "EF15CO08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF15CO09",
+   "code": "EF15CO09",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF15CO09",
+   "bncc_code": "EF15CO09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF06CO01",
+   "code": "EF06CO01",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF06CO01",
+   "bncc_code": "EF06CO01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF06CO02",
+   "code": "EF06CO02",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF06CO02",
+   "bncc_code": "EF06CO02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF06CO03",
+   "code": "EF06CO03",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF06CO03",
+   "bncc_code": "EF06CO03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF06CO04",
+   "code": "EF06CO04",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF06CO04",
+   "bncc_code": "EF06CO04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF06CO05",
+   "code": "EF06CO05",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF06CO05",
+   "bncc_code": "EF06CO05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF06CO06",
+   "code": "EF06CO06",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF06CO06",
+   "bncc_code": "EF06CO06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF06CO07",
+   "code": "EF06CO07",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF06CO07",
+   "bncc_code": "EF06CO07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF06CO08",
+   "code": "EF06CO08",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF06CO08",
+   "bncc_code": "EF06CO08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF06CO09",
+   "code": "EF06CO09",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF06CO09",
+   "bncc_code": "EF06CO09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF06CO10",
+   "code": "EF06CO10",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF06CO10",
+   "bncc_code": "EF06CO10",
+   "text": "reworded",
+   "similarity": 0.993
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF07CO01",
+   "code": "EF07CO01",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF07CO01",
+   "bncc_code": "EF07CO01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF07CO02",
+   "code": "EF07CO02",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF07CO02",
+   "bncc_code": "EF07CO02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF07CO03",
+   "code": "EF07CO03",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF07CO03",
+   "bncc_code": "EF07CO03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF07CO04",
+   "code": "EF07CO04",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF07CO04",
+   "bncc_code": "EF07CO04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF07CO05",
+   "code": "EF07CO05",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF07CO05",
+   "bncc_code": "EF07CO05",
+   "text": "reworded",
+   "similarity": 0.993
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF07CO06",
+   "code": "EF07CO06",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF07CO06",
+   "bncc_code": "EF07CO06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF07CO07",
+   "code": "EF07CO07",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF07CO07",
+   "bncc_code": "EF07CO07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF07CO08",
+   "code": "EF07CO08",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF07CO08",
+   "bncc_code": "EF07CO08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF07CO09",
+   "code": "EF07CO09",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF07CO09",
+   "bncc_code": "EF07CO09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF07CO10",
+   "code": "EF07CO10",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF07CO10",
+   "bncc_code": "EF07CO10",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF07CO11",
+   "code": "EF07CO11",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF07CO11",
+   "bncc_code": "EF07CO11",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF08CO01",
+   "code": "EF08CO01",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF08CO01",
+   "bncc_code": "EF08CO01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF08CO02",
+   "code": "EF08CO02",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF08CO02",
+   "bncc_code": "EF08CO02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF08CO03",
+   "code": "EF08CO03",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF08CO03",
+   "bncc_code": "EF08CO03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF08CO04",
+   "code": "EF08CO04",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF08CO04",
+   "bncc_code": "EF08CO04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF08CO05",
+   "code": "EF08CO05",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF08CO05",
+   "bncc_code": "EF08CO05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF08CO06",
+   "code": "EF08CO06",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF08CO06",
+   "bncc_code": "EF08CO06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF08CO07",
+   "code": "EF08CO07",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF08CO07",
+   "bncc_code": "EF08CO07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF08CO08",
+   "code": "EF08CO08",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF08CO08",
+   "bncc_code": "EF08CO08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF08CO09",
+   "code": "EF08CO09",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF08CO09",
+   "bncc_code": "EF08CO09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF08CO10",
+   "code": "EF08CO10",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF08CO10",
+   "bncc_code": "EF08CO10",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF08CO11",
+   "code": "EF08CO11",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF08CO11",
+   "bncc_code": "EF08CO11",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF09CO01",
+   "code": "EF09CO01",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF09CO01",
+   "bncc_code": "EF09CO01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF09CO02",
+   "code": "EF09CO02",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF09CO02",
+   "bncc_code": "EF09CO02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF09CO03",
+   "code": "EF09CO03",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF09CO03",
+   "bncc_code": "EF09CO03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF09CO04",
+   "code": "EF09CO04",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF09CO04",
+   "bncc_code": "EF09CO04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF09CO05",
+   "code": "EF09CO05",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF09CO05",
+   "bncc_code": "EF09CO05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF09CO06",
+   "code": "EF09CO06",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF09CO06",
+   "bncc_code": "EF09CO06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF09CO07",
+   "code": "EF09CO07",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF09CO07",
+   "bncc_code": "EF09CO07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF09CO08",
+   "code": "EF09CO08",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF09CO08",
+   "bncc_code": "EF09CO08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF09CO09",
+   "code": "EF09CO09",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF09CO09",
+   "bncc_code": "EF09CO09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF09CO10",
+   "code": "EF09CO10",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF09CO10",
+   "bncc_code": "EF09CO10",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF69CO01",
+   "code": "EF69CO01",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF69CO01",
+   "bncc_code": "EF69CO01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF69CO02",
+   "code": "EF69CO02",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF69CO02",
+   "bncc_code": "EF69CO02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF69CO03",
+   "code": "EF69CO03",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF69CO03",
+   "bncc_code": "EF69CO03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF69CO04",
+   "code": "EF69CO04",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF69CO04",
+   "bncc_code": "EF69CO04",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF69CO05",
+   "code": "EF69CO05",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF69CO05",
+   "bncc_code": "EF69CO05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF69CO06",
+   "code": "EF69CO06",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF69CO06",
+   "bncc_code": "EF69CO06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF69CO07",
+   "code": "EF69CO07",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF69CO07",
+   "bncc_code": "EF69CO07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF69CO08",
+   "code": "EF69CO08",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF69CO08",
+   "bncc_code": "EF69CO08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF69CO09",
+   "code": "EF69CO09",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF69CO09",
+   "bncc_code": "EF69CO09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF69CO10",
+   "code": "EF69CO10",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF69CO10",
+   "bncc_code": "EF69CO10",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF69CO11",
+   "code": "EF69CO11",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF69CO11",
+   "bncc_code": "EF69CO11",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EF69CO12",
+   "code": "EF69CO12",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EF69CO12",
+   "bncc_code": "EF69CO12",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO01",
+   "code": "EM13CO01",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO01",
+   "bncc_code": "EM13CO01",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO02",
+   "code": "EM13CO02",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO02",
+   "bncc_code": "EM13CO02",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO03",
+   "code": "EM13CO03",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO03",
+   "bncc_code": "EM13CO03",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO04",
+   "code": "EM13CO04",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO04",
+   "bncc_code": "EM13CO04",
+   "text": "reworded",
+   "similarity": 0.993
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO05",
+   "code": "EM13CO05",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO05",
+   "bncc_code": "EM13CO05",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO06",
+   "code": "EM13CO06",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO06",
+   "bncc_code": "EM13CO06",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO07",
+   "code": "EM13CO07",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO07",
+   "bncc_code": "EM13CO07",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO08",
+   "code": "EM13CO08",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO08",
+   "bncc_code": "EM13CO08",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO09",
+   "code": "EM13CO09",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO09",
+   "bncc_code": "EM13CO09",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO10",
+   "code": "EM13CO10",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO10",
+   "bncc_code": "EM13CO10",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO11",
+   "code": "EM13CO11",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO11",
+   "bncc_code": "EM13CO11",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO12",
+   "code": "EM13CO12",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO12",
+   "bncc_code": "EM13CO12",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO13",
+   "code": "EM13CO13",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO13",
+   "bncc_code": "EM13CO13",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO14",
+   "code": "EM13CO14",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO14",
+   "bncc_code": "EM13CO14",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO15",
+   "code": "EM13CO15",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO15",
+   "bncc_code": "EM13CO15",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO16",
+   "code": "EM13CO16",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO16",
+   "bncc_code": "EM13CO16",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO17",
+   "code": "EM13CO17",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO17",
+   "bncc_code": "EM13CO17",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO18",
+   "code": "EM13CO18",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO18",
+   "bncc_code": "EM13CO18",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO19",
+   "code": "EM13CO19",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO19",
+   "bncc_code": "EM13CO19",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO20",
+   "code": "EM13CO20",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO20",
+   "bncc_code": "EM13CO20",
+   "text": "reworded",
+   "similarity": 0.993
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO21",
+   "code": "EM13CO21",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO21",
+   "bncc_code": "EM13CO21",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO22",
+   "code": "EM13CO22",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO22",
+   "bncc_code": "EM13CO22",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO23",
+   "code": "EM13CO23",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO23",
+   "bncc_code": "EM13CO23",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO24",
+   "code": "EM13CO24",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO24",
+   "bncc_code": "EM13CO24",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO25",
+   "code": "EM13CO25",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO25",
+   "bncc_code": "EM13CO25",
+   "text": "identical",
+   "similarity": 1.0
+  },
+  {
+   "objective": "curriculo-paulista-digital-2025/EM13CO26",
+   "code": "EM13CO26",
+   "by_code": "same_code",
+   "bncc": "bncc-computacao-2022/EM13CO26",
+   "bncc_code": "EM13CO26",
+   "text": "identical",
+   "similarity": 1.0
+  }
+ ]
+}

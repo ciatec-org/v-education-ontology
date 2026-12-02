@@ -1,0 +1,70 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix v-edu: <https://w3id.org/v-edu/core/> .
+@prefix br: <https://w3id.org/v-edu/br/> .
+@prefix shape: <https://w3id.org/v-edu/shapes/br/> .
+
+# Rules of the Brazil layer, on top of those of the core (ADR-0015). Written by hand.
+# They also hold for the layers of the states, whose frameworks are in jurisdictions within Brazil.
+
+<https://w3id.org/v-edu/shapes/br> a owl:Ontology ;
+    sh:declare [ sh:prefix "v-edu" ; sh:namespace "https://w3id.org/v-edu/core/"^^xsd:anyURI ] ,
+               [ sh:prefix "skos" ; sh:namespace "http://www.w3.org/2004/02/skos/core#"^^xsd:anyURI ] ,
+               [ sh:prefix "br" ; sh:namespace "https://w3id.org/v-edu/br/"^^xsd:anyURI ] .
+
+shape:Code a sh:NodeShape ;
+    sh:targetSubjectsOf skos:notation ;
+    rdfs:comment "ADR-0005, ADR-0012"@en ;
+    sh:sparql [
+        sh:message "A BNCC code is EI, EF or EM, two digits, the letters of the field, component or area, and the number."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/br> ;
+        sh:select """SELECT $this ?value WHERE {
+            $this skos:notation ?value . FILTER(datatype(?value) = br:bnccCode)
+            FILTER(!REGEX(STR(?value), "^(EI0[123][A-Z]{2}[0-9]{2}|EF[0-9]{2}[A-Z]{2}[0-9]{2}|EM13[A-Z]{2,3}[0-9]{2,3})$"))
+        }""" ] ;
+    sh:sparql [
+        sh:message "A code of the formative itineraries is EMIF, the letters of its scope, and two digits."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/br> ;
+        sh:select """SELECT $this ?value WHERE {
+            $this skos:notation ?value . FILTER(datatype(?value) = br:itineraryCode)
+            FILTER(!REGEX(STR(?value), "^EMIF(CG|LGG|MAT|CNT|CHS|FTP)[0-9]{2}$"))
+        }""" ] ;
+    sh:sparql [
+        sh:message "Two items of one framework carry this code."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/br> ;
+        sh:select """SELECT $this ?value WHERE {
+            $this skos:notation ?value ; skos:inScheme ?framework ; a v-edu:LearningObjective .
+            ?other skos:notation ?value ; skos:inScheme ?framework ; a v-edu:LearningObjective .
+            FILTER(?other != $this)
+        }""" ] .
+
+shape:StageOfCode a sh:NodeShape ;
+    sh:targetClass v-edu:LearningObjective ;
+    rdfs:comment "ADR-0005"@en ;
+    sh:sparql [
+        sh:message "The stage that opens the code (EI, EF, EM) is not the stage of a level of the objective."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/br> ;
+        sh:select """SELECT $this ?value WHERE {
+            $this skos:notation ?value ; v-edu:appliesToLevel ?level .
+            FILTER(datatype(?value) NOT IN (br:bnccPrintedCode))
+            FILTER(REGEX(STR(?value), "^E[IFM]"))
+            BIND(SUBSTR(STR(?value), 1, 2) AS ?stage)
+            ?level v-edu:subLevelOf* ?top .
+            FILTER NOT EXISTS { ?top v-edu:subLevelOf ?above }
+            ?top skos:notation ?notation . FILTER(datatype(?notation) = <http://www.w3.org/2001/XMLSchema#string>)
+            FILTER(STR(?notation) != ?stage)
+        }""" ] .
+
+shape:Language a sh:NodeShape ;
+    sh:targetClass v-edu:LearningObjective, v-edu:Competence ;
+    rdfs:comment "ADR-0005"@en ;
+    sh:sparql [
+        sh:message "A statement of a Brazilian framework is tagged pt-BR."@en ;
+        sh:prefixes <https://w3id.org/v-edu/shapes/br> ;
+        sh:select """SELECT $this ?value WHERE {
+            $this v-edu:statement ?value ; skos:inScheme/v-edu:inJurisdiction/v-edu:withinJurisdiction* br:jurisdiction .
+            FILTER(LANG(?value) != "pt-BR")
+        }""" ] .
