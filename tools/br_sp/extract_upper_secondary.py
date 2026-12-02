@@ -150,7 +150,7 @@ def main():
             first_of_page = False
 
     decisions, other_hyphens = [], []
-    items, competence_texts, objects_without_stop = [], {}, []
+    items, competence_texts, competence_pages, objects_without_stop = [], {}, {}, []
     number = None
     for row in rows:
         raw = text_of(row["skills"])
@@ -163,6 +163,7 @@ def main():
         if opened:
             number = int(opened.group(1))
             competence_texts.setdefault((("LGG" if area == "LP" else area), number), Counter())[competence[opened.end():]] += 1
+            competence_pages.setdefault((("LGG" if area == "LP" else area), number), row["page"])
         elif number is None:
             sys.exit(f"page {row['page']}: no competence before the first row")
         grouping = join_lines(text_of(row["grouping"]), plain, hyphenated, other_hyphens, f"grouping p{row['page']}")
@@ -216,6 +217,7 @@ def main():
             sys.exit(f"competence {n} of {area}: no cell prints it whole")
         text = max(whole, key=lambda f: (forms[f], len(f)))
         competences.append({"key": f"{FRAMEWORK}/ce/em-{area.lower()}/{n}", "area": area, "number": n, "text": text,
+                            "pdf_page": competence_pages[(area, n)],
                             "forms_printed": len(forms)})
     output = {
         "framework": FRAMEWORK,

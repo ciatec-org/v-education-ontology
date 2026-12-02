@@ -19,6 +19,9 @@ import uuid
 from pathlib import Path
 
 from rdflib import Graph, Literal, Namespace
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from consolidate import same, slug  # noqa: E402
 from rdflib.namespace import DCTERMS, RDF, SKOS, XSD
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -83,7 +86,14 @@ def relations(link):
     return []
 
 
+def national_axes_by_name():
+    """The structuring axes of the national references for the itineraries: name, compared as names are -> key."""
+    data = json.loads((ROOT / "data" / "br" / f"{ITINERARIES}.json").read_text(encoding="utf-8"))
+    return {same(name): f"{ITINERARIES}/org/em/eixo-estruturante/{slug(name)}" for name in data["axes"]}
+
+
 def build(framework, ids, national):
+    national_axes = national_axes_by_name()
     data = json.loads((DATA / f"{framework}.json").read_text(encoding="utf-8"))
     links = {l["objective"]: l for l in json.loads((DATA / f"{framework}-links.json").read_text(encoding="utf-8"))["links"]}
 
@@ -134,6 +144,7 @@ def build(framework, ids, national):
         g.add((node, CORE.appliesToLevel, LEVEL[c["stage"]]))
         g.add((node, CORE.inSubject, subject(c["area"])))
         g.add((node, CORE.extractedFrom, doc))
+        g.add((node, CORE.sourcePage, Literal(c["pdf_page"])))
         based_on(node, c["bncc"], CORE.restates if c["text_compared"] == "identical" else CORE.adapts)
 
     for x in data["groupings"]:
@@ -234,8 +245,25 @@ def build(framework, ids, national):
         # skills of the formative itineraries: the act of the country layer is a second origin
         targets = {l["objective"]: l for l in json.loads((DATA / f"{framework}-itinerary-links.json").read_text(encoding="utf-8"))["links"]}
         g.add((fw, CORE.derivedFrom, BR[national[ITINERARIES]]))
-        for item in json.loads(itineraries.read_text(encoding="utf-8"))["items"]:
+        itinerary_data = json.loads(itineraries.read_text(encoding="utf-8"))
+        printed = itinerary_data["items"]
+        axes = {}
+        for name, other_forms in sorted(itinerary_data["axes"].items()):   # the structuring axes, as this document names them
+            key = f"{framework}/org/em/eixo-estruturante/{slug(name)}"
+            axis = axes[name] = iri(key)
+            g.add((axis, RDF.type, CORE.Grouping))
+            g.add((axis, SKOS.inScheme, fw))
+            g.add((axis, CORE.lookupKey, Literal(key)))
+            g.add((axis, SKOS.prefLabel, Literal(name, lang=LANG)))
+            for form in other_forms:
+                g.add((axis, SKOS.altLabel, Literal(form, lang=LANG)))
+            g.add((axis, CORE.hasGroupingType, GROUPING_TYPE["structuring-axis"]))
+            g.add((axis, CORE.appliesToLevel, LEVEL["EM"]))
+            g.add((axis, CORE.extractedFrom, doc))
+            based_on(axis, national_axes.get(same(name)))
+        for item in printed:
             node = iri(item["key"])
+            g.add((node, CORE.inGrouping, axes[item["axis"]]))
             g.add((node, RDF.type, CORE.LearningObjective))
             g.add((node, SKOS.inScheme, fw))
             g.add((node, CORE.lookupKey, Literal(item["key"])))

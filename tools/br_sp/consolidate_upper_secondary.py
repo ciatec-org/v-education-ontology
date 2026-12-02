@@ -61,6 +61,7 @@ def main():
     for c in tables["competences"]:
         target = national_competences.get((c["area"], c["number"]))
         competences.append({"key": c["key"], "stage": "EM", "area": c["area"], "number": c["number"], "text": c["text"],
+                            "pdf_page": c["pdf_page"],
                             "bncc": target and target["key"],
                             "text_compared": target and ("identical" if same(c["text"]) == same(target["text"]) else "reworded")})
 

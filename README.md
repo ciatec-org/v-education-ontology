@@ -13,7 +13,7 @@ Version 1. It holds a core vocabulary for curricula, a layer for Brazil and a la
 | Brazil | References for the formative itineraries (Portaria MEC nº 1.432/2018) | 72 skills, 4 structuring axes, 5 itineraries |
 | Brazil | National parameters for the formative itineraries (Resolução CNE/CEB nº 4/2025) | 10 common competences, 21 specific learning objectives, 81 skills |
 | São Paulo | Currículo Paulista, Educação Infantil and Ensino Fundamental (2019) | 1,954 objectives, 117 groupings, 798 knowledge objects |
-| São Paulo | Currículo Paulista, Ensino Médio (2020) | 193 skills, 21 competences, 16 groupings, 643 knowledge objects, and the 72 itinerary skills |
+| São Paulo | Currículo Paulista, Ensino Médio (2020) | 193 skills, 21 competences, 16 groupings, 643 knowledge objects, and the 72 itinerary skills under their 4 structuring axes |
 | São Paulo | Educação Digital e Midiática, complement to the Currículo Paulista (2025) | 141 skills with guidance, 7 competences, 12 groupings, 61 knowledge objects |
 
 Every item of the São Paulo layer is its own item, linked to the national item it comes from: it restates, adapts, unfolds or specifies it for one level. Every item carries the file, the page and the hash it was read from.
@@ -77,8 +77,6 @@ Scope and order: [ADR-0001](docs/decisions/0001-scope-and-build-order.md).
 
 `python -P tools/validate.py --warnings` reports no violation and these warnings:
 
-- 72 skills of the formative itineraries, as the Currículo Paulista prints them, are in no grouping. They are linked to the national skills, which are grouped.
-- 28 competences of the Ensino Médio and digital frameworks of the Currículo Paulista have no source page recorded.
 - The three frameworks of the State of São Paulo have no establishing act recorded.
 - Three objectives of the Currículo Paulista have no asterisk and no national counterpart: `EF01LP27`, `EF05CI14`, `EI01TS04`.
 - The ten general competences of the BNCC have no level: they hold for all of basic education.

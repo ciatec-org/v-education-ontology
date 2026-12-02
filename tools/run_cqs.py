@@ -192,7 +192,7 @@ def derived(g):
 
     r = run(g, "CQ26", framework=PAULISTA_EM)
     yield "CQ26", "the same, for Ensino Médio, where the BNCC states no content topic", r == [
-        ("content topic", False, 643), ("grouping", False, 7), ("grouping", True, 9)], r
+        ("content topic", False, 643), ("grouping", False, 7), ("grouping", True, 13)], r
 
     r = [c for (c,) in run(g, "CQ10b", competence="curriculo-paulista-em-2020/ce/em-lgg/7", codeType="br-sp:curriculoPaulistaCode")]
     yield "CQ10", "objectives of São Paulo developing a competence, Portuguese among them", (

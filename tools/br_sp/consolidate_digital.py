@@ -93,6 +93,7 @@ def main():
             key = f"{FRAMEWORK}/ce/{stage.lower()}-co/{found['number']}"
             known = competences.setdefault(key, {
                 "key": key, "stage": stage, "area": "CO", "number": found["number"], "text": item["competence"],
+                "pdf_page": item["pdf_page"],
                 "bncc": found["key"],
                 "text_compared": "identical" if same(item["competence"]) == same(found["text"]) else "reworded"})
             if same(known["text"]) != same(item["competence"]):

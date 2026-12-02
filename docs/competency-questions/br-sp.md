@@ -21,7 +21,7 @@ Run them with `python -P tools/run_cqs.py`. All pass.
 | CQ22 | E no complemento de Educação Digital e Midiática, em relação à BNCC Computação? | Reafirma: 136. Adapta: 5. As 141 habilidades da BNCC Computação são alcançadas. |
 | CQ27 | Com quais habilidades o complemento sugere trabalhar a `EF01CO01`? | Com 12 habilidades do 1º ano do primeiro volume, de História, Língua Portuguesa, Matemática, Ciências e Geografia, entre elas `EF01MA03` e `EF01CI05`. |
 | CQ26 | Quantos agrupadores e objetos de conhecimento do Currículo Paulista se baseiam em um da BNCC, e quantos não? | Agrupadores: 101 se baseiam, 16 não. Objetos de conhecimento: 496 se baseiam, 302 não. |
-| CQ26 | E no Ensino Médio? | Agrupadores: 9 se baseiam, 7 não. Objetos de conhecimento: 643, nenhum se baseia, porque a BNCC não os traz nessa etapa. |
+| CQ26 | E no Ensino Médio? | Agrupadores: 13 se baseiam (9 da BNCC e os 4 eixos estruturantes dos itinerários), 7 não. Objetos de conhecimento: 643, nenhum se baseia, porque a BNCC não os traz nessa etapa. |
 
 ## Questions of the other sections
 

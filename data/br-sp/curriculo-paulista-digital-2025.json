@@ -93,6 +93,7 @@
    "area": "CO",
    "number": 1,
    "text": "Compreender as possibilidades e os limites da Computação para resolver problemas, tanto em termos de viabilidade quanto de eficiência, propondo e analisando soluções computacionais para diversos domínios do conhecimento, considerando diferentes aspectos.",
+   "pdf_page": 64,
    "bncc": "bncc-computacao-2022/ce/em-co/1",
    "text_compared": "identical"
   },
@@ -102,6 +103,7 @@
    "area": "CO",
    "number": 2,
    "text": "Analisar criticamente artefatos computacionais, sendo capaz de identificar as vulnerabilidades dos ambientes e das soluções computacionais buscando garantir a integridade, privacidade, sigilo e segurança das informações.",
+   "pdf_page": 65,
    "bncc": "bncc-computacao-2022/ce/em-co/2",
    "text_compared": "identical"
   },
@@ -111,6 +113,7 @@
    "area": "CO",
    "number": 3,
    "text": "Analisar situações do mundo contemporâneo, selecionando técnicas computacionais apropriadas para a solução de problemas.",
+   "pdf_page": 66,
    "bncc": "bncc-computacao-2022/ce/em-co/3",
    "text_compared": "identical"
   },
@@ -120,6 +123,7 @@
    "area": "CO",
    "number": 4,
    "text": "Construir conhecimento usando técnicas e tecnologias computacionais, produzindo informação e/ou artefatos de forma criativa, com respeito às questões legais, que proporcionem experiências para si e os demais.",
+   "pdf_page": 67,
    "bncc": "bncc-computacao-2022/ce/em-co/4",
    "text_compared": "reworded"
   },
@@ -129,6 +133,7 @@
    "area": "CO",
    "number": 5,
    "text": "Desenvolver projetos para investigar desafios do mundo contemporâneo, construir soluções e tomar decisões éticas, democráticas e socialmente responsáveis, articulando conceitos, procedimentos e linguagens próprias da Computação de maneira colaborativa.",
+   "pdf_page": 68,
    "bncc": "bncc-computacao-2022/ce/em-co/5",
    "text_compared": "reworded"
   },
@@ -138,6 +143,7 @@
    "area": "CO",
    "number": 6,
    "text": "Expressar e partilhar informações, ideias, sentimentos e soluções computacionais utilizando diferentes plataformas, ferramentas, linguagens e tecnologias da Computação de forma fluente, criativa, crítica, significativa, reflexiva e ética.",
+   "pdf_page": 68,
    "bncc": "bncc-computacao-2022/ce/em-co/6",
    "text_compared": "identical"
   },
@@ -147,6 +153,7 @@
    "area": "CO",
    "number": 7,
    "text": "Agir pessoal e coletivamente com respeito, autonomia, responsabilidade, flexibilidade, resiliência e determinação, identificando e reconhecendo seus direitos e deveres, recorrendo aos conhecimentos da Computação e suas tecnologias para tomar decisões frente às questões de diferentes naturezas.",
+   "pdf_page": 70,
    "bncc": "bncc-computacao-2022/ce/em-co/7",
    "text_compared": "reworded"
   }
