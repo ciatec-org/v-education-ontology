@@ -4,6 +4,7 @@ Everything the ontology is built from, each with a link to the original.
 
 | Folder | Holds | Committed |
 |---|---|---|
+| [`br-inclusion/`](br-inclusion/README.md) | Brazilian norms on inclusion and special education: the Constitution, laws, decrees, resolutions, ordinances and opinions. Not loaded yet | yes |
 | [`br-itinerarios/`](br-itinerarios/README.md) | Portaria MEC nº 1.432/2018: the skills of the formative itineraries of Ensino Médio | yes |
 | [`br-bncc/`](br-bncc/README.md) | Official documents of the Brazilian national curriculum: the BNCC, BNCC Computing and the acts that establish them | yes |
 | [`br-sp/`](br-sp/README.md) | Official documents of the Currículo Paulista, the curriculum of the State of São Paulo | yes |
